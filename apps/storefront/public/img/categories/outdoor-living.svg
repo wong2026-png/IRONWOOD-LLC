@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="450" viewBox="0 0 600 450">
+  <rect width="600" height="450" fill="#16191c"/>
+  <g stroke="#f4a400" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M300 150 l110 60 h-220 z" fill="#1b2027"/>
+    <path d="M210 210 v100 M390 210 v100"/>
+    <path d="M195 310 h30 M375 310 h30"/>
+    <path d="M240 240 h120 v70 h-120 z" stroke-width="4"/>
+  </g>
+  <text x="300" y="370" fill="#9aa5b1" font-family="system-ui,sans-serif" font-size="24" font-weight="700" text-anchor="middle">Outdoor Living</text>
+</svg>

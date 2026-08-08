@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="450" viewBox="0 0 600 450">
+  <rect width="600" height="450" fill="#16191c"/>
+  <rect x="1" y="1" width="598" height="448" fill="none" stroke="#262b30" stroke-width="2"/>
+  <path d="M180 300 l70 -90 l55 65 l45 -55 l70 80 z" fill="#262b30"/>
+  <circle cx="235" cy="175" r="26" fill="#f4a400" opacity="0.8"/>
+  <text x="300" y="360" fill="#9aa3ad" font-family="system-ui,sans-serif" font-size="22" text-anchor="middle">EQUIP</text>
+</svg>

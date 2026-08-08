@@ -1,0 +1,22 @@
+{
+  "name": "outdoor-equipment-monorepo",
+  "private": true,
+  "version": "0.0.0",
+  "description": "Region-aware outdoor & utility equipment storefront (US / EU / AU) — one codebase, three geo deployments.",
+  "packageManager": "pnpm@11.9.0",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "turbo run build",
+    "dev": "turbo run dev",
+    "lint": "turbo run lint",
+    "typecheck": "turbo run typecheck",
+    "clean": "turbo run clean && rm -rf node_modules"
+  },
+  "devDependencies": {
+    "prettier": "^3.3.3",
+    "turbo": "^2.3.3",
+    "typescript": "^5.7.2"
+  }
+}

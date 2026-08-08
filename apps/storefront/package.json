@@ -1,0 +1,31 @@
+{
+  "name": "storefront",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "next dev --port 3000",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "typecheck": "tsc --noEmit",
+    "clean": "rm -rf .next .turbo node_modules"
+  },
+  "dependencies": {
+    "@repo/catalog": "workspace:*",
+    "@repo/commerce-core": "workspace:*",
+    "@repo/email": "workspace:*",
+    "@repo/merchant-feed": "workspace:*",
+    "@repo/region-config": "workspace:*",
+    "@repo/seo": "workspace:*",
+    "next": "^15.1.3",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "@types/react": "^19.0.2",
+    "@types/react-dom": "^19.0.2",
+    "typescript": "^5.7.2"
+  }
+}

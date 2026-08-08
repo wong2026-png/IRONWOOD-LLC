@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="450" viewBox="0 0 600 450">
+  <rect width="600" height="450" fill="#16191c"/>
+  <g stroke="#f4a400" stroke-width="6" fill="none" stroke-linecap="round">
+    <path d="M210 210 a90 60 0 0 1 180 0 z" fill="#1b2027"/>
+    <path d="M210 210 a90 55 0 0 0 180 0"/>
+    <line x1="240" y1="250" x2="220" y2="320"/>
+    <line x1="360" y1="250" x2="380" y2="320"/>
+    <line x1="300" y1="262" x2="300" y2="325"/>
+    <path d="M285 175 q10 -18 0 -34 M300 175 q10 -18 0 -34 M315 175 q10 -18 0 -34" stroke-width="4"/>
+  </g>
+  <text x="300" y="370" fill="#9aa5b1" font-family="system-ui,sans-serif" font-size="24" font-weight="700" text-anchor="middle">Grilling &amp; Outdoor Cooking</text>
+</svg>

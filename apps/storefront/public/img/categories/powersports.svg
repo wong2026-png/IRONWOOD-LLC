@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="450" viewBox="0 0 600 450">
+  <rect width="600" height="450" fill="#16191c"/>
+  <g stroke="#f4a400" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M180 250 q20 -40 60 -40 h80 q40 0 60 40" fill="#1b2027"/>
+    <path d="M240 210 h80 l20 40 h-120 z" fill="#1b2027"/>
+    <circle cx="210" cy="290" r="34" fill="#1b2027"/>
+    <circle cx="390" cy="290" r="34" fill="#1b2027"/>
+    <path d="M150 240 h40"/>
+  </g>
+  <text x="300" y="375" fill="#9aa5b1" font-family="system-ui,sans-serif" font-size="24" font-weight="700" text-anchor="middle">Powersports</text>
+</svg>

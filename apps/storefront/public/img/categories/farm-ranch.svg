@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="450" viewBox="0 0 600 450">
+  <rect width="600" height="450" fill="#16191c"/>
+  <g stroke="#f4a400" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M300 150 l70 40 v90 h-140 v-90 z" fill="#1b2027"/>
+    <path d="M230 230 h140 M300 190 v90"/>
+    <path d="M150 300 v-30 h60 v30 M150 285 h60"/>
+    <path d="M390 300 v-30 h60 v30 M390 285 h60"/>
+  </g>
+  <text x="300" y="370" fill="#9aa5b1" font-family="system-ui,sans-serif" font-size="24" font-weight="700" text-anchor="middle">Farm, Ranch &amp; Property</text>
+</svg>

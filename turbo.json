@@ -1,0 +1,47 @@
+{
+  "$schema": "https://turbo.build/schema.json",
+  "ui": "tui",
+  "tasks": {
+    "build": {
+      "dependsOn": [
+        "^build"
+      ],
+      "env": [
+        "REGION",
+        "SITE_NAME",
+        "SITE_URL_US",
+        "SITE_URL_EU",
+        "SITE_URL_AU",
+        "NEXT_PUBLIC_GA_ID",
+        "NEXT_PUBLIC_GOOGLE_ADS_ID",
+        "NEXT_PUBLIC_ADS_CONVERSION_LABEL",
+        "NEXT_PUBLIC_PAYPAL_CLIENT_ID",
+        "PAYPAL_ENV",
+        "PAYPAL_CLIENT_SECRET",
+        "NEXT_PUBLIC_TRUSTPILOT_BUSINESS_UNIT_ID"
+      ],
+      "outputs": [
+        ".next/**",
+        "!.next/cache/**",
+        "dist/**"
+      ]
+    },
+    "dev": {
+      "cache": false,
+      "persistent": true
+    },
+    "lint": {
+      "dependsOn": [
+        "^build"
+      ]
+    },
+    "typecheck": {
+      "dependsOn": [
+        "^build"
+      ]
+    },
+    "clean": {
+      "cache": false
+    }
+  }
+}
