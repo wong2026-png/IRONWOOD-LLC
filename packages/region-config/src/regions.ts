@@ -103,7 +103,7 @@ const EU: RegionConfig = {
   },
   business: {
     legalName: "Ironwood Equipment LLC",
-    addressLines: ["5199 Wheeler Way", "Hurricane, UT 84737", "United States"],
+    addressLines: ["Mittelweg 14", "20149 Hamburg", "Germany"],
     taxId: "",
     taxIdLabel: "EIN",
     paymentTermsDays: 7,
