@@ -753,3 +753,114 @@ footer.site .cols p { color: var(--muted); font-size: 13px; margin: 0 0 12px; ma
 .trustbar .tb-ico { font-size: 22px; line-height: 1; }
 .trustbar .tb-item b { display: block; font-size: 14px; color: var(--text); }
 .trustbar .tb-item span { font-size: 12.5px; color: var(--muted); }
+
+/* ── Floor plan (clean architectural blueprint — conversions only) ─── */
+.fplan { margin-top: 8px; }
+.fplan-sub { margin: 2px 0 14px; font-size: 13px; }
+.fplan-sheet {
+  background: #f6f7f4; border: 1px solid var(--line); border-radius: var(--radius);
+  padding: 20px; overflow-x: auto; box-shadow: inset 0 0 0 1px #e6e8e3;
+}
+.fplan-svg { width: 100%; max-width: 620px; height: auto; display: block; margin: 0 auto; }
+.fp-wall { fill: #ffffff; stroke: #1b1f24; stroke-width: 5; }
+.fp-room { fill: #e9edf2; stroke: #9aa4b0; stroke-width: 1.2; }
+.fp-room.popout { fill: #eef3fb; stroke-dasharray: 6 4; }
+.fp-room-label { fill: #1b1f24; font-size: 11px; font-weight: 700; letter-spacing: 0.4px; }
+.fp-window { stroke: #2f6fb0; stroke-width: 5; }
+.fp-rollup { stroke: #8a6d1f; stroke-width: 6; stroke-dasharray: 4 3; }
+.fp-door-gap { stroke: #ffffff; stroke-width: 6; }
+.fp-swing { stroke: #5b6773; stroke-width: 1.3; }
+.fp-dim { stroke: #6b7580; stroke-width: 1; }
+.fp-dim-t { fill: #2a2f36; font-size: 13px; font-weight: 600; }
+.fp-entry { fill: #1b1f24; font-size: 10px; font-weight: 700; letter-spacing: 1px; }
+.fplan-facts { display: flex; flex-wrap: wrap; gap: 8px 24px; margin-top: 14px; }
+.fplan-facts span { font-size: 13px; color: var(--muted); }
+.fplan-facts b { color: var(--text); font-weight: 600; margin-right: 4px; }
+
+
+/* ── Trailer structure drawing (side elevation blueprint) ─── */
+.tplan { margin-top: 8px; }
+.tplan-sub { margin: 2px 0 14px; font-size: 13px; }
+.tplan-svg { width: 100%; max-width: 640px; height: auto; display: block; margin: 0 auto; }
+.tp-ground { stroke: #b8bcc2; stroke-width: 2; }
+.tp-tire { fill: #2a2f36; stroke: #1b1f24; stroke-width: 2; }
+.tp-hub { fill: #cfd4da; }
+.tp-frame { stroke: #1b1f24; stroke-width: 4; fill: none; }
+.tp-frame.thin { stroke-width: 2; }
+.tp-body { fill: #e9edf2; stroke: #1b1f24; stroke-width: 3; }
+.tp-window { fill: #cfe3f7; stroke: #2f6fb0; stroke-width: 2; }
+.tp-dim { stroke: #6b7580; stroke-width: 1; }
+.tp-dimt { fill: #2a2f36; font-size: 13px; font-weight: 600; }
+.tplan-facts { display: flex; flex-wrap: wrap; gap: 8px 24px; margin-top: 14px; }
+.tplan-facts div { display: flex; gap: 6px; align-items: baseline; }
+.tplan-facts dt { color: var(--muted-2); font-size: 11px; text-transform: uppercase; letter-spacing: 0.5px; }
+.tplan-facts dd { margin: 0; color: var(--text); font-size: 14px; font-weight: 600; }
+
+
+/* ── Customer reviews (Trustpilot trust signal) ───────────────── */
+.reviews { margin: 56px 0 8px; }
+.reviews-head {
+  display: flex; justify-content: space-between; align-items: flex-end;
+  gap: 16px; flex-wrap: wrap; margin-bottom: 20px;
+}
+.reviews-head h2 { margin: 0 0 4px; }
+.tp-badge {
+  display: inline-flex; align-items: center; gap: 10px; text-decoration: none;
+  padding: 10px 14px; border: 1px solid var(--line); border-radius: 10px;
+  background: var(--bg-2); color: var(--text);
+}
+.tp-badge:hover { border-color: #00b67a; }
+.tp-badge-star { color: #00b67a; font-size: 20px; line-height: 1; }
+.tp-badge b { display: block; font-size: 14px; }
+.tp-badge small { color: var(--muted); font-size: 12px; }
+.reviews-grid {
+  display: grid; gap: 16px;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+}
+.review {
+  margin: 0; padding: 20px; border: 1px solid var(--line);
+  border-radius: var(--radius); background: var(--panel);
+  display: flex; flex-direction: column; gap: 10px;
+}
+.tp-stars { display: inline-flex; gap: 3px; background: #00b67a; padding: 4px; border-radius: 4px; width: max-content; }
+.tp-star { color: #ffffff; display: inline-flex; opacity: 0.55; }
+.tp-star.on { opacity: 1; }
+.review-title { font-weight: 700; color: var(--text); font-size: 15px; }
+.review-body { margin: 0; color: var(--muted); font-size: 14px; line-height: 1.55; }
+.review-by { display: flex; align-items: center; gap: 10px; margin-top: auto; padding-top: 6px; }
+.review-name { font-weight: 600; color: var(--text); font-size: 13.5px; }
+.review-verified { color: var(--good); font-size: 12px; }
+.reviews-cta { margin-top: 18px; }
+
+/* Home credibility + service-areas block (HomeInfo) */
+.hinfo { margin-top: 40px; }
+.hinfo-cols {
+  display: grid; grid-template-columns: repeat(3, 1fr);
+  gap: 26px; margin-top: 8px;
+}
+.hinfo-col h3 { font-size: 16px; margin: 0 0 10px; }
+.hinfo-p { color: var(--muted); font-size: 14px; line-height: 1.6; margin: 0; }
+.hinfo-list { list-style: none; margin: 0; padding: 0; }
+.hinfo-list li {
+  color: var(--muted); font-size: 14px; line-height: 1.55;
+  padding: 8px 0; border-top: 1px solid var(--line);
+}
+.hinfo-list li:first-child { border-top: 0; padding-top: 0; }
+.hinfo-list a { color: var(--text); font-weight: 600; text-decoration: none; }
+.hinfo-list a:hover { color: var(--accent); }
+.hinfo-areas {
+  margin-top: 30px; padding-top: 24px; border-top: 1px solid var(--line);
+}
+.hinfo-areas h3 { font-size: 16px; margin: 0 0 4px; }
+.hinfo-areas-sub { color: var(--muted); font-size: 14px; margin: 0 0 16px; }
+.hinfo-metros {
+  list-style: none; margin: 0; padding: 0;
+  display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px 20px;
+}
+.hinfo-metros li {
+  color: var(--muted); font-size: 14px; padding: 4px 0;
+}
+@media (max-width: 900px) {
+  .hinfo-cols { grid-template-columns: 1fr; gap: 22px; }
+  .hinfo-metros { grid-template-columns: repeat(2, 1fr); }
+}

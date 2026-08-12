@@ -21,11 +21,23 @@ const oswald = Oswald({
   display: "swap",
 });
 
-export const metadata = {
-  title: "Ironwood Equipment LLC — Heavy-Duty Equipment, Freight-Delivered",
-  description:
-    "Shipping containers, steel structures, trailers and farm & ranch gear — built for work, freight-delivered to your gate.",
-};
+export function generateMetadata() {
+  const region = activeRegion();
+  return {
+    title: "Ironwood Equipment LLC — Heavy-Duty Equipment, Freight-Delivered",
+    description:
+      "Shipping containers, steel structures, trailers and farm & ranch gear — built for work, freight-delivered to your gate.",
+    // Google Merchant Center / Search Console site verification, per region.
+    // EU (ironwoodequipeu.com) claim token — only emitted on the EU deployment.
+    ...(region.code === "EU"
+      ? {
+          verification: {
+            google: "B62gNEPcJ_pl9zdHsusxepR1W4UbCR79wjy4ch__iYo",
+          },
+        }
+      : {}),
+  };
+}
 
 export default function RootLayout({ children }: { children: ReactNode }) {
   const region = activeRegion();

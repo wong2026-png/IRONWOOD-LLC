@@ -2133,81 +2133,79 @@ export const products: Product[] = [
     }
   },
   {
-    "slug": "simpson-megashot-3200psi-gas-washer",
-    "title": "Simpson MegaShot 3200 PSI Gas Pressure Washer",
-    "brand": "Simpson",
-    "groupSlug": "outdoor-power",
-    "subcategorySlug": "pressure-washers",
-    "condition": "new",
-    "shortDescription": "A 3200 PSI, 2.4 GPM gas washer with a 25ft hose for driveways, siding, and decks that electrics can't match.",
-    "description": "The Simpson MegaShot 3200 PSI is a gas pressure washer sized for serious residential cleaning. Its OHV gas engine drives 3200 PSI at 2.4 GPM, enough force to strip a season of grime off concrete, lift dirt out of siding, and clean a deck before staining. A 25ft high-pressure hose gives you reach to work around a vehicle or down a length of fence without dragging the machine every few feet, and at 27kg it wheels where you need it. Put it to work on a driveway or garage floor, house siding and soffits, or a deck and patio ahead of sealing. Gas power means it cleans harder than an electric unit and goes anywhere without a cord, at the cost of engine maintenance and fuel. Match the 3200 PSI rating to home exterior surfaces; use lower-pressure tips and stand back on siding and softer materials to avoid gouging. Keep fresh fuel in it, and flush the pump before winter storage.",
-    "specs": {
-      "engine": "OHV Gas Engine",
-      "maxPSI": "3200 PSI",
-      "maxGPM": "2.4 GPM",
-      "hoseLength": "25 ft"
-    },
-    "images": [
-      "/img/placeholder.svg"
-    ],
-    "weightKg": 27,
-    "oversized": false,
-    "offers": {
-      "US": {
-        "available": false,
-        "priceMinor": 39900,
-        "sku": "IW-OPE-057"
-      },
-      "EU": {
-        "available": false,
-        "priceMinor": 39900,
-        "sku": "IW-OPE-057"
-      },
-      "AU": {
-        "available": true,
-        "priceMinor": 53900,
-        "sku": "IW-OPE-057"
-      }
-    }
-  },
+ "slug": "simpson-megashot-3200psi-gas-washer",
+ "title": "3200 PSI Gas Pressure Washer",
+ "groupSlug": "outdoor-power",
+ "subcategorySlug": "pressure-washers",
+ "condition": "new",
+ "shortDescription": "A 3200 PSI, 2.4 GPM gas washer with a 25ft hose for driveways, siding, and decks that electrics can't match.",
+ "description": "The 3200 PSI is a gas pressure washer sized for serious residential cleaning. Its OHV gas engine drives 3200 PSI at 2.4 GPM, enough force to strip a season of grime off concrete, lift dirt out of siding, and clean a deck before staining. A 25ft high-pressure hose gives you reach to work around a vehicle or down a length of fence without dragging the machine every few feet, and at 27kg it wheels where you need it. Put it to work on a driveway or garage floor, house siding and soffits, or a deck and patio ahead of sealing. Gas power means it cleans harder than an electric unit and goes anywhere without a cord, at the cost of engine maintenance and fuel. Match the 3200 PSI rating to home exterior surfaces; use lower-pressure tips and stand back on siding and softer materials to avoid gouging. Keep fresh fuel in it, and flush the pump before winter storage.",
+ "specs": {
+ "engine": "OHV Gas Engine",
+ "maxPSI": "3200 PSI",
+ "maxGPM": "2.4 GPM",
+ "hoseLength": "25 ft"
+ },
+ "images": [
+ "/img/placeholder.svg"
+ ],
+ "weightKg": 27,
+ "oversized": false,
+ "offers": {
+ "US": {
+ "available": false,
+ "priceMinor": 39900,
+ "sku": "IW-OPE-057"
+ },
+ "EU": {
+ "available": false,
+ "priceMinor": 39900,
+ "sku": "IW-OPE-057"
+ },
+ "AU": {
+ "available": true,
+ "priceMinor": 53900,
+ "sku": "IW-OPE-057"
+ }
+ }
+ },
   {
-    "slug": "generac-3400psi-gas-pressure-washer",
-    "title": "Generac 3400 PSI Gas Pressure Washer",
-    "brand": "Generac",
-    "groupSlug": "outdoor-power",
-    "subcategorySlug": "pressure-washers",
-    "condition": "new",
-    "shortDescription": "A 3400 PSI, 2.6 GPM gas washer with a PowerDial tip that adjusts pressure at the wand without swapping nozzles.",
-    "description": "The Generac 3400 PSI gas pressure washer puts pressure adjustment right at the wand with its PowerDial spray tip, so you turn the dial instead of stopping to swap nozzles between surfaces. Its OHV gas engine delivers 3400 PSI at 2.6 GPM, backed by an axial cam pump built to hold up to regular seasonal use. That combination handles the range of home exterior jobs: blasting caked dirt off a driveway, soft-washing siding at a lower setting, and cleaning a deck or fence without the constant tip changes. At 29kg it rolls around the property on its own wheels. Use it to prep concrete before sealing, clean equipment and mowers, or knock down algae on a shaded patio. Match the 3400 PSI to hard outdoor surfaces and back the dial down for siding and painted wood so you clean without stripping. Keep fresh fuel in it, check the pump oil, and flush the pump before storing it for winter.",
-    "specs": {
-      "engine": "OHV Gas Engine",
-      "maxPSI": "3400 PSI",
-      "maxGPM": "2.6 GPM",
-      "nozzle": "PowerDial Adjustable"
-    },
-    "images": [
-      "/img/placeholder.svg"
-    ],
-    "weightKg": 29,
-    "oversized": false,
-    "offers": {
-      "US": {
-        "available": false,
-        "priceMinor": 44900,
-        "sku": "IW-OPE-058"
-      },
-      "EU": {
-        "available": false,
-        "priceMinor": 44900,
-        "sku": "IW-OPE-058"
-      },
-      "AU": {
-        "available": true,
-        "priceMinor": 60600,
-        "sku": "IW-OPE-058"
-      }
-    }
-  },
+ "slug": "generac-3400psi-gas-pressure-washer",
+ "title": "3400 PSI Gas Pressure Washer",
+ "groupSlug": "outdoor-power",
+ "subcategorySlug": "pressure-washers",
+ "condition": "new",
+ "shortDescription": "A 3400 PSI, 2.6 GPM gas washer with a PowerDial tip that adjusts pressure at the wand without swapping nozzles.",
+ "description": "The 3400 PSI gas pressure washer puts pressure adjustment right at the wand with its PowerDial spray tip, so you turn the dial instead of stopping to swap nozzles between surfaces. Its OHV gas engine delivers 3400 PSI at 2.6 GPM, backed by an axial cam pump built to hold up to regular seasonal use. That combination handles the range of home exterior jobs: blasting caked dirt off a driveway, soft-washing siding at a lower setting, and cleaning a deck or fence without the constant tip changes. At 29kg it rolls around the property on its own wheels. Use it to prep concrete before sealing, clean equipment and mowers, or knock down algae on a shaded patio. Match the 3400 PSI to hard outdoor surfaces and back the dial down for siding and painted wood so you clean without stripping. Keep fresh fuel in it, check the pump oil, and flush the pump before storing it for winter.",
+ "specs": {
+ "engine": "OHV Gas Engine",
+ "maxPSI": "3400 PSI",
+ "maxGPM": "2.6 GPM",
+ "nozzle": "PowerDial Adjustable"
+ },
+ "images": [
+ "/img/placeholder.svg"
+ ],
+ "weightKg": 29,
+ "oversized": false,
+ "offers": {
+ "US": {
+ "available": false,
+ "priceMinor": 44900,
+ "sku": "IW-OPE-058"
+ },
+ "EU": {
+ "available": false,
+ "priceMinor": 44900,
+ "sku": "IW-OPE-058"
+ },
+ "AU": {
+ "available": true,
+ "priceMinor": 60600,
+ "sku": "IW-OPE-058"
+ }
+ }
+ },
   {
     "slug": "simpson-powershot-4400psi-commercial-washer",
     "title": "Simpson PowerShot 4400 PSI Commercial Pressure Washer",
@@ -2247,157 +2245,153 @@ export const products: Product[] = [
     }
   },
   {
-    "slug": "generac-onewash-3600psi-pressure-washer",
-    "title": "Generac OneWash 3600 PSI Pressure Washer",
-    "brand": "Generac",
-    "groupSlug": "outdoor-power",
-    "subcategorySlug": "pressure-washers",
-    "condition": "new",
-    "shortDescription": "A 3600 PSI, 2.6 GPM gas washer whose OneWash rotating dial sets pressure and detergent from a single nozzle.",
-    "description": "The Generac OneWash 3600 PSI replaces the fumble of swapping spray tips with a single rotating dial nozzle: turn it to set pressure and detergent draw without stopping the job. Its OHV gas engine delivers 3600 PSI at 2.6 GPM, enough to run from soft-wash siding at the low end to hard-surface driveway cleaning at the top, all from one nozzle. At 25kg it's on the lighter side for a gas unit and wheels around the property easily. Use it to clean a driveway and walkways, wash siding and soffits, or degrease equipment and a garage floor. The single-dial setup suits the owner who wants to move between surfaces fast without keeping track of loose tips; back the pressure down for siding and painted wood to avoid damage. Match the 3600 PSI to exterior home surfaces, keep fresh fuel in the tank, check the pump oil, and flush the pump before winter storage so it's ready next season.",
-    "specs": {
-      "engine": "OHV Gas Engine",
-      "maxPSI": "3600 PSI",
-      "maxGPM": "2.6 GPM",
-      "nozzle": "OneWash Rotating Dial"
-    },
-    "images": [
-      "/img/placeholder.svg"
-    ],
-    "weightKg": 25,
-    "oversized": false,
-    "offers": {
-      "US": {
-        "available": false,
-        "priceMinor": 59900,
-        "sku": "IW-OPE-060"
-      },
-      "EU": {
-        "available": false,
-        "priceMinor": 59900,
-        "sku": "IW-OPE-060"
-      },
-      "AU": {
-        "available": true,
-        "priceMinor": 80900,
-        "sku": "IW-OPE-060"
-      }
-    }
-  },
+ "slug": "generac-onewash-3600psi-pressure-washer",
+ "title": "3600 PSI Gas Pressure Washer",
+ "groupSlug": "outdoor-power",
+ "subcategorySlug": "pressure-washers",
+ "condition": "new",
+ "shortDescription": "A 3600 PSI, 2.6 GPM gas washer whose rotating dial sets pressure and detergent from a single nozzle.",
+ "description": "The 3600 PSI replaces the fumble of swapping spray tips with a single rotating dial nozzle: turn it to set pressure and detergent draw without stopping the job. Its OHV gas engine delivers 3600 PSI at 2.6 GPM, enough to run from soft-wash siding at the low end to hard-surface driveway cleaning at the top, all from one nozzle. At 25kg it's on the lighter side for a gas unit and wheels around the property easily. Use it to clean a driveway and walkways, wash siding and soffits, or degrease equipment and a garage floor. The single-dial setup suits the owner who wants to move between surfaces fast without keeping track of loose tips; back the pressure down for siding and painted wood to avoid damage. Match the 3600 PSI to exterior home surfaces, keep fresh fuel in the tank, check the pump oil, and flush the pump before winter storage so it's ready next season.",
+ "specs": {
+ "engine": "OHV Gas Engine",
+ "maxPSI": "3600 PSI",
+ "maxGPM": "2.6 GPM",
+ "nozzle": "Rotating Dial"
+ },
+ "images": [
+ "/img/placeholder.svg"
+ ],
+ "weightKg": 25,
+ "oversized": false,
+ "offers": {
+ "US": {
+ "available": false,
+ "priceMinor": 59900,
+ "sku": "IW-OPE-060"
+ },
+ "EU": {
+ "available": false,
+ "priceMinor": 59900,
+ "sku": "IW-OPE-060"
+ },
+ "AU": {
+ "available": true,
+ "priceMinor": 80900,
+ "sku": "IW-OPE-060"
+ }
+ }
+ },
   {
-    "slug": "simpson-cleanmachine-2800psi-electric-washer",
-    "title": "Simpson Cleanmachine 2800 PSI Electric Pressure Washer",
-    "brand": "Simpson",
-    "groupSlug": "outdoor-power",
-    "subcategorySlug": "pressure-washers",
-    "condition": "new",
-    "shortDescription": "A 2800 PSI, 2.3 GPM electric washer with a 35ft cord and 9kg frame for quiet, gas-free cleaning at home.",
-    "description": "The Simpson Cleanmachine 2800 PSI is an electric pressure washer for the owner who wants real cleaning power without gas engine upkeep, noise, or fumes. A 14.5A electric motor delivers 2800 PSI at 2.3 GPM; plug it into a standard outlet and it's ready, with nothing to prime, mix, or pull-start. A 35ft power cord plus the hose gives you range to work around a car or across a patio, and at just 9kg it's light enough to carry up steps or hang on a hook. Put it to work on siding, decks, patios, and driveways, or on cars and outdoor furniture where you want control over full gas pressure. Electric suits close-to-the-house work and buyers without space to store and maintain a gas unit; it won't match a gas machine's force on heavy concrete grime. Keep it out of freezing conditions, use a heavy-gauge extension cord if you must add one, and drain the pump before storage.",
-    "specs": {
-      "motor": "14.5A Electric",
-      "maxPSI": "2800 PSI",
-      "maxGPM": "2.3 GPM",
-      "cordLength": "35 ft"
-    },
-    "images": [
-      "/img/placeholder.svg"
-    ],
-    "weightKg": 9,
-    "oversized": false,
-    "offers": {
-      "US": {
-        "available": false,
-        "priceMinor": 19900,
-        "sku": "IW-OPE-061"
-      },
-      "EU": {
-        "available": false,
-        "priceMinor": 19900,
-        "sku": "IW-OPE-061"
-      },
-      "AU": {
-        "available": true,
-        "priceMinor": 26900,
-        "sku": "IW-OPE-061"
-      }
-    }
-  },
+ "slug": "simpson-cleanmachine-2800psi-electric-washer",
+ "title": "2800 PSI Electric Pressure Washer",
+ "groupSlug": "outdoor-power",
+ "subcategorySlug": "pressure-washers",
+ "condition": "new",
+ "shortDescription": "A 2800 PSI, 2.3 GPM electric washer with a 35ft cord and 9kg frame for quiet, gas-free cleaning at home.",
+ "description": "The Cleanmachine 2800 PSI is an electric pressure washer for the owner who wants real cleaning power without gas engine upkeep, noise, or fumes. A 14.5A electric motor delivers 2800 PSI at 2.3 GPM; plug it into a standard outlet and it's ready, with nothing to prime, mix, or pull-start. A 35ft power cord plus the hose gives you range to work around a car or across a patio, and at just 9kg it's light enough to carry up steps or hang on a hook. Put it to work on siding, decks, patios, and driveways, or on cars and outdoor furniture where you want control over full gas pressure. Electric suits close-to-the-house work and buyers without space to store and maintain a gas unit; it won't match a gas machine's force on heavy concrete grime. Keep it out of freezing conditions, use a heavy-gauge extension cord if you must add one, and drain the pump before storage.",
+ "specs": {
+ "motor": "14.5A Electric",
+ "maxPSI": "2800 PSI",
+ "maxGPM": "2.3 GPM",
+ "cordLength": "35 ft"
+ },
+ "images": [
+ "/img/placeholder.svg"
+ ],
+ "weightKg": 9,
+ "oversized": false,
+ "offers": {
+ "US": {
+ "available": false,
+ "priceMinor": 19900,
+ "sku": "IW-OPE-061"
+ },
+ "EU": {
+ "available": false,
+ "priceMinor": 19900,
+ "sku": "IW-OPE-061"
+ },
+ "AU": {
+ "available": true,
+ "priceMinor": 26900,
+ "sku": "IW-OPE-061"
+ }
+ }
+ },
   {
-    "slug": "generac-speedwash-3200psi-pressure-washer",
-    "title": "Generac SpeedWash 3200 PSI Pressure Washer",
-    "brand": "Generac",
-    "groupSlug": "outdoor-power",
-    "subcategorySlug": "pressure-washers",
-    "condition": "new",
-    "shortDescription": "A 3200 PSI, 2.7 GPM gas washer with a built-in turbo nozzle, hose reel, and telescoping handle for faster cleaning.",
-    "description": "The Generac SpeedWash 3200 PSI is built around speed: its integrated turbo nozzle cleans roughly 40% faster than a standard fan tip by combining high pressure with a rotating cone pattern. An OHV gas engine puts out 3200 PSI at 2.7 GPM, and the higher flow rate helps rinse loosened dirt away as you work. A telescoping handle and onboard hose reel keep the setup tidy and make it quick to roll out, work, and pack up, and at 24kg it moves easily around the property. Use it to clean a driveway and walkways fast, wash siding and fencing, or knock grime off patio furniture and equipment. The built-in turbo nozzle earns its place on tough, hard surfaces; step down to a wider fan tip and back off on siding and softer materials. Keep fresh fuel in the tank, check the pump oil, and flush the pump before storing it over winter so it starts clean next season.",
-    "specs": {
-      "engine": "OHV Gas Engine",
-      "maxPSI": "3200 PSI",
-      "maxGPM": "2.7 GPM",
-      "nozzle": "Integrated Turbo Nozzle"
-    },
-    "images": [
-      "/img/placeholder.svg"
-    ],
-    "weightKg": 24,
-    "oversized": false,
-    "offers": {
-      "US": {
-        "available": false,
-        "priceMinor": 42900,
-        "sku": "IW-OPE-062"
-      },
-      "EU": {
-        "available": false,
-        "priceMinor": 42900,
-        "sku": "IW-OPE-062"
-      },
-      "AU": {
-        "available": true,
-        "priceMinor": 57900,
-        "sku": "IW-OPE-062"
-      }
-    }
-  },
+ "slug": "generac-speedwash-3200psi-pressure-washer",
+ "title": "3200 PSI Gas Pressure Washer",
+ "groupSlug": "outdoor-power",
+ "subcategorySlug": "pressure-washers",
+ "condition": "new",
+ "shortDescription": "A 3200 PSI, 2.7 GPM gas washer with a built-in turbo nozzle, hose reel, and telescoping handle for faster cleaning.",
+ "description": "The 3200 PSI is built around speed: its integrated turbo nozzle cleans roughly 40% faster than a standard fan tip by combining high pressure with a rotating cone pattern. An OHV gas engine puts out 3200 PSI at 2.7 GPM, and the higher flow rate helps rinse loosened dirt away as you work. A telescoping handle and onboard hose reel keep the setup tidy and make it quick to roll out, work, and pack up, and at 24kg it moves easily around the property. Use it to clean a driveway and walkways fast, wash siding and fencing, or knock grime off patio furniture and equipment. The built-in turbo nozzle earns its place on tough, hard surfaces; step down to a wider fan tip and back off on siding and softer materials. Keep fresh fuel in the tank, check the pump oil, and flush the pump before storing it over winter so it starts clean next season.",
+ "specs": {
+ "engine": "OHV Gas Engine",
+ "maxPSI": "3200 PSI",
+ "maxGPM": "2.7 GPM",
+ "nozzle": "Integrated Turbo Nozzle"
+ },
+ "images": [
+ "/img/placeholder.svg"
+ ],
+ "weightKg": 24,
+ "oversized": false,
+ "offers": {
+ "US": {
+ "available": false,
+ "priceMinor": 42900,
+ "sku": "IW-OPE-062"
+ },
+ "EU": {
+ "available": false,
+ "priceMinor": 42900,
+ "sku": "IW-OPE-062"
+ },
+ "AU": {
+ "available": true,
+ "priceMinor": 57900,
+ "sku": "IW-OPE-062"
+ }
+ }
+ },
   {
-    "slug": "simpson-trisurface-3300psi-pressure-washer",
-    "title": "Simpson Trisurface 3300 PSI Pressure Washer",
-    "brand": "Simpson",
-    "groupSlug": "outdoor-power",
-    "subcategorySlug": "pressure-washers",
-    "condition": "new",
-    "shortDescription": "A 3300 PSI, 2.4 GPM gas washer bundled with a 15in surface cleaner for streak-free driveways and flat concrete.",
-    "description": "The Simpson Trisurface 3300 PSI ships with the attachment that makes large flat surfaces quick work: a 15in surface cleaner. Instead of streaking back and forth with a wand, the surface cleaner spins two nozzles under a shroud to clean a wide path evenly, so a driveway comes out uniform without zebra stripes. An OHV gas engine drives 3300 PSI at 2.4 GPM through both the standard wand and the surface cleaner. Use it to clean a concrete driveway, a garage floor, a pool deck, or a paved patio in a fraction of the time a wand takes, then switch to the wand for siding, fencing, and detail work. The bundled surface cleaner is the reason to buy this package over a bare washer, so it suits owners with real square footage of flat concrete. At 26kg it wheels around the property. Keep fresh fuel in it, check the pump oil, and flush the pump before winter storage.",
-    "specs": {
-      "engine": "OHV Gas Engine",
-      "maxPSI": "3300 PSI",
-      "maxGPM": "2.4 GPM",
-      "included": "15in Surface Cleaner"
-    },
-    "images": [
-      "/img/placeholder.svg"
-    ],
-    "weightKg": 26,
-    "oversized": false,
-    "offers": {
-      "US": {
-        "available": false,
-        "priceMinor": 47900,
-        "sku": "IW-OPE-063"
-      },
-      "EU": {
-        "available": false,
-        "priceMinor": 47900,
-        "sku": "IW-OPE-063"
-      },
-      "AU": {
-        "available": true,
-        "priceMinor": 64700,
-        "sku": "IW-OPE-063"
-      }
-    }
-  },
+ "slug": "simpson-trisurface-3300psi-pressure-washer",
+ "title": "3300 PSI Gas Pressure Washer",
+ "groupSlug": "outdoor-power",
+ "subcategorySlug": "pressure-washers",
+ "condition": "new",
+ "shortDescription": "A 3300 PSI, 2.4 GPM gas washer bundled with a 15in surface cleaner for streak-free driveways and flat concrete.",
+ "description": "The Trisurface 3300 PSI ships with the attachment that makes large flat surfaces quick work: a 15in surface cleaner. Instead of streaking back and forth with a wand, the surface cleaner spins two nozzles under a shroud to clean a wide path evenly, so a driveway comes out uniform without zebra stripes. An OHV gas engine drives 3300 PSI at 2.4 GPM through both the standard wand and the surface cleaner. Use it to clean a concrete driveway, a garage floor, a pool deck, or a paved patio in a fraction of the time a wand takes, then switch to the wand for siding, fencing, and detail work. The bundled surface cleaner is the reason to buy this package over a bare washer, so it suits owners with real square footage of flat concrete. At 26kg it wheels around the property. Keep fresh fuel in it, check the pump oil, and flush the pump before winter storage.",
+ "specs": {
+ "engine": "OHV Gas Engine",
+ "maxPSI": "3300 PSI",
+ "maxGPM": "2.4 GPM",
+ "included": "15in Surface Cleaner"
+ },
+ "images": [
+ "/img/placeholder.svg"
+ ],
+ "weightKg": 26,
+ "oversized": false,
+ "offers": {
+ "US": {
+ "available": false,
+ "priceMinor": 47900,
+ "sku": "IW-OPE-063"
+ },
+ "EU": {
+ "available": false,
+ "priceMinor": 47900,
+ "sku": "IW-OPE-063"
+ },
+ "AU": {
+ "available": true,
+ "priceMinor": 64700,
+ "sku": "IW-OPE-063"
+ }
+ }
+ },
   {
     "slug": "generac-guardian-22kw-standby-generator",
     "title": "Generac Guardian 22kW Home Standby Generator",

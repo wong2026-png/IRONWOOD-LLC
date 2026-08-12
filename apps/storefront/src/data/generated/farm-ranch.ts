@@ -155,43 +155,42 @@ export const products: Product[] = [
     }
   },
   {
-    "slug": "priefert-14ft-ranch-gate-freestanding",
-    "title": "Priefert 14 ft Ranch Ready Freestanding Gate",
-    "brand": "Priefert",
-    "groupSlug": "farm-ranch",
-    "subcategorySlug": "gates-panels-fencing",
-    "condition": "new",
-    "shortDescription": "A 14 ft heavy continuous-weld ranch gate on greaseable weld-on hinges, sized to clear tractors, trucks, and daily herd traffic.",
-    "description": "When a 10 ft opening chokes your equipment, this is the gate that fixes it. Priefert's 14 ft ranch gate is built from the same heavy-gauge continuous-weld steel as the brand's working pens, so the frame doesn't rack under its own 68 kg or under years of swinging. It stands 5 ft tall and rides on greaseable weld-on hinges, meaning you can shoot a grease gun into the pivot and keep it swinging free instead of grinding and dropping. Hang it at a main pasture entry, a hay-yard access, or any crossing where a tractor with an implement or a truck and gooseneck has to pass without a three-point turn. The extra width is the whole point, so weld or bolt the hinges to a post set deep enough to carry the load without leaning. It ships oversized freight. Verify your opening and hinge-post depth before install; a heavy gate on a shallow post sags fast.",
-    "specs": {
-      "width": "14 ft",
-      "height": "5 ft",
-      "material": "Heavy-gauge continuous-weld steel",
-      "hinges": "Greaseable, weld-on"
-    },
-    "images": [
-      "/img/placeholder.svg"
-    ],
-    "weightKg": 68,
-    "oversized": true,
-    "offers": {
-      "US": {
-        "available": true,
-        "priceMinor": 44999,
-        "sku": "IW-FRM-005"
-      },
-      "EU": {
-        "available": true,
-        "priceMinor": 44999,
-        "sku": "IW-FRM-005"
-      },
-      "AU": {
-        "available": true,
-        "priceMinor": 60700,
-        "sku": "IW-FRM-005"
-      }
-    }
-  },
+ "slug": "priefert-14ft-ranch-gate-freestanding",
+ "title": "14ft Freestanding Ranch Gate",
+ "groupSlug": "farm-ranch",
+ "subcategorySlug": "gates-panels-fencing",
+ "condition": "new",
+ "shortDescription": "A 14 ft heavy continuous-weld ranch gate on greaseable weld-on hinges, sized to clear tractors, trucks, and daily herd traffic.",
+ "description": "When a 10 ft opening chokes your equipment, this is the gate that fixes it. 's 14 ft ranch gate is built from the same heavy-gauge continuous-weld steel as the brand's working pens, so the frame doesn't rack under its own 68 kg or under years of swinging. It stands 5 ft tall and rides on greaseable weld-on hinges, meaning you can shoot a grease gun into the pivot and keep it swinging free instead of grinding and dropping. Hang it at a main pasture entry, a hay-yard access, or any crossing where a tractor with an implement or a truck and gooseneck has to pass without a three-point turn. The extra width is the whole point, so weld or bolt the hinges to a post set deep enough to carry the load without leaning. It ships oversized freight. Verify your opening and hinge-post depth before install; a heavy gate on a shallow post sags fast.",
+ "specs": {
+ "width": "14 ft",
+ "height": "5 ft",
+ "material": "Heavy-gauge continuous-weld steel",
+ "hinges": "Greaseable, weld-on"
+ },
+ "images": [
+ "/img/placeholder.svg"
+ ],
+ "weightKg": 68,
+ "oversized": true,
+ "offers": {
+ "US": {
+ "available": true,
+ "priceMinor": 44999,
+ "sku": "IW-FRM-005"
+ },
+ "EU": {
+ "available": true,
+ "priceMinor": 44999,
+ "sku": "IW-FRM-005"
+ },
+ "AU": {
+ "available": true,
+ "priceMinor": 60700,
+ "sku": "IW-FRM-005"
+ }
+ }
+ },
   {
     "slug": "behlen-4ft-walk-through-man-gate",
     "title": "Behlen Country 4 ft Walk-Through Man Gate",
@@ -457,42 +456,41 @@ export const products: Product[] = [
     }
   },
   {
-    "slug": "little-giant-125-lb-cattle-mineral-feeder",
-    "title": "Little Giant 125 lb Capacity Cattle Mineral Feeder",
-    "brand": "Little Giant",
-    "groupSlug": "farm-ranch",
-    "subcategorySlug": "feeders",
-    "condition": "new",
-    "shortDescription": "A 125 lb UV-stabilized poly mineral feeder with a weatherproof hinged lid that keeps loose supplement dry and free-choice.",
-    "description": "Free-choice mineral only works if it stays dry, because wet mineral cakes into a brick nobody licks. Little Giant's feeder holds 125 lb of loose mineral or protein supplement in a UV-stabilized poly body that won't rust or chalk out, and the weatherproof hinged lid seals rain off the top while cattle feed from the open trough below. That covered-top, open-bottom layout is what cuts the waste you get scattering mineral on the ground, where it blows off and gets trampled into the dirt. At 9 kg empty it's a genuine one-person carry, so you can reposition it to pull cattle to underused corners of a pasture or move it out of a mud hole after a storm. It isn't oversized freight and ships parcel. Set it on higher, drier ground, stake or weight it if your cattle are the pushy kind, and check the level on your feed schedule so a licked-dry feeder doesn't cost you intake.",
-    "specs": {
-      "capacity": "125 lb",
-      "material": "UV-stabilized polyethylene",
-      "lid": "Weatherproof hinged lid"
-    },
-    "images": [
-      "/img/placeholder.svg"
-    ],
-    "weightKg": 9,
-    "oversized": false,
-    "offers": {
-      "US": {
-        "available": true,
-        "priceMinor": 7999,
-        "sku": "IW-FRM-013"
-      },
-      "EU": {
-        "available": true,
-        "priceMinor": 7999,
-        "sku": "IW-FRM-013"
-      },
-      "AU": {
-        "available": true,
-        "priceMinor": 10800,
-        "sku": "IW-FRM-013"
-      }
-    }
-  },
+ "slug": "little-giant-125-lb-cattle-mineral-feeder",
+ "title": "125 lb Cattle Mineral Feeder",
+ "groupSlug": "farm-ranch",
+ "subcategorySlug": "feeders",
+ "condition": "new",
+ "shortDescription": "A 125 lb UV-stabilized poly mineral feeder with a weatherproof hinged lid that keeps loose supplement dry and free-choice.",
+ "description": "Free-choice mineral only works if it stays dry, because wet mineral cakes into a brick nobody licks. 's feeder holds 125 lb of loose mineral or protein supplement in a UV-stabilized poly body that won't rust or chalk out, and the weatherproof hinged lid seals rain off the top while cattle feed from the open trough below. That covered-top, open-bottom layout is what cuts the waste you get scattering mineral on the ground, where it blows off and gets trampled into the dirt. At 9 kg empty it's a genuine one-person carry, so you can reposition it to pull cattle to underused corners of a pasture or move it out of a mud hole after a storm. It isn't oversized freight and ships parcel. Set it on higher, drier ground, stake or weight it if your cattle are the pushy kind, and check the level on your feed schedule so a licked-dry feeder doesn't cost you intake.",
+ "specs": {
+ "capacity": "125 lb",
+ "material": "UV-stabilized polyethylene",
+ "lid": "Weatherproof hinged lid"
+ },
+ "images": [
+ "/img/placeholder.svg"
+ ],
+ "weightKg": 9,
+ "oversized": false,
+ "offers": {
+ "US": {
+ "available": true,
+ "priceMinor": 7999,
+ "sku": "IW-FRM-013"
+ },
+ "EU": {
+ "available": true,
+ "priceMinor": 7999,
+ "sku": "IW-FRM-013"
+ },
+ "AU": {
+ "available": true,
+ "priceMinor": 10800,
+ "sku": "IW-FRM-013"
+ }
+ }
+ },
   {
     "slug": "tarter-1-ton-creep-feeder",
     "title": "Tarter 1-Ton Creep Feeder for Calves and Lambs",
@@ -569,116 +567,113 @@ export const products: Product[] = [
     }
   },
   {
-    "slug": "little-giant-round-bale-hay-feeder",
-    "title": "Little Giant Round Bale Hay Feeder, 8 ft Diameter",
-    "brand": "Little Giant",
-    "groupSlug": "farm-ranch",
-    "subcategorySlug": "feeders",
-    "condition": "new",
-    "shortDescription": "An 8 ft galvanized ring feeder with a sloped closed bottom that stops cattle and horses from trampling and wasting round-bale hay.",
-    "description": "Set a round bale loose in a pasture and stock will stand on, foul, and waste as much as they eat. This Little Giant ring stops that. The 8 ft galvanized steel ring drops over a standard round bale so cattle and horses feed through the slats with their heads in and their feet out, which is the whole trick to cutting hay waste. The sloped, closed bottom is the upgrade that matters: it holds the bottom of the bale up off the ground and sheds rain and snowmelt away instead of letting the base rot into a wet mat nobody eats. Use it for winter feeding, drought supplementation, or any stretch you're rolling out round bales. At 62 kg it's a two-person set and ships oversized freight. Site it on firm, well-drained ground because the traffic around a feeder churns mud fast, and move it periodically to spread the wear and the manure instead of killing one spot of pasture.",
-    "specs": {
-      "diameter": "8 ft",
-      "material": "Galvanized steel",
-      "bale size": "Fits standard round bales"
-    },
-    "images": [
-      "/img/placeholder.svg"
-    ],
-    "weightKg": 62,
-    "oversized": true,
-    "offers": {
-      "US": {
-        "available": true,
-        "priceMinor": 39999,
-        "sku": "IW-FRM-016"
-      },
-      "EU": {
-        "available": true,
-        "priceMinor": 39999,
-        "sku": "IW-FRM-016"
-      },
-      "AU": {
-        "available": true,
-        "priceMinor": 54000,
-        "sku": "IW-FRM-016"
-      }
-    }
-  },
+ "slug": "little-giant-round-bale-hay-feeder",
+ "title": "Round Bale Hay Ring Feeder",
+ "groupSlug": "farm-ranch",
+ "subcategorySlug": "feeders",
+ "condition": "new",
+ "shortDescription": "An 8 ft galvanized ring feeder with a sloped closed bottom that stops cattle and horses from trampling and wasting round-bale hay.",
+ "description": "Set a round bale loose in a pasture and stock will stand on, foul, and waste as much as they eat. This ring stops that. The 8 ft galvanized steel ring drops over a standard round bale so cattle and horses feed through the slats with their heads in and their feet out, which is the whole trick to cutting hay waste. The sloped, closed bottom is the upgrade that matters: it holds the bottom of the bale up off the ground and sheds rain and snowmelt away instead of letting the base rot into a wet mat nobody eats. Use it for winter feeding, drought supplementation, or any stretch you're rolling out round bales. At 62 kg it's a two-person set and ships oversized freight. Site it on firm, well-drained ground because the traffic around a feeder churns mud fast, and move it periodically to spread the wear and the manure instead of killing one spot of pasture.",
+ "specs": {
+ "diameter": "8 ft",
+ "material": "Galvanized steel",
+ "bale size": "Fits standard round bales"
+ },
+ "images": [
+ "/img/placeholder.svg"
+ ],
+ "weightKg": 62,
+ "oversized": true,
+ "offers": {
+ "US": {
+ "available": true,
+ "priceMinor": 39999,
+ "sku": "IW-FRM-016"
+ },
+ "EU": {
+ "available": true,
+ "priceMinor": 39999,
+ "sku": "IW-FRM-016"
+ },
+ "AU": {
+ "available": true,
+ "priceMinor": 54000,
+ "sku": "IW-FRM-016"
+ }
+ }
+ },
   {
-    "slug": "rubbermaid-50-lb-cattle-mineral-feeder",
-    "title": "Rubbermaid 50 lb Cattle Mineral Feeder",
-    "brand": "Rubbermaid",
-    "groupSlug": "farm-ranch",
-    "subcategorySlug": "feeders",
-    "condition": "new",
-    "shortDescription": "A 50 lb molded-poly mineral feeder with a hinged weatherproof lid, light enough to carry across a multi-pasture rotation.",
-    "description": "This is the mineral feeder for the operation that moves. At 50 lb capacity in a molded polyethylene shell, it holds enough loose mineral for a small herd or a rotational group without becoming a two-person lift, and at 5 kg empty one hand carries it to the next paddock. The poly body won't rust out from the salt in mineral the way steel does, and the hinged weatherproof lid keeps rain off the supplement between refills so it doesn't cake. Run it as your grab-and-go feeder for cross-fenced paddocks, drop it with each group as you rotate ground, or keep it as the second feeder that follows a small bunch of stragglers. It isn't oversized freight and ships parcel. Set it on dry, higher ground, weight or stake it if your cattle rub, and size your refill to how fast the group licks it down; a 50 lb hopper empties quicker than a big one, so it wants more frequent checks on a full herd.",
-    "specs": {
-      "capacity": "50 lb",
-      "material": "Molded polyethylene",
-      "lid": "Hinged, weatherproof"
-    },
-    "images": [
-      "/img/placeholder.svg"
-    ],
-    "weightKg": 5,
-    "oversized": false,
-    "offers": {
-      "US": {
-        "available": true,
-        "priceMinor": 4999,
-        "sku": "IW-FRM-017"
-      },
-      "EU": {
-        "available": true,
-        "priceMinor": 4999,
-        "sku": "IW-FRM-017"
-      },
-      "AU": {
-        "available": true,
-        "priceMinor": 6700,
-        "sku": "IW-FRM-017"
-      }
-    }
-  },
+ "slug": "rubbermaid-50-lb-cattle-mineral-feeder",
+ "title": "50 lb Cattle Mineral Feeder",
+ "groupSlug": "farm-ranch",
+ "subcategorySlug": "feeders",
+ "condition": "new",
+ "shortDescription": "A 50 lb molded-poly mineral feeder with a hinged weatherproof lid, light enough to carry across a multi-pasture rotation.",
+ "description": "This is the mineral feeder for the operation that moves. At 50 lb capacity in a molded polyethylene shell, it holds enough loose mineral for a small herd or a rotational group without becoming a two-person lift, and at 5 kg empty one hand carries it to the next paddock. The poly body won't rust out from the salt in mineral the way steel does, and the hinged weatherproof lid keeps rain off the supplement between refills so it doesn't cake. Run it as your grab-and-go feeder for cross-fenced paddocks, drop it with each group as you rotate ground, or keep it as the second feeder that follows a small bunch of stragglers. It isn't oversized freight and ships parcel. Set it on dry, higher ground, weight or stake it if your cattle rub, and size your refill to how fast the group licks it down; a 50 lb hopper empties quicker than a big one, so it wants more frequent checks on a full herd.",
+ "specs": {
+ "capacity": "50 lb",
+ "material": "Molded polyethylene",
+ "lid": "Hinged, weatherproof"
+ },
+ "images": [
+ "/img/placeholder.svg"
+ ],
+ "weightKg": 5,
+ "oversized": false,
+ "offers": {
+ "US": {
+ "available": true,
+ "priceMinor": 4999,
+ "sku": "IW-FRM-017"
+ },
+ "EU": {
+ "available": true,
+ "priceMinor": 4999,
+ "sku": "IW-FRM-017"
+ },
+ "AU": {
+ "available": true,
+ "priceMinor": 6700,
+ "sku": "IW-FRM-017"
+ }
+ }
+ },
   {
-    "slug": "tarter-3-point-hay-ring-feeder",
-    "title": "Tarter 3-Point Hitch Hay Ring Feeder",
-    "brand": "Tarter",
-    "groupSlug": "farm-ranch",
-    "subcategorySlug": "feeders",
-    "condition": "new",
-    "shortDescription": "A galvanized hay ring built to mount a Category 1/2 3-point hitch so one operator sets and moves bales from the tractor seat.",
-    "description": "Feeding round bales usually takes a loader to place and a second person to strip the old ring, but this Tarter feeder mounts to a Category 1 or 2 three-point hitch so one operator does the whole job from the seat. Pick up the ring, carry it to fresh ground, set it over the next bale, and reposition it whenever the pad gets churned, all without stepping off the tractor. It's built from heavy-gauge galvanized steel that stands up to cattle leaning and pushing on it season after season, and it fits standard round bales. At 73 kg it's rated to ride the hitch, so match it to a tractor with the lift capacity and confirm your hitch is Category 1 or 2 before you order. It ships oversized freight. The real payoff is labor and mud control: because moving it is a one-person, one-minute job, you'll actually shift it often enough to spread wear instead of feeding the same rotted spot all winter.",
-    "specs": {
-      "mount": "Category 1/2 3-point hitch",
-      "material": "Galvanized steel",
-      "bale size": "Fits standard round bales"
-    },
-    "images": [
-      "/img/placeholder.svg"
-    ],
-    "weightKg": 73,
-    "oversized": true,
-    "offers": {
-      "US": {
-        "available": true,
-        "priceMinor": 54999,
-        "sku": "IW-FRM-018"
-      },
-      "EU": {
-        "available": true,
-        "priceMinor": 54999,
-        "sku": "IW-FRM-018"
-      },
-      "AU": {
-        "available": true,
-        "priceMinor": 74200,
-        "sku": "IW-FRM-018"
-      }
-    }
-  },
+ "slug": "tarter-3-point-hay-ring-feeder",
+ "title": "Hay Ring Bale Feeder",
+ "groupSlug": "farm-ranch",
+ "subcategorySlug": "feeders",
+ "condition": "new",
+ "shortDescription": "A galvanized hay ring built to mount a Category 1/2 3-point hitch so one operator sets and moves bales from the tractor seat.",
+ "description": "Feeding round bales usually takes a loader to place and a second person to strip the old ring, but this feeder mounts to a Category 1 or 2 three-point hitch so one operator does the whole job from the seat. Pick up the ring, carry it to fresh ground, set it over the next bale, and reposition it whenever the pad gets churned, all without stepping off the tractor. It's built from heavy-gauge galvanized steel that stands up to cattle leaning and pushing on it season after season, and it fits standard round bales. At 73 kg it's rated to ride the hitch, so match it to a tractor with the lift capacity and confirm your hitch is Category 1 or 2 before you order. It ships oversized freight. The real payoff is labor and mud control: because moving it is a one-person, one-minute job, you'll actually shift it often enough to spread wear instead of feeding the same rotted spot all winter.",
+ "specs": {
+ "mount": "Category 1/2 3-point hitch",
+ "material": "Galvanized steel",
+ "bale size": "Fits standard round bales"
+ },
+ "images": [
+ "/img/placeholder.svg"
+ ],
+ "weightKg": 73,
+ "oversized": true,
+ "offers": {
+ "US": {
+ "available": true,
+ "priceMinor": 54999,
+ "sku": "IW-FRM-018"
+ },
+ "EU": {
+ "available": true,
+ "priceMinor": 54999,
+ "sku": "IW-FRM-018"
+ },
+ "AU": {
+ "available": true,
+ "priceMinor": 74200,
+ "sku": "IW-FRM-018"
+ }
+ }
+ },
   {
     "slug": "little-giant-automatic-poultry-feeder-20lb",
     "title": "Little Giant 20 lb Automatic Poultry Feeder",

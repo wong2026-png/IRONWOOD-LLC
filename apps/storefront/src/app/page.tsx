@@ -6,6 +6,9 @@ import {
   websiteJsonLd,
 } from "@repo/seo";
 import { ProductCard } from "@/components/ProductCard";
+import { CustomerReviews } from "@/components/CustomerReviews";
+import { HomeInfo } from "@/components/HomeInfo";
+import { US_BLOG } from "@/data/us-blog";
 import { PRODUCTS } from "@/data/products";
 import { groupDescription, groupName } from "@/lib/i18n";
 import { regionTaxonomy } from "@/lib/nav";
@@ -19,7 +22,17 @@ export default function HomePage() {
   const region = activeRegion();
   const available = productsForRegion(PRODUCTS, region.code);
   const navGroups = regionTaxonomy();
-  const featured = available.slice(0, 8);
+  // Featured: round-robin across categories so the homepage shows real variety.
+  const groups = [...new Set(available.map((p) => p.groupSlug))].map((gs) =>
+    available.filter((p) => p.groupSlug === gs),
+  );
+  const featured: typeof available = [];
+  for (let i = 0; i < 12 && featured.length < 24; i++) {
+    for (const g of groups) {
+      const item = g[i];
+      if (item && featured.length < 24) featured.push(item);
+    }
+  }
   const unit = region.measurement === "imperial" ? "ZIP" : "postcode";
 
   return (
@@ -115,6 +128,28 @@ export default function HomePage() {
           <ProductCard key={p.slug} product={p} region={region} />
         ))}
       </div>
+
+      <CustomerReviews />
+
+      <HomeInfo region={region} />
+
+      <h2>Guides &amp; buying advice</h2>
+      <p className="muted" style={{ maxWidth: 720 }}>
+        Practical guides — how to buy horse and utility trailers, shop the used
+        market safely, and take delivery of containers and equipment.
+      </p>
+      <div className="tiles">
+        {US_BLOG.slice(0, 6).map((post) => (
+          <a key={post.slug} className="tile" href={`/blog/${post.slug}`}>
+            <div className="name">{post.title}</div>
+            <div className="desc">{post.excerpt}</div>
+            <div className="count">Read the guide →</div>
+          </a>
+        ))}
+      </div>
+      <p style={{ marginTop: 10, marginBottom: 8 }}>
+        <a className="btn ghost" href="/blog">See all guides</a>
+      </p>
 
       <a className="band alt" href="/tools">
         <div>

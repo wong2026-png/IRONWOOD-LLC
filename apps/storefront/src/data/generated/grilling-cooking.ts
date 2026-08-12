@@ -193,43 +193,42 @@ export const products: Product[] = [
     }
   },
   {
-    "slug": "pit-boss-sportsman-4-burner-gas-grill",
-    "title": "Pit Boss Sportsman 4-Burner Gas Grill - 627 Sq In Cooking Area",
-    "brand": "Pit Boss",
-    "groupSlug": "grilling-cooking",
-    "subcategorySlug": "gas-charcoal-grills",
-    "condition": "new",
-    "shortDescription": "Heavy-cart four-burner propane grill with 627 sq in of cast-iron cooking and independent burner control for big cooks.",
-    "description": "The Pit Boss Sportsman 4-Burner is a propane grill built for tailgates, jobsite lunches, and backyard cookouts that run big. Four stainless steel burners give you independent control across 627 sq in of porcelain-coated cast-iron cooking area, primary plus warming rack, so you can hold one zone hot and one for resting or keeping plates warm. Push-button ignition lights every burner without fuss, and the heavy-gauge steel cart keeps the propane tank, tools, and rubs organized and within reach. Total output is 40,000 BTU. This is the grill for a crew that eats together, a game-day setup that moves to the lot, or a shop cooker that stays outside. It runs liquid propane. At 55 kg it rolls where you need it and stays planted once parked. Season the cast iron and brush it hot to keep it feeding you for years; measure your patio and leave room to work all four burners.",
-    "specs": {
-      "cookingArea": "627 sq in (primary + warming rack)",
-      "btu": "40,000 BTU",
-      "fuel": "Liquid Propane",
-      "burners": "4 stainless steel burners"
-    },
-    "images": [
-      "/img/placeholder.svg"
-    ],
-    "weightKg": 55,
-    "oversized": false,
-    "offers": {
-      "US": {
-        "available": false,
-        "priceMinor": 44900,
-        "sku": "IW-GRL-006"
-      },
-      "EU": {
-        "available": false,
-        "priceMinor": 44900,
-        "sku": "IW-GRL-006"
-      },
-      "AU": {
-        "available": true,
-        "priceMinor": 60600,
-        "sku": "IW-GRL-006"
-      }
-    }
-  },
+ "slug": "pit-boss-sportsman-4-burner-gas-grill",
+ "title": "4-Burner Gas Grill",
+ "groupSlug": "grilling-cooking",
+ "subcategorySlug": "gas-charcoal-grills",
+ "condition": "new",
+ "shortDescription": "Heavy-cart four-burner propane grill with 627 sq in of cast-iron cooking and independent burner control for big cooks.",
+ "description": "The 4-Burner is a propane grill built for tailgates, jobsite lunches, and backyard cookouts that run big. Four stainless steel burners give you independent control across 627 sq in of porcelain-coated cast-iron cooking area, primary plus warming rack, so you can hold one zone hot and one for resting or keeping plates warm. Push-button ignition lights every burner without fuss, and the heavy-gauge steel cart keeps the propane tank, tools, and rubs organized and within reach. Total output is 40,000 BTU. This is the grill for a crew that eats together, a game-day setup that moves to the lot, or a shop cooker that stays outside. It runs liquid propane. At 55 kg it rolls where you need it and stays planted once parked. Season the cast iron and brush it hot to keep it feeding you for years; measure your patio and leave room to work all four burners.",
+ "specs": {
+ "cookingArea": "627 sq in (primary + warming rack)",
+ "btu": "40,000 BTU",
+ "fuel": "Liquid Propane",
+ "burners": "4 stainless steel burners"
+ },
+ "images": [
+ "/img/placeholder.svg"
+ ],
+ "weightKg": 55,
+ "oversized": false,
+ "offers": {
+ "US": {
+ "available": false,
+ "priceMinor": 44900,
+ "sku": "IW-GRL-006"
+ },
+ "EU": {
+ "available": false,
+ "priceMinor": 44900,
+ "sku": "IW-GRL-006"
+ },
+ "AU": {
+ "available": true,
+ "priceMinor": 60600,
+ "sku": "IW-GRL-006"
+ }
+ }
+ },
   {
     "slug": "traeger-ironwood-885-wood-pellet-grill",
     "title": "Traeger Ironwood 885 Wood Pellet Grill - 885 Sq In, 20lb Hopper",
@@ -1067,43 +1066,42 @@ export const products: Product[] = [
     }
   },
   {
-    "slug": "napoleon-pro-freestanding-outdoor-pizza-oven",
-    "title": "Napoleon Pro Freestanding Outdoor Pizza Oven - 22-Inch Stone, Propane",
-    "brand": "Napoleon",
-    "groupSlug": "grilling-cooking",
-    "subcategorySlug": "pizza-ovens",
-    "condition": "new",
-    "shortDescription": "Freestanding propane pizza oven with a 22-inch stone on a stainless cart, hitting 900 degrees on twin 36,000 BTU burners.",
-    "description": "The Napoleon Pro Freestanding Outdoor Pizza Oven is a permanent patio fixture, not a pack-away unit. A 22-inch cordierite stone sits in a stainless steel cart, and twin propane burners push 36,000 BTU to heat the dome to 900 degrees for consistent, back-to-back bakes even during a party. The large stone handles big pies and multiple cooks without a long recovery between launches. Locking caster wheels let you reposition it, and an enclosed cabinet below stores tools, peels, and the propane tank out of the weather. This is the oven for a buyer building a dedicated outdoor kitchen or a patio that hosts often and wants an always-ready pizza station. It runs liquid propane. At 90 kg and oversized, it ships freight and wants a permanent spot on a level slab with clearance. Give the stone a full preheat and keep the cabinet stocked. A serious, standing centerpiece for high-volume outdoor pizza.",
-    "specs": {
-      "cookingArea": "22-inch stone base",
-      "btu": "36,000 BTU",
-      "fuel": "Liquid Propane",
-      "maxTemp": "900°F"
-    },
-    "images": [
-      "/img/placeholder.svg"
-    ],
-    "weightKg": 90,
-    "oversized": true,
-    "offers": {
-      "US": {
-        "available": true,
-        "priceMinor": 219900,
-        "sku": "IW-GRL-029"
-      },
-      "EU": {
-        "available": false,
-        "priceMinor": 219900,
-        "sku": "IW-GRL-029"
-      },
-      "AU": {
-        "available": true,
-        "priceMinor": 296900,
-        "sku": "IW-GRL-029"
-      }
-    }
-  },
+ "slug": "napoleon-pro-freestanding-outdoor-pizza-oven",
+ "title": "Freestanding Outdoor Pizza Oven",
+ "groupSlug": "grilling-cooking",
+ "subcategorySlug": "pizza-ovens",
+ "condition": "new",
+ "shortDescription": "Freestanding propane pizza oven with a 22-inch stone on a stainless cart, hitting 900 degrees on twin 36,000 BTU burners.",
+ "description": "The Freestanding Outdoor Pizza Oven is a permanent patio fixture, not a pack-away unit. A 22-inch cordierite stone sits in a stainless steel cart, and twin propane burners push 36,000 BTU to heat the dome to 900 degrees for consistent, back-to-back bakes even during a party. The large stone handles big pies and multiple cooks without a long recovery between launches. Locking caster wheels let you reposition it, and an enclosed cabinet below stores tools, peels, and the propane tank out of the weather. This is the oven for a buyer building a dedicated outdoor kitchen or a patio that hosts often and wants an always-ready pizza station. It runs liquid propane. At 90 kg and oversized, it ships freight and wants a permanent spot on a level slab with clearance. Give the stone a full preheat and keep the cabinet stocked. A serious, standing centerpiece for high-volume outdoor pizza.",
+ "specs": {
+ "cookingArea": "22-inch stone base",
+ "btu": "36,000 BTU",
+ "fuel": "Liquid Propane",
+ "maxTemp": "900°F"
+ },
+ "images": [
+ "/img/placeholder.svg"
+ ],
+ "weightKg": 90,
+ "oversized": true,
+ "offers": {
+ "US": {
+ "available": true,
+ "priceMinor": 219900,
+ "sku": "IW-GRL-029"
+ },
+ "EU": {
+ "available": false,
+ "priceMinor": 219900,
+ "sku": "IW-GRL-029"
+ },
+ "AU": {
+ "available": true,
+ "priceMinor": 296900,
+ "sku": "IW-GRL-029"
+ }
+ }
+ },
   {
     "slug": "blackstone-patio-pizza-oven",
     "title": "Blackstone Patio Pizza Oven - 16-Inch Stone, 20,000 BTU",
@@ -1257,43 +1255,42 @@ export const products: Product[] = [
     }
   },
   {
-    "slug": "napoleon-outdoor-kitchen-island-built-in-grill",
-    "title": "Napoleon Outdoor Kitchen Island with Built-In Grill - 8ft Modular Island",
-    "brand": "Napoleon",
-    "groupSlug": "grilling-cooking",
-    "subcategorySlug": "fire-pits-kitchens",
-    "condition": "new",
-    "shortDescription": "8ft modular outdoor kitchen island with a built-in 60,000 BTU Napoleon grill, side burner, and stainless cabinetry.",
-    "description": "The Napoleon Outdoor Kitchen Island with Built-In Grill turns a backyard into a permanent cooking space. It runs 8 feet (96 inches) of modular cabinetry built around an integrated Napoleon gas grill rated at 60,000 BTU, with a side burner, prep counter, and storage bays worked into the layout. Weatherproof stainless steel doors and drawers keep tools, utensils, and the propane tank protected year-round, and the countertop bays are ready for granite or stone. The layout supports optional sink and refrigerator modules if you are building out a full entertaining setup. It runs liquid propane or natural gas for a fixed hookup. This is the freight-delivered centerpiece for a buyer building a dedicated outdoor kitchen, not a pack-away grill. At 350 kg and oversized, plan for freight delivery, a level and reinforced slab, and gas and any utility runs before it arrives. Measure your 8-foot run and clearances carefully; this is a permanent install that anchors the whole space.",
-    "specs": {
-      "dimensions": "8 ft (96 in) island length",
-      "btu": "60,000 BTU (built-in grill)",
-      "fuel": "Liquid Propane / Natural Gas",
-      "material": "Stainless steel cabinetry"
-    },
-    "images": [
-      "/img/placeholder.svg"
-    ],
-    "weightKg": 350,
-    "oversized": true,
-    "offers": {
-      "US": {
-        "available": true,
-        "priceMinor": 499900,
-        "sku": "IW-GRL-034"
-      },
-      "EU": {
-        "available": false,
-        "priceMinor": 499900,
-        "sku": "IW-GRL-034"
-      },
-      "AU": {
-        "available": true,
-        "priceMinor": 674900,
-        "sku": "IW-GRL-034"
-      }
-    }
-  },
+ "slug": "napoleon-outdoor-kitchen-island-built-in-grill",
+ "title": "Outdoor Kitchen Island with Built-In Grill",
+ "groupSlug": "grilling-cooking",
+ "subcategorySlug": "fire-pits-kitchens",
+ "condition": "new",
+ "shortDescription": "8ft modular outdoor kitchen island with a built-in 60,000 BTU grill, side burner, and stainless cabinetry.",
+ "description": "The Outdoor Kitchen Island with Built-In Grill turns a backyard into a permanent cooking space. It runs 8 feet (96 inches) of modular cabinetry built around an integrated gas grill rated at 60,000 BTU, with a side burner, prep counter, and storage bays worked into the layout. Weatherproof stainless steel doors and drawers keep tools, utensils, and the propane tank protected year-round, and the countertop bays are ready for granite or stone. The layout supports optional sink and refrigerator modules if you are building out a full entertaining setup. It runs liquid propane or natural gas for a fixed hookup. This is the freight-delivered centerpiece for a buyer building a dedicated outdoor kitchen, not a pack-away grill. At 350 kg and oversized, plan for freight delivery, a level and reinforced slab, and gas and any utility runs before it arrives. Measure your 8-foot run and clearances carefully; this is a permanent install that anchors the whole space.",
+ "specs": {
+ "dimensions": "8 ft (96 in) island length",
+ "btu": "60,000 BTU (built-in grill)",
+ "fuel": "Liquid Propane / Natural Gas",
+ "material": "Stainless steel cabinetry"
+ },
+ "images": [
+ "/img/placeholder.svg"
+ ],
+ "weightKg": 350,
+ "oversized": true,
+ "offers": {
+ "US": {
+ "available": true,
+ "priceMinor": 499900,
+ "sku": "IW-GRL-034"
+ },
+ "EU": {
+ "available": false,
+ "priceMinor": 499900,
+ "sku": "IW-GRL-034"
+ },
+ "AU": {
+ "available": true,
+ "priceMinor": 674900,
+ "sku": "IW-GRL-034"
+ }
+ }
+ },
   {
     "slug": "blackstone-outdoor-kitchen-griddle-island",
     "title": "Blackstone Outdoor Kitchen Griddle Island - 6ft Island, 36-Inch Griddle",
@@ -1333,51 +1330,50 @@ export const products: Product[] = [
     }
   },
   {
-    "slug": "camp-chef-sequoia-outdoor-kitchen-cart",
-    "title": "Camp Chef Sequoia Outdoor Kitchen Cart with Grill Box - Modular",
-    "brand": "Camp Chef",
-    "groupSlug": "grilling-cooking",
-    "subcategorySlug": "fire-pits-kitchens",
-    "condition": "new",
-    "shortDescription": "Modular 5ft outdoor kitchen cart pairing a 30,000 BTU Camp Chef grill box with prep counters and enclosed stainless storage.",
-    "description": "The Camp Chef Sequoia Outdoor Kitchen Cart pairs a dedicated grill box with modular prep counters and enclosed cabinet storage on a mobile stainless steel frame. The grill box runs 30,000 BTU, and the cart spans 5 feet (60 inches) with counter space to work and cabinets to stow tools, rubs, and the propane tank out of the weather. It is designed to accept Camp Chef's interchangeable cooking systems, so griddles, grill boxes, and side burners swap in as your cooking needs change, letting you build an outdoor kitchen in stages instead of all at once. Weatherproof stainless steel doors and drawers protect gear on an open patio. It runs liquid propane. This is the flexible, freight-delivered option for a buyer growing an outdoor kitchen over time. At 150 kg and oversized, plan for freight delivery and a level spot with clearance to work the full cart. Measure your 5-foot run, and it gives you a modular base you can keep adding to.",
-    "specs": {
-      "dimensions": "5 ft (60 in) cart length",
-      "btu": "30,000 BTU (grill box)",
-      "fuel": "Liquid Propane",
-      "material": "Stainless steel frame & doors"
-    },
-    "images": [
-      "/img/placeholder.svg"
-    ],
-    "weightKg": 150,
-    "oversized": true,
-    "offers": {
-      "US": {
-        "available": true,
-        "priceMinor": 189900,
-        "sku": "IW-GRL-036"
-      },
-      "EU": {
-        "available": false,
-        "priceMinor": 189900,
-        "sku": "IW-GRL-036"
-      },
-      "AU": {
-        "available": true,
-        "priceMinor": 256400,
-        "sku": "IW-GRL-036"
-      }
-    }
-  }
+ "slug": "camp-chef-sequoia-outdoor-kitchen-cart",
+ "title": "Outdoor Kitchen Cart",
+ "groupSlug": "grilling-cooking",
+ "subcategorySlug": "fire-pits-kitchens",
+ "condition": "new",
+ "shortDescription": "Modular 5ft outdoor kitchen cart pairing a 30,000 BTU grill box with prep counters and enclosed stainless storage.",
+ "description": "The Outdoor Kitchen Cart pairs a dedicated grill box with modular prep counters and enclosed cabinet storage on a mobile stainless steel frame. The grill box runs 30,000 BTU, and the cart spans 5 feet (60 inches) with counter space to work and cabinets to stow tools, rubs, and the propane tank out of the weather. It is designed to accept 's interchangeable cooking systems, so griddles, grill boxes, and side burners swap in as your cooking needs change, letting you build an outdoor kitchen in stages instead of all at once. Weatherproof stainless steel doors and drawers protect gear on an open patio. It runs liquid propane. This is the flexible, freight-delivered option for a buyer growing an outdoor kitchen over time. At 150 kg and oversized, plan for freight delivery and a level spot with clearance to work the full cart. Measure your 5-foot run, and it gives you a modular base you can keep adding to.",
+ "specs": {
+ "dimensions": "5 ft (60 in) cart length",
+ "btu": "30,000 BTU (grill box)",
+ "fuel": "Liquid Propane",
+ "material": "Stainless steel frame & doors"
+ },
+ "images": [
+ "/img/placeholder.svg"
+ ],
+ "weightKg": 150,
+ "oversized": true,
+ "offers": {
+ "US": {
+ "available": true,
+ "priceMinor": 189900,
+ "sku": "IW-GRL-036"
+ },
+ "EU": {
+ "available": false,
+ "priceMinor": 189900,
+ "sku": "IW-GRL-036"
+ },
+ "AU": {
+ "available": true,
+ "priceMinor": 256400,
+ "sku": "IW-GRL-036"
+ }
+ }
+ }
 ];
 
 export const categoryCopy: Record<string, string> = {
-  "grilling-cooking": "Ironwood carries grills, smokers, pellet cookers, griddles, pizza ovens, and outdoor kitchens across every fuel type. Every gas grill, offset smoker, and flat-top griddle ships to the US, EU, and AU at transparent bank-transfer pricing with no hidden fees. Outfitting a first apartment patio or building a full outdoor kitchen island, this lineup covers every fuel type, cooking area, and budget.",
-  "gas-charcoal-grills": "Gas and charcoal grills run from portable 22-inch charcoal kettles to full-size 4-burner propane grills with 600+ sq in of cooking area. Compare BTU output, burner count, and cooking area to find the right grill for weeknight dinners or weekend cookouts. Every grill ships at transparent, region-specific pricing across the US, EU, and AU.",
-  "pellet-grills": "Wood pellet grills deliver set-it-and-forget-it temperature control for smoking, roasting, and searing. Hopper capacity spans portable 8lb tailgate units to 22lb models built for all-day briskets and large gatherings. Every pellet grill listing includes cooking area, BTU, and hopper specs to match capacity to your household.",
-  "smokers": "Offset, vertical, and pellet smokers handle low-and-slow barbecue from backyard beginners to competition-style cooks. Cooking areas run from 300+ sq in vertical charcoal smokers to 1,280 sq in offset units with separate fireboxes. Fuel options span charcoal, propane, and hardwood pellets to match your preferred smoking style.",
-  "griddles": "Flat-top griddles run from tabletop 174 sq in accessories to full 720 sq in, 4-burner cooking stations built for breakfast, burgers, and stir-fry outdoors. Each griddle listing includes cooking area, BTU output, and burner count for comparing capacity across family meals or tailgate cooking. Portable and cart-mounted griddles ship parcel-friendly to the US, EU, and AU.",
-  "pizza-ovens": "Countertop and freestanding pizza ovens reach up to 950°F for authentic Neapolitan-style crusts in as little as 60 seconds. Choose gas, wood, charcoal, or multi-fuel models with stone bases from 12 to 22 inches. Compact countertop ovens ship parcel while freestanding cart-mounted ovens ship freight for permanent outdoor kitchen builds.",
-  "fire-pits-kitchens": "Smokeless fire pits sit alongside full outdoor kitchen islands and modular grill carts. Portable fire pits from 15 to 27 inches ship parcel for easy setup on any patio, while multi-foot outdoor kitchen islands with built-in grills and storage ship freight as complete backyard entertaining centerpieces. Every listing includes material, dimensions, and fuel type to help plan your outdoor living space."
+ "grilling-cooking": "Ironwood carries grills, smokers, pellet cookers, griddles, pizza ovens, and outdoor kitchens across every fuel type. Every gas grill, offset smoker, and flat-top griddle ships to the US, EU, and AU at transparent bank-transfer pricing with no hidden fees. Outfitting a first apartment patio or building a full outdoor kitchen island, this lineup covers every fuel type, cooking area, and budget.",
+ "gas-charcoal-grills": "Gas and charcoal grills run from portable 22-inch charcoal kettles to full-size 4-burner propane grills with 600+ sq in of cooking area. Compare BTU output, burner count, and cooking area to find the right grill for weeknight dinners or weekend cookouts. Every grill ships at transparent, region-specific pricing across the US, EU, and AU.",
+ "pellet-grills": "Wood pellet grills deliver set-it-and-forget-it temperature control for smoking, roasting, and searing. Hopper capacity spans portable 8lb tailgate units to 22lb models built for all-day briskets and large gatherings. Every pellet grill listing includes cooking area, BTU, and hopper specs to match capacity to your household.",
+ "smokers": "Offset, vertical, and pellet smokers handle low-and-slow barbecue from backyard beginners to competition-style cooks. Cooking areas run from 300+ sq in vertical charcoal smokers to 1,280 sq in offset units with separate fireboxes. Fuel options span charcoal, propane, and hardwood pellets to match your preferred smoking style.",
+ "griddles": "Flat-top griddles run from tabletop 174 sq in accessories to full 720 sq in, 4-burner cooking stations built for breakfast, burgers, and stir-fry outdoors. Each griddle listing includes cooking area, BTU output, and burner count for comparing capacity across family meals or tailgate cooking. Portable and cart-mounted griddles ship parcel-friendly to the US, EU, and AU.",
+ "pizza-ovens": "Countertop and freestanding pizza ovens reach up to 950°F for authentic Neapolitan-style crusts in as little as 60 seconds. Choose gas, wood, charcoal, or multi-fuel models with stone bases from 12 to 22 inches. Compact countertop ovens ship parcel while freestanding cart-mounted ovens ship freight for permanent outdoor kitchen builds.",
+ "fire-pits-kitchens": "Smokeless fire pits sit alongside full outdoor kitchen islands and modular grill carts. Portable fire pits from 15 to 27 inches ship parcel for easy setup on any patio, while multi-foot outdoor kitchen islands with built-in grills and storage ship freight as complete backyard entertaining centerpieces. Every listing includes material, dimensions, and fuel type to help plan your outdoor living space."
 };

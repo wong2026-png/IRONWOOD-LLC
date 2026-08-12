@@ -13,6 +13,8 @@ import { BRAND_INFO } from "@/data/brand-info";
 import { paypalConfigured } from "@/lib/paypal";
 import { productImage, productImages } from "@/lib/product-image";
 import { ProductGallery } from "@/components/ProductGallery";
+import { StructurePlan } from "@/components/StructurePlan";
+import { TrailerPlan } from "@/components/TrailerPlan";
 import { deProduct, groupName, subName, t } from "@/lib/i18n";
 import { activeRegion } from "@/lib/region";
 
@@ -171,6 +173,8 @@ export default async function ProductPage({
               </table>
             </>
           )}
+          <StructurePlan product={product} />
+          <TrailerPlan product={product} />
           {brandBlurb && (
             <>
               <h2>About {product.brand ?? "Our Containers"}</h2>

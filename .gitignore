@@ -8,12 +8,10 @@ dist/
 out/
 .turbo/
 
-# env — never commit real env; keep only the placeholder template
+# env
 .env
 .env.local
 .env*.local
-.env.*
-!.env.example
 
 # misc
 .DS_Store
@@ -23,17 +21,15 @@ npm-debug.log*
 
 # scraper output (raw competitor crawls)
 .recon-cache/
+.env*
 
 # fal.ai key + transient script data
 .falkey
 apps/storefront/scripts/products.json
 .hostingerkey
-
-# credentials — never commit (values live only in .env.local / Vercel / password manager)
 .gcp-sa.json
+
+# service accounts + registry token (hardened)
 .gsc-sa.json
 *-sa.json
 .npmrc
-recon/
-*.pem
-*.key
