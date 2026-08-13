@@ -96,7 +96,7 @@ const EU: RegionConfig = {
     ],
   },
   contact: {
-    phone: "",
+    phone: "+49 176 89800462",
     whatsapp: "",
     email: "sales@ironwoodequipeu.com",
     hours: "Mon–Fri, 9am–6pm CET",
