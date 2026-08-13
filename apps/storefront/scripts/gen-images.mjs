@@ -1,12 +1,14 @@
 import { readFileSync, writeFileSync, existsSync, mkdirSync } from "node:fs";
+import { fileURLToPath } from "node:url";
 
-// FAL key from a gitignored file so it never lands in chat or the repo.
-const KEY = readFileSync("/Users/mrwong/Downloads/websites/.falkey", "utf8").trim();
+// FAL key from the environment so it never lands in chat or the repo.
+const KEY = process.env.FAL_KEY;
+if (!KEY) throw new Error("FAL_KEY is not set. Export it before running this script.");
 const products = JSON.parse(
   readFileSync(new URL("./products.json", import.meta.url), "utf8"),
 );
 
-const OUT = "/Users/mrwong/Downloads/websites/apps/storefront/public/img/products";
+const OUT = fileURLToPath(new URL("../public/img/products", import.meta.url));
 mkdirSync(OUT, { recursive: true });
 
 // Generic, trademark-safe subject per subcategory (NO brand names / trade dress).
@@ -132,7 +134,7 @@ const manifest =
   `// Slugs that have a generated placeholder image in public/img/products/<slug>.jpg\n` +
   `export const IMAGE_SLUGS = new Set<string>(${JSON.stringify(done.sort())});\n`;
 writeFileSync(
-  "/Users/mrwong/Downloads/websites/apps/storefront/src/data/product-image-manifest.ts",
+  new URL("../src/data/product-image-manifest.ts", import.meta.url),
   manifest,
 );
 

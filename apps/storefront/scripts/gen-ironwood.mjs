@@ -1,8 +1,10 @@
 import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
-const KEY = readFileSync("/Users/mrwong/Downloads/websites/Moho/.falkey", "utf8").trim();
+import { fileURLToPath } from "node:url";
+const KEY = process.env.FAL_KEY;
+if (!KEY) throw new Error("FAL_KEY is not set. Export it before running this script.");
 const products = JSON.parse(readFileSync(new URL("./products.json", import.meta.url), "utf8"));
 const SUBJECT = JSON.parse(readFileSync(new URL("./subjects.json", import.meta.url), "utf8"));
-const OUT = "/Users/mrwong/Downloads/websites/Moho/apps/storefront/public/img/products";
+const OUT = fileURLToPath(new URL("../public/img/products", import.meta.url));
 mkdirSync(OUT, { recursive: true });
 
 function buildPrompt(p) {

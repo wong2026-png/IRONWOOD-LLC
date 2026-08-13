@@ -1,8 +1,10 @@
 import { readFileSync, writeFileSync, existsSync, mkdirSync } from "node:fs";
+import { fileURLToPath } from "node:url";
 
 // Regenerate a targeted list of product images at higher quality.
 // Put one product slug per line in scripts/regen-list.txt, then run this.
-const KEY = readFileSync("/Users/mrwong/Downloads/websites/.falkey", "utf8").trim();
+const KEY = process.env.FAL_KEY;
+if (!KEY) throw new Error("FAL_KEY is not set. Export it before running this script.");
 const products = JSON.parse(
   readFileSync(new URL("./products.json", import.meta.url), "utf8"),
 );
@@ -13,7 +15,7 @@ const list = readFileSync(new URL("./regen-list.txt", import.meta.url), "utf8")
   .map((s) => s.trim())
   .filter(Boolean);
 
-const OUT = "/Users/mrwong/Downloads/websites/apps/storefront/public/img/products";
+const OUT = fileURLToPath(new URL("../public/img/products", import.meta.url));
 mkdirSync(OUT, { recursive: true });
 
 // Reuse the same generic, trademark-safe subjects as gen-images.mjs.
