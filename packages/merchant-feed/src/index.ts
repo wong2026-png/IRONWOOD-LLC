@@ -58,8 +58,9 @@ export function buildMerchantFeed(
     // compact tractors both get classified as vehicles and disapproved.
     if (
       p.groupSlug === "powersports" ||
-      p.groupSlug === "trailers-towables" || // motor-vehicle policy — sold on-site, not Google Shopping
-      p.subcategorySlug === "compact-tractors"
+      p.subcategorySlug === "compact-tractors" ||
+      // genuine self-propelled motor vehicles are prohibited; towable trailers are allowed
+      /\b(dump\s*truck|kenworth|freightliner|peterbilt|\bmack\b|tractor\s*unit|semi[- ]?truck)\b/i.test(p.title)
     )
       continue;
     const offer = p.offers[region.code]!;
