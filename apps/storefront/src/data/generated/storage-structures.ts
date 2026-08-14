@@ -36,7 +36,7 @@ export const products: Product[] = [
       "Dimensions": "20ft x 9ft",
       "Best for": "Large-crew construction welfare; Industrial and plant sites; High-traffic event sanitation; Remote worksite deployment; Long-term project facilities; Rugged all-weather use",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e4112ce0-41-Steel-Toilet-Cabin-20Ft-x-9Ft..png?v=1786519871", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/9fdef01f-41-Steel-Toilet-Cabin-20Ft-x-9Ft1-1.jpg?v=1786519871", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/33a9cd8d-41-Steel-Toilet-Cabin-20Ft-x-9Ft2-1.jpg?v=1786519871"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/9fdef01f-41-Steel-Toilet-Cabin-20Ft-x-9Ft1-1.jpg?v=1786519871", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/33a9cd8d-41-Steel-Toilet-Cabin-20Ft-x-9Ft2-1.jpg?v=1786519871", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e4112ce0-41-Steel-Toilet-Cabin-20Ft-x-9Ft..png?v=1786519871"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 730000, sku: "IW-STR-0002" },
@@ -57,7 +57,7 @@ export const products: Product[] = [
       "Dimensions": "13.1ft x 6.9ft",
       "Best for": "Heavy tool and gear storage; Secure equipment lock-up; Expandable modular bays; Remote-site material storage; Rugged yard installations; Relocatable work storage",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/56e1bfc8-4m-x-2.1m-Powder-Coated-Flat-Packed-Store.webp?v=1786519866", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/a71f9cd5-4m-x-2.1m-Powder-Coated-Flat-Packed-Store-3-1.webp?v=1786519871", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/c140d635-4m-x-2.1m-Powder-Coated-Flat-Packed-Store-1-2.webp?v=1786519870"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/a71f9cd5-4m-x-2.1m-Powder-Coated-Flat-Packed-Store-3-1.webp?v=1786519871", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/c140d635-4m-x-2.1m-Powder-Coated-Flat-Packed-Store-1-2.webp?v=1786519870", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/56e1bfc8-4m-x-2.1m-Powder-Coated-Flat-Packed-Store.webp?v=1786519866"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 105000, sku: "IW-STR-0003" },
@@ -78,7 +78,7 @@ export const products: Product[] = [
       "Dimensions": "24ft x 9ft",
       "Best for": "Large-crew site welfare; Industrial and plant facilities; Long-run construction projects; High-traffic event sanitation; Remote-site deployment; All-season rugged use",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/0d9ad17d-5.1-Steel-Toilet-Cabin-24Ft-x-9Ft-1.png?v=1786519867", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/b02b89e9-5.1-Steel-Toilet-Cabin-24Ft-x-9Ft1-1-1.jpg?v=1786519868", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/70ef079b-5.1-Steel-Toilet-Cabin-24Ft-x-9Ft2-1.jpg?v=1786519868"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/b02b89e9-5.1-Steel-Toilet-Cabin-24Ft-x-9Ft1-1-1.jpg?v=1786519868", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/70ef079b-5.1-Steel-Toilet-Cabin-24Ft-x-9Ft2-1.jpg?v=1786519868", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/0d9ad17d-5.1-Steel-Toilet-Cabin-24Ft-x-9Ft-1.png?v=1786519867"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 875000, sku: "IW-STR-0004" },
@@ -98,7 +98,7 @@ export const products: Product[] = [
       "Condition": "Used – Like New, Very Clean",
       "Best for": "Large-crew construction welfare; Industrial worksite sanitation; Long-term project facilities; Remote and rugged deployment; High-traffic event use; All-weather operation",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/9e1f0e1d-61-Steel-Toilet-Cabin.webp?v=1786519867", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/3b0294b3-61-Steel-Toilet-Cabin-1-2.webp?v=1786519866", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/a5ffa382-61-Steel-Toilet-Cabin-3-1.jpg?v=1786519867"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/3b0294b3-61-Steel-Toilet-Cabin-1-2.webp?v=1786519866", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/a5ffa382-61-Steel-Toilet-Cabin-3-1.jpg?v=1786519867", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/9e1f0e1d-61-Steel-Toilet-Cabin.webp?v=1786519867"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 840000, sku: "IW-STR-0005" },
@@ -118,7 +118,7 @@ export const products: Product[] = [
       "Condition": "Used – Like New, Very Clean",
       "Best for": "Heavy-industry site offices; Multi-storey work buildings; Rugged crew accommodation; Secure canteen and welfare; Long-run project workspace; Reusable modular deployments",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/dbc13e88-3-Bay-Anti-Vandal-Modular-Building.webp?v=1786519867", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/a924318c-3-Bay-Anti-Vandal-Modular-Building-1-1.webp?v=1786519867", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e87dbaed-3-Bay-Anti-Vandal-Modular-Building-2-1.webp?v=1786519868"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/a924318c-3-Bay-Anti-Vandal-Modular-Building-1-1.webp?v=1786519867", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e87dbaed-3-Bay-Anti-Vandal-Modular-Building-2-1.webp?v=1786519868", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/dbc13e88-3-Bay-Anti-Vandal-Modular-Building.webp?v=1786519867"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 4000000, sku: "IW-STR-0006" },
@@ -139,7 +139,7 @@ export const products: Product[] = [
       "Dimensions": "8ft x 5ft",
       "Best for": "Remote-site shower welfare; Rugged job-site sanitation; Camp and outpost facilities; Event and venue welfare; All-weather restroom use; Crew hygiene stations",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/984c50ec-8Ft-x-5Ft-Mains-Toilet-Shower.png?v=1786519867", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/5ea2747f-8Ft-x-5Ft-Mains-Toilet-Shower1-1.webp?v=1786519867", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/62d47151-8Ft-x-5Ft-Mains-Toilet-Shower3-1.webp?v=1786519867"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/5ea2747f-8Ft-x-5Ft-Mains-Toilet-Shower1-1.webp?v=1786519867", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/62d47151-8Ft-x-5Ft-Mains-Toilet-Shower3-1.webp?v=1786519867", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/984c50ec-8Ft-x-5Ft-Mains-Toilet-Shower.png?v=1786519867"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 290000, sku: "IW-STR-0007" },
@@ -159,7 +159,7 @@ export const products: Product[] = [
       "Condition": "Used – Like New, Very Clean",
       "Best for": "Heavy-use site offices; Training and briefing rooms; Rugged canteen and welfare; Long-run project buildings; Expandable work complexes; Relocatable modular installs",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/05bdad54-3-Bay-Compliant-Modular-Building-1.webp?v=1786519867", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/ad6c2d20-3-Bay-Compliant-Modular-Building3.webp?v=1786519866", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/dc4771c1-3-Bay-Compliant-Modular-Building1.webp?v=1786519867"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/ad6c2d20-3-Bay-Compliant-Modular-Building3.webp?v=1786519866", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/dc4771c1-3-Bay-Compliant-Modular-Building1.webp?v=1786519867", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/05bdad54-3-Bay-Compliant-Modular-Building-1.webp?v=1786519867"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 4800000, sku: "IW-STR-0008" },
@@ -179,7 +179,7 @@ export const products: Product[] = [
       "Condition": "Used – Like New, Very Clean",
       "Best for": "Major construction site control; Airport and secure-zone access; Large infrastructure projects; Stadium and event entry; High-traffic checkpoints; Industrial facility access",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/bc77fa1e-Double-Turnstile-Unit2-1.webp?v=1786519867", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/6f4f4c64-Double-Turnstile-Unit1-1.webp?v=1786519866", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/5d55027e-Double-Turnstile-Unit.webp?v=1786519867"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/6f4f4c64-Double-Turnstile-Unit1-1.webp?v=1786519866", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/5d55027e-Double-Turnstile-Unit.webp?v=1786519867", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/bc77fa1e-Double-Turnstile-Unit2-1.webp?v=1786519867"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 840000, sku: "IW-STR-0009" },
@@ -219,7 +219,7 @@ export const products: Product[] = [
       "Condition": "Used – Like New, Very Clean",
       "Best for": "Large-scale site offices; Multi-bay work complexes; Rugged canteen and welfare; Training and briefing space; Long-run project buildings; Adaptable modular installs",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/7f001018-6-Bay-Euro-Modular-Building-1.webp?v=1786519868", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/18e73191-6-Bay-Euro-Modular-Building1-1.webp?v=1786519867", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/7ba185aa-6-Bay-Euro-Modular-Building3-1.webp?v=1786519867"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/18e73191-6-Bay-Euro-Modular-Building1-1.webp?v=1786519867", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/7ba185aa-6-Bay-Euro-Modular-Building3-1.webp?v=1786519867", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/7f001018-6-Bay-Euro-Modular-Building-1.webp?v=1786519868"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 3600000, sku: "IW-STR-0011" },
@@ -239,7 +239,7 @@ export const products: Product[] = [
       "Condition": "Used – Like New, Very Clean",
       "Best for": "Heavy tool storage; Secure gear lock-up; Rugged yard installations; Remote-site storage; Expandable modular bays; Relocatable work storage",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/ca6de039-2m-Flat-Pack-Metal-Store-1-2.webp?v=1786519866", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/5b411901-2m-Flat-Pack-Metal-Store.webp?v=1786519866", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/6b1eb6cd-2m-Flat-Pack-Metal-Store-.5-1.webp?v=1786519867"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/5b411901-2m-Flat-Pack-Metal-Store.webp?v=1786519866", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/6b1eb6cd-2m-Flat-Pack-Metal-Store-.5-1.webp?v=1786519867", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/ca6de039-2m-Flat-Pack-Metal-Store-1-2.webp?v=1786519866"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 85000, sku: "IW-STR-0012" },
@@ -260,7 +260,7 @@ export const products: Product[] = [
       "Dimensions": "10.8ft x 7.5ft",
       "Best for": "Rugged site offices; Compact work cabins; Gatehouse and security posts; Reception and control points; Linkable modular offices; Relocatable workspace",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/07e45dbc-3.3m-x-2.3m-Flat-Pack-Office1-1.webp?v=1786519867", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/199491e7-3.3m-x-2.3m-Flat-Pack-Office.webp?v=1786519867", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/bd128c27-3.3m-x-2.3m-Flat-Pack-Office2-1.webp?v=1786519868"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/199491e7-3.3m-x-2.3m-Flat-Pack-Office.webp?v=1786519867", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/bd128c27-3.3m-x-2.3m-Flat-Pack-Office2-1.webp?v=1786519868", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/07e45dbc-3.3m-x-2.3m-Flat-Pack-Office1-1.webp?v=1786519867"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 195000, sku: "IW-STR-0013" },
@@ -280,7 +280,7 @@ export const products: Product[] = [
       "Condition": "Used – Like New, Very Clean",
       "Best for": "Heavy tool and gear storage; Secure site lock-up; Rugged yard storage; Remote-site deployment; Expandable modular bays; Relocatable work storage",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e046fd06-Powder-Coated-Flat-Packed-Metal-Storage-Container-1.webp?v=1786519867", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/66774fad-Powder-Coated-Flat-Packed-Metal-Storage-Container3-1-1.webp?v=1786519867", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e74633ed-Powder-Coated-Flat-Packed-Metal-Storage-Container1-1-1.webp?v=1786519866"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/66774fad-Powder-Coated-Flat-Packed-Metal-Storage-Container3-1-1.webp?v=1786519867", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e74633ed-Powder-Coated-Flat-Packed-Metal-Storage-Container1-1-1.webp?v=1786519866", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e046fd06-Powder-Coated-Flat-Packed-Metal-Storage-Container-1.webp?v=1786519867"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 95000, sku: "IW-STR-0014" },
@@ -301,7 +301,7 @@ export const products: Product[] = [
       "Dimensions": "9.8ft x 6.9ft",
       "Best for": "Heavy tool storage; Secure gear lock-up; Rugged yard installations; Remote-site storage; Expandable modular bays; Relocatable work storage",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/913118b2-3M-X-2.1M-Flat-Pack-Storage-Container-3-2.webp?v=1786519867", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/7a8ffdf8-3M-X-2.1M-Flat-Pack-Storage-Container-2-2.webp?v=1786519867", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/616628d0-3M-X-2.1M-Flat-Pack-Storage-Container.webp?v=1786519867"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/7a8ffdf8-3M-X-2.1M-Flat-Pack-Storage-Container-2-2.webp?v=1786519867", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/616628d0-3M-X-2.1M-Flat-Pack-Storage-Container.webp?v=1786519867", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/913118b2-3M-X-2.1M-Flat-Pack-Storage-Container-3-2.webp?v=1786519867"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 105000, sku: "IW-STR-0015" },
@@ -342,7 +342,7 @@ export const products: Product[] = [
       "Dimensions": "21.3ft x 7.5ft",
       "Best for": "Large site offices; Crew workspace; Restricted-access deployment; Briefing and planning rooms; Admin and control offices; Relocatable modular builds",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/8efcd476-6.5m-x-2.3mLarge-Flat-Pack-Office.webp?v=1786519866", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/74dfb60b-6.5m-x-2.3mLarge-Flat-Pack-Office1-1.webp?v=1786519867", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/65b41ec9-6.5m-x-2.3mLarge-Flat-Pack-Office2.webp?v=1786519866"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/74dfb60b-6.5m-x-2.3mLarge-Flat-Pack-Office1-1.webp?v=1786519867", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/65b41ec9-6.5m-x-2.3mLarge-Flat-Pack-Office2.webp?v=1786519866", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/8efcd476-6.5m-x-2.3mLarge-Flat-Pack-Office.webp?v=1786519866"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 325000, sku: "IW-STR-0017" },
@@ -362,7 +362,7 @@ export const products: Product[] = [
       "Condition": "Used – Like New, Very Clean",
       "Best for": "Site access control; Contractor entry management; Infrastructure checkpoints; Event and venue entry; Industrial zone control; Check-in integration",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/0bfe6474-Single-Turnstile-Unit1-1.webp?v=1786519868", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/b03cc747-Single-Turnstile-Unit.webp?v=1786519867", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/3e99ad36-Single-Turnstile-Unit2-1.webp?v=1786519867"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/b03cc747-Single-Turnstile-Unit.webp?v=1786519867", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/3e99ad36-Single-Turnstile-Unit2-1.webp?v=1786519867", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/0bfe6474-Single-Turnstile-Unit1-1.webp?v=1786519868"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 735000, sku: "IW-STR-0018" },
@@ -503,7 +503,7 @@ export const products: Product[] = [
       "Dimensions": "6ft x 6ft",
       "Best for": "Site access control; Gatehouse security posts; Ticket and entry offices; Event and festival security; Yard and parking control; Perimeter checkpoints",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/5284818e-6Ft-x-6Ft-Single-Guard-Hut-1.png?v=1786519867", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/fd57085a-6Ft-x-6Ft-Single-Guard-Hut1-1-1.webp?v=1786519867"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/fd57085a-6Ft-x-6Ft-Single-Guard-Hut1-1-1.webp?v=1786519867", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/5284818e-6Ft-x-6Ft-Single-Guard-Hut-1.png?v=1786519867"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 250000, sku: "IW-STR-0025" },
@@ -524,7 +524,7 @@ export const products: Product[] = [
       "Dimensions": "5ft x 4ft",
       "Best for": "Single-user welfare; Remote-site sanitation; Small crew toilet; Event and venue restroom; Yard and depot facility; All-weather single WC",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/6be6f1d1-5Ft-x-4Ft-Single-Mains-Toilet-Blue.png?v=1786519867", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/d4f83026-5Ft-x-4Ft-Single-Mains-Toilet-Blue1.-1-2.png?v=1786519867", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/a26be01a-5Ft-x-4Ft-Single-Mains-Toilet-Blue2-1.webp?v=1786519867"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/d4f83026-5Ft-x-4Ft-Single-Mains-Toilet-Blue1.-1-2.png?v=1786519867", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/a26be01a-5Ft-x-4Ft-Single-Mains-Toilet-Blue2-1.webp?v=1786519867", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/6be6f1d1-5Ft-x-4Ft-Single-Mains-Toilet-Blue.png?v=1786519867"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 140000, sku: "IW-STR-0026" },
@@ -584,7 +584,7 @@ export const products: Product[] = [
       "Condition": "Used – Like New, Very Clean",
       "Best for": "Double toilet waste holding; Rugged welfare support; Event and venue sanitation; Remote-site waste storage; Long-run project servicing; Yard and depot use",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/91aafecd-Double-Mains-Toilet-Waste-Tank3-1.png?v=1786519868", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/c83629a4-Double-Mains-Toilet-Waste-Tank.webp?v=1786519868", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/2e472d7b-Double-Mains-Toilet-Waste-Tank1-1.webp?v=1786519867"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/c83629a4-Double-Mains-Toilet-Waste-Tank.webp?v=1786519868", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/2e472d7b-Double-Mains-Toilet-Waste-Tank1-1.webp?v=1786519867", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/91aafecd-Double-Mains-Toilet-Waste-Tank3-1.png?v=1786519868"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 125000, sku: "IW-STR-0029" },
@@ -706,7 +706,7 @@ export const products: Product[] = [
       "Dimensions": "24ft x 10ft",
       "Best for": "Rugged site offices; Crew welfare and rest rooms; Long-run project accommodation; Briefing and control rooms; Yard and depot offices; All-season deployment",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/37523582-24ft-x-10ft-Jackleg-Cabin-Site-Cabin.webp?v=1786519867", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/7e47a635-24ft-x-10ft-Jackleg-Cabin-Site-Cabin1-1.webp?v=1786519866", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/0967931f-24ft-x-10ft-Jackleg-Cabin-Site-Cabin2-1.webp?v=1786519867"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/7e47a635-24ft-x-10ft-Jackleg-Cabin-Site-Cabin1-1.webp?v=1786519866", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/0967931f-24ft-x-10ft-Jackleg-Cabin-Site-Cabin2-1.webp?v=1786519867", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/37523582-24ft-x-10ft-Jackleg-Cabin-Site-Cabin.webp?v=1786519867"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 570000, sku: "IW-STR-0035" },
@@ -726,7 +726,7 @@ export const products: Product[] = [
       "Condition": "Used – Like New, Very Clean",
       "Best for": "Heavy tool and gear storage; Equipment lock-up; Rugged job-site storage; Weatherproof material storage; Yard and depot use; Secure ground-level storage",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/dcaaefd3-16Ft-Storage-Container-With-RollUp-Door.webp?v=1786519866", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/c8c88668-16Ft-Storage-Container-With-RollUp-Door-1-2.webp?v=1786519867"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/c8c88668-16Ft-Storage-Container-With-RollUp-Door-1-2.webp?v=1786519867", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/dcaaefd3-16Ft-Storage-Container-With-RollUp-Door.webp?v=1786519866"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 175000, sku: "IW-STR-0036" },
@@ -767,7 +767,7 @@ export const products: Product[] = [
       "Condition": "Used – Like New, Very Clean",
       "Best for": "Container restaurant; Rugged food-service unit; Pop-up and event catering; Retail food kiosk; Coffee and takeaway builds; Market and festival vending",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/579b8dff-Shipping-Container-Cafe-Container-Restaurants4-1.webp?v=1786519871", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/c234c426-Shipping-Container-Cafe-Container-Restaurants1-1.webp?v=1786519874", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/c3d975e3-Shipping-Container-Cafe-Container-Restaurants.webp?v=1786519874"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/c234c426-Shipping-Container-Cafe-Container-Restaurants1-1.webp?v=1786519874", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/c3d975e3-Shipping-Container-Cafe-Container-Restaurants.webp?v=1786519874", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/579b8dff-Shipping-Container-Cafe-Container-Restaurants4-1.webp?v=1786519871"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 565000, sku: "IW-STR-0038" },
@@ -808,7 +808,7 @@ export const products: Product[] = [
       "Dimensions": "10ft x 8ft",
       "Best for": "Farm-to-table cold holding; Butchery and seafood storage; Brewery and beverage chilling; Remote-site refrigerated supply; Disaster-response cold storage; Seasonal harvest overflow",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/ae75432f-10ft-Reefer-Containers6-1.jpg?v=1786519867", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/bb13825c-10ft-Reefer-Container4-1.webp?v=1786519866", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/b1bdebc3-10ft-Reefer-Containers4.jpg?v=1786519867"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/bb13825c-10ft-Reefer-Container4-1.webp?v=1786519866", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/b1bdebc3-10ft-Reefer-Containers4.jpg?v=1786519867", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/ae75432f-10ft-Reefer-Containers6-1.jpg?v=1786519867"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 250000, sku: "IW-STR-0040" },
@@ -829,7 +829,7 @@ export const products: Product[] = [
       "Dimensions": "10ft x 8ft",
       "Best for": "Rugged on-site office; Secure gear lock-up; Remote worksite base; Compact modular workspace; Weatherproof ground storage; Restricted-access site placement",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/9b2e7575-10ft-Accommodation-Container-1.webp?v=1786519866", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/4bd7c10b-10ft-Accommodation-Container1.webp?v=1786519866", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/686fe349-10ft-Accommodation-Container2-1.webp?v=1786519868"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/4bd7c10b-10ft-Accommodation-Container1.webp?v=1786519866", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/686fe349-10ft-Accommodation-Container2-1.webp?v=1786519868", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/9b2e7575-10ft-Accommodation-Container-1.webp?v=1786519866"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 260000, sku: "IW-STR-0041" },
@@ -850,7 +850,7 @@ export const products: Product[] = [
       "Dimensions": "10ft x 8ft",
       "Best for": "Racked heavy inventory; Rugged workshop conversion; Secure jobsite storage; Compact equipment lock-up; Container living or office build-out; Farm and ranch storage",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/9e9c0e4f-10ft-High-Cube-Container-One-Trip1-1.jpg?v=1786519867", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/16502afb-10ft-High-Cube-Container-One-Trip-2.jpg?v=1786519867", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/2d20f2e6-10ft-High-Cube-Container-One-Trip2-1.jpg?v=1786519867"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/16502afb-10ft-High-Cube-Container-One-Trip-2.jpg?v=1786519867", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/2d20f2e6-10ft-High-Cube-Container-One-Trip2-1.jpg?v=1786519867", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/9e9c0e4f-10ft-High-Cube-Container-One-Trip1-1.jpg?v=1786519867"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 180000, sku: "IW-STR-0042" },
@@ -871,7 +871,7 @@ export const products: Product[] = [
       "Dimensions": "10ft x 8ft",
       "Best for": "Premium observation room; Upscale pop-up showroom; Site command or lookout post; Hospitality and event feature; Bright architectural workspace; Weatherproof gallery space",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/aef9c320-10ft-Observation-Full-Glass-Unit3.webp?v=1786519866", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/d6810459-10ft-Observation-Full-Glass-Unit-1.webp?v=1786519866", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/067e97e7-10ft-Observation-Full-Glass-Unit1-1.webp?v=1786519866"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/d6810459-10ft-Observation-Full-Glass-Unit-1.webp?v=1786519866", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/067e97e7-10ft-Observation-Full-Glass-Unit1-1.webp?v=1786519866", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/aef9c320-10ft-Observation-Full-Glass-Unit3.webp?v=1786519866"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 255000, sku: "IW-STR-0043" },
@@ -892,7 +892,7 @@ export const products: Product[] = [
       "Dimensions": "8ft x 5ft",
       "Best for": "Heavy civil and construction sites; Large-scale event sanitation; Remote worksite welfare; Municipal and parks use; Agricultural site facilities; Long-term jobsite deployment",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/d6b1622a-1-1-Double-Mains-Toilet-8Ft-x-5Ft-Green.png?v=1786519871", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/68a1953e-1-1-Double-Mains-Toilet-8Ft-x-5Ft-Green1-1.png?v=1786519871", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/8ffdfc6b-1-1-Double-Mains-Toilet-8Ft-x-5Ft-Green2-1.webp?v=1786519870"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/68a1953e-1-1-Double-Mains-Toilet-8Ft-x-5Ft-Green1-1.png?v=1786519871", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/8ffdfc6b-1-1-Double-Mains-Toilet-8Ft-x-5Ft-Green2-1.webp?v=1786519870", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/d6b1622a-1-1-Double-Mains-Toilet-8Ft-x-5Ft-Green.png?v=1786519871"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 205000, sku: "IW-STR-0044" },
@@ -913,7 +913,7 @@ export const products: Product[] = [
       "Dimensions": "20ft x 8ft",
       "Best for": "Long-material storage; Heavy equipment loading; Side-racked inventory; Ranch and farm supply storage; Fleet and parts storage; Rugged workshop conversion",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/698488d8-Used-20Ft-Open-Side-Full-Side-Access-Container5-1.webp?v=1786519871", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/dacc7bd7-Used-20Ft-Open-Side-Full-Side-Access-Container.webp?v=1786519871", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/10e9b672-Used-20Ft-Open-Side-Full-Side-Access-Container1-1.webp?v=1786519871"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/dacc7bd7-Used-20Ft-Open-Side-Full-Side-Access-Container.webp?v=1786519871", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/10e9b672-Used-20Ft-Open-Side-Full-Side-Access-Container1-1.webp?v=1786519871", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/698488d8-Used-20Ft-Open-Side-Full-Side-Access-Container5-1.webp?v=1786519871"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 270000, sku: "IW-STR-0045" },
@@ -954,7 +954,7 @@ export const products: Product[] = [
       "Dimensions": "10ft x 8ft",
       "Best for": "Premium pop-up bar; Festival hospitality; Craft brewery beer garden; Upscale event catering; Venue concession stand; Mobile bar rental fleet",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/5577f6c0-10ft-Bar-Container1-1.webp?v=1786519866", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/3763762c-10ft-Bar-Container.webp?v=1786519866", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/f87e2526-10ft-Bar-Container2-1.webp?v=1786519866"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/3763762c-10ft-Bar-Container.webp?v=1786519866", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/f87e2526-10ft-Bar-Container2-1.webp?v=1786519866", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/5577f6c0-10ft-Bar-Container1-1.webp?v=1786519866"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 170000, sku: "IW-STR-0047" },
@@ -975,7 +975,7 @@ export const products: Product[] = [
       "Dimensions": "10ft x 8ft",
       "Best for": "Offshore rig supply lifts; Heavy aggregate handling; Crane-served bulk loading; Scrap and demolition haul; Rugged stackable storage; Industrial spoil collection",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/f1730d9e-10ft-DNV-2.7-1-Half-Height-Open-Top-Containers.webp?v=1786519866", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/34a09043-10ft-DNV-2.7-1-Half-Height-Open-Top-Containers1-1.webp?v=1786519866", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/c42ce170-10ft-DNV-2.7-1-Half-Height-Open-Top-Containers2-1.webp?v=1786519867"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/34a09043-10ft-DNV-2.7-1-Half-Height-Open-Top-Containers1-1.webp?v=1786519866", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/c42ce170-10ft-DNV-2.7-1-Half-Height-Open-Top-Containers2-1.webp?v=1786519867", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/f1730d9e-10ft-DNV-2.7-1-Half-Height-Open-Top-Containers.webp?v=1786519866"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 160000, sku: "IW-STR-0048" },
@@ -996,7 +996,7 @@ export const products: Product[] = [
       "Dimensions": "20ft x 8ft",
       "Best for": "Premium observation deck; Upscale showroom or gallery; Site command post; Hospitality and event feature; Architectural modular office; Exhibition and display space",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/02aaefcc-20ft-High-Cube-Observation-Container.webp?v=1786519866", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/ce5960ca-20ft-High-Cube-Observation-Container1-1.webp?v=1786519866", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/a83a276f-20ft-High-Cube-Observation-Container2-1.webp?v=1786519867"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/ce5960ca-20ft-High-Cube-Observation-Container1-1.webp?v=1786519866", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/a83a276f-20ft-High-Cube-Observation-Container2-1.webp?v=1786519867", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/02aaefcc-20ft-High-Cube-Observation-Container.webp?v=1786519866"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 405000, sku: "IW-STR-0049" },
@@ -1017,7 +1017,7 @@ export const products: Product[] = [
       "Dimensions": "20ft x 8ft",
       "Best for": "Heavy racked storage; Forklift-loaded inventory; Rugged workshop conversion; Ranch and agricultural storage; Secure jobsite lock-up; Container living build-out",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e85633a1-Used-20Ft-High-Cube-Container-Grade-A1-1.jpg?v=1786519871", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/f1c750d1-Used-20Ft-High-Cube-Container-Grade-A.jpg?v=1786519871", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/924df5c7-Used-20Ft-High-Cube-Container-Grade-A2-1.jpg?v=1786519871"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/f1c750d1-Used-20Ft-High-Cube-Container-Grade-A.jpg?v=1786519871", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/924df5c7-Used-20Ft-High-Cube-Container-Grade-A2-1.jpg?v=1786519871", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e85633a1-Used-20Ft-High-Cube-Container-Grade-A1-1.jpg?v=1786519871"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 190000, sku: "IW-STR-0050" },
@@ -1038,7 +1038,7 @@ export const products: Product[] = [
       "Dimensions": "8ft x 5ft",
       "Best for": "Heavy civil site welfare; Large event sanitation; Remote worksite crews; Municipal and parks use; Agricultural facilities; Long-term jobsite deployment",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/a594d449-1-1-Double-Mains-Toilet-8Ft-x-5Ft-Bottle-Green.png?v=1786519873", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/fd59cb26-1-1-Double-Mains-Toilet-8Ft-x-5Ft-Bottle-Green1-1.png?v=1786519871", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/b2c8b6a9-1-1-Double-Mains-Toilet-8Ft-x-5Ft-Bottle-Green2-1.webp?v=1786519871"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/fd59cb26-1-1-Double-Mains-Toilet-8Ft-x-5Ft-Bottle-Green1-1.png?v=1786519871", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/b2c8b6a9-1-1-Double-Mains-Toilet-8Ft-x-5Ft-Bottle-Green2-1.webp?v=1786519871", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/a594d449-1-1-Double-Mains-Toilet-8Ft-x-5Ft-Bottle-Green.png?v=1786519873"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 200000, sku: "IW-STR-0051" },
@@ -1059,7 +1059,7 @@ export const products: Product[] = [
       "Dimensions": "10ft x 10ft",
       "Best for": "Rugged site office; Crew welfare room; Remote worksite base; Yard admin cabin; Site meeting space; Weatherproof rest area",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/166e5117-10Ft-x-10Ft-Jackleg-Cabin-Site-Cabin1-1.webp?v=1786519871", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/dd90798c-10Ft-x-10Ft-Jackleg-Cabin-Site-Cabin.webp?v=1786519870"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/dd90798c-10Ft-x-10Ft-Jackleg-Cabin-Site-Cabin.webp?v=1786519870", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/166e5117-10Ft-x-10Ft-Jackleg-Cabin-Site-Cabin1-1.webp?v=1786519871"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 330000, sku: "IW-STR-0052" },
@@ -1080,7 +1080,7 @@ export const products: Product[] = [
       "Dimensions": "20ft x 8ft",
       "Best for": "Premium backyard pool; Rooftop resort installation; Boutique hotel amenity; Gym cold-plunge or lap pool; Relocatable estate pool; Vacation rental feature",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/098f235d-20Ft-Container-Swimming-Pools1-1.webp?v=1786519866", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/81136eea-20Ft-Container-Swimming-Pools-1.webp?v=1786519867", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/eee22cc9-20Ft-Container-Swimming-Pools2-1.webp?v=1786519867"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/81136eea-20Ft-Container-Swimming-Pools-1.webp?v=1786519867", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/eee22cc9-20Ft-Container-Swimming-Pools2-1.webp?v=1786519867", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/098f235d-20Ft-Container-Swimming-Pools1-1.webp?v=1786519866"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 645000, sku: "IW-STR-0053" },
@@ -1101,7 +1101,7 @@ export const products: Product[] = [
       "Dimensions": "40ft x 8ft",
       "Best for": "Estate lap pool; Rooftop resort installation; Luxury hotel amenity; Fitness and training pool; Architectural feature pool; Relocatable premium pool",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/4ce5cb3b-40Ft-Container-Swimming-Pools1-1.webp?v=1786519868", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/4d988ae8-40Ft-Container-Swimming-Pools5-1.webp?v=1786519867", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/6c64baea-40Ft-Container-Swimming-Pools4-1.webp?v=1786519866"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/4d988ae8-40Ft-Container-Swimming-Pools5-1.webp?v=1786519867", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/6c64baea-40Ft-Container-Swimming-Pools4-1.webp?v=1786519866", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/4ce5cb3b-40Ft-Container-Swimming-Pools1-1.webp?v=1786519868"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 1000000, sku: "IW-STR-0054" },
@@ -1121,7 +1121,7 @@ export const products: Product[] = [
       "Condition": "Used – Like New, Very Clean",
       "Best for": "Premium backyard pool; Rooftop resort pool; Boutique hotel amenity; Lap and training pool; Relocatable estate pool; Vacation rental feature",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/a7b93473-30Ft-Shipping-Container-Swimming-Pools-1.webp?v=1786519867", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/4f335720-30Ft-Shipping-Container-Swimming-Pools6-1.webp?v=1786519867", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/851c1104-30Ft-Shipping-Container-Swimming-Pools5-1.webp?v=1786519868"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/4f335720-30Ft-Shipping-Container-Swimming-Pools6-1.webp?v=1786519867", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/851c1104-30Ft-Shipping-Container-Swimming-Pools5-1.webp?v=1786519868", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/a7b93473-30Ft-Shipping-Container-Swimming-Pools-1.webp?v=1786519867"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 840000, sku: "IW-STR-0055" },
@@ -1142,7 +1142,7 @@ export const products: Product[] = [
       "Dimensions": "12ft x 10ft",
       "Best for": "Rugged site office; Crew welfare room; Remote worksite base; Yard admin cabin; Secure storage space; Weatherproof workspace",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/f455f9f5-12Ft-x-10Ft-Jackleg-Cabin-Plastisol.webp?v=1786519870", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/c2358d74-12Ft-x-10Ft-Jackleg-Cabin-Plastisol1-1.webp?v=1786519871", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/fc2a39bc-12Ft-x-10Ft-Jackleg-Cabin-Plastisol2-1.webp?v=1786519871"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/c2358d74-12Ft-x-10Ft-Jackleg-Cabin-Plastisol1-1.webp?v=1786519871", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/fc2a39bc-12Ft-x-10Ft-Jackleg-Cabin-Plastisol2-1.webp?v=1786519871", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/f455f9f5-12Ft-x-10Ft-Jackleg-Cabin-Plastisol.webp?v=1786519870"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 360000, sku: "IW-STR-0056" },
@@ -1163,7 +1163,7 @@ export const products: Product[] = [
       "Dimensions": "12ft x 7ft",
       "Best for": "Mobile crew canteen; Towable welfare on live sites; Highway maintenance base; Mobile command or incident unit; Restricted-access site welfare; Rest and break space",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/56b99837-12Ft-x-7Ft-6in-Mobile-Canteen-Cabin-4-1.webp?v=1786519870", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/57ed7a0c-12Ft-x-7Ft-6in-Mobile-Canteen-Cabin-3.webp?v=1786519870", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/b70e5ec7-12Ft-x-7Ft-6in-Mobile-Canteen-Cabin-5-1.webp?v=1786519871"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/57ed7a0c-12Ft-x-7Ft-6in-Mobile-Canteen-Cabin-3.webp?v=1786519870", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/b70e5ec7-12Ft-x-7Ft-6in-Mobile-Canteen-Cabin-5-1.webp?v=1786519871", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/56b99837-12Ft-x-7Ft-6in-Mobile-Canteen-Cabin-4-1.webp?v=1786519870"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 800000, sku: "IW-STR-0057" },
@@ -1184,7 +1184,7 @@ export const products: Product[] = [
       "Dimensions": "12ft x 7ft",
       "Best for": "Hardened site office; Secure meeting room; High-risk-site workspace; Yard admin cabin; Remote worksite office; Anti-vandal storage-office",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/ec081afb-12Ft-x-7Ft-6in-Mobile-Canteen-Cabin-1-2.webp?v=1786519871", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/5eb8047f-12Ft-x-7Ft-6in-Mobile-Canteen-Cabin.webp?v=1786519870", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/ef0a0b9e-12Ft-x-7Ft-6in-Mobile-Canteen-Cabin-2-1.webp?v=1786519872"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/5eb8047f-12Ft-x-7Ft-6in-Mobile-Canteen-Cabin.webp?v=1786519870", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/ef0a0b9e-12Ft-x-7Ft-6in-Mobile-Canteen-Cabin-2-1.webp?v=1786519872", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/ec081afb-12Ft-x-7Ft-6in-Mobile-Canteen-Cabin-1-2.webp?v=1786519871"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 740000, sku: "IW-STR-0058" },
@@ -1205,7 +1205,7 @@ export const products: Product[] = [
       "Dimensions": "20ft x 8ft",
       "Best for": "Bulk IBC tote storage; Stacked liquid-container holding; Chemical and fluid storage; Racked high-cube inventory; Rugged jobsite storage; Secure industrial lock-up",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/0dc2a508-20Ft-HI-Cube-Suitable-For-ibc-Storage-1.webp?v=1786519878", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e1b79d5f-20Ft-HI-Cube-Suitable-For-ibc-Storage1.webp?v=1786519878", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/67a7e51d-20Ft-HI-Cube-Suitable-For-ibc-Storage2-1.webp?v=1786519878"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e1b79d5f-20Ft-HI-Cube-Suitable-For-ibc-Storage1.webp?v=1786519878", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/67a7e51d-20Ft-HI-Cube-Suitable-For-ibc-Storage2-1.webp?v=1786519878", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/0dc2a508-20Ft-HI-Cube-Suitable-For-ibc-Storage-1.webp?v=1786519878"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 370000, sku: "IW-STR-0059" },
@@ -1226,7 +1226,7 @@ export const products: Product[] = [
       "Dimensions": "20ft x 8ft",
       "Best for": "Secure racked storage; Rugged workshop conversion; Heavy equipment lock-up; Container living build-out; Yard and jobsite storage; Bulk inventory holding",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/00d9a576-20Ft-High-Cube-Container-One-Trip.webp?v=1786519878", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/abbbee26-20Ft-High-Cube-Container-One-Trip-2-1.webp?v=1786519879", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/b7abbbe9-20Ft-High-Cube-Container-One-Trip-1-2.webp?v=1786519878"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/abbbee26-20Ft-High-Cube-Container-One-Trip-2-1.webp?v=1786519879", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/b7abbbe9-20Ft-High-Cube-Container-One-Trip-1-2.webp?v=1786519878", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/00d9a576-20Ft-High-Cube-Container-One-Trip.webp?v=1786519878"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 235000, sku: "IW-STR-0060" },
@@ -1247,7 +1247,7 @@ export const products: Product[] = [
       "Dimensions": "20ft x 8ft",
       "Best for": "Long-material storage; Heavy side-loading; Racked inventory; Ranch and farm supply storage; Fleet and parts storage; Rugged workshop conversion",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/700f3e2d-20Ft-Open-Side-Full-Side-Access-Container.webp?v=1786519878", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/862a147d-20Ft-Open-Side-Full-Side-Access-Container.2-1.webp?v=1786519878", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e4d0ade2-20Ft-Open-Side-Full-Side-Access-Container.1-1.webp?v=1786519878"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/862a147d-20Ft-Open-Side-Full-Side-Access-Container.2-1.webp?v=1786519878", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e4d0ade2-20Ft-Open-Side-Full-Side-Access-Container.1-1.webp?v=1786519878", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/700f3e2d-20Ft-Open-Side-Full-Side-Access-Container.webp?v=1786519878"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 330000, sku: "IW-STR-0061" },
@@ -1310,7 +1310,7 @@ export const products: Product[] = [
       "Dimensions": "20ft x 8ft",
       "Best for": "Secure gear storage; Rugged ground-level lock-up; Ranch and farm storage; Jobsite equipment storage; Workshop conversion base; Weatherproof inventory holding",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/5a0d0dd5-20Ft-Shipping-Container-One-Trip-Dark-Green.webp?v=1786519874", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/026a504a-20Ft-Shipping-Container-One-Trip-Dark-Green1-1.webp?v=1786519876", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/c9ccce1b-20Ft-Shipping-Container-One-Trip-Dark-Green3-1.webp?v=1786519875"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/026a504a-20Ft-Shipping-Container-One-Trip-Dark-Green1-1.webp?v=1786519876", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/c9ccce1b-20Ft-Shipping-Container-One-Trip-Dark-Green3-1.webp?v=1786519875", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/5a0d0dd5-20Ft-Shipping-Container-One-Trip-Dark-Green.webp?v=1786519874"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 185000, sku: "IW-STR-0064" },
@@ -1331,7 +1331,7 @@ export const products: Product[] = [
       "Dimensions": "20ft x 8ft",
       "Best for": "Secure gear storage; Rugged ground-level lock-up; Ranch and farm storage; Jobsite equipment storage; Workshop conversion base; Weatherproof inventory holding",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/20455468-20Ft-Shipping-Container-One-Trip-Blue.webp?v=1786519874", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/b12b3193-20Ft-Shipping-Container-One-Trip-Blue-2-1.webp?v=1786519875", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/d8c90bf1-20Ft-Shipping-Container-One-Trip-Blue-1-2.webp?v=1786519878"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/b12b3193-20Ft-Shipping-Container-One-Trip-Blue-2-1.webp?v=1786519875", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/d8c90bf1-20Ft-Shipping-Container-One-Trip-Blue-1-2.webp?v=1786519878", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/20455468-20Ft-Shipping-Container-One-Trip-Blue.webp?v=1786519874"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 190000, sku: "IW-STR-0065" },
@@ -1352,7 +1352,7 @@ export const products: Product[] = [
       "Dimensions": "20ft x 8ft",
       "Best for": "Secure gear storage; Rugged ground-level lock-up; Retail or wrap-ready conversion; Jobsite equipment storage; Workshop build-out base; Weatherproof inventory holding",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/fc551623-20Ft-Shipping-Container-One-Trip-White.webp?v=1786519875", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/0a5c689d-20Ft-Shipping-Container-One-Trip-White1-1.webp?v=1786519875", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/5f347b86-20Ft-Shipping-Container-One-Trip-White2-1.webp?v=1786519875"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/0a5c689d-20Ft-Shipping-Container-One-Trip-White1-1.webp?v=1786519875", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/5f347b86-20Ft-Shipping-Container-One-Trip-White2-1.webp?v=1786519875", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/fc551623-20Ft-Shipping-Container-One-Trip-White.webp?v=1786519875"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 185000, sku: "IW-STR-0066" },
@@ -1436,7 +1436,7 @@ export const products: Product[] = [
       "Dimensions": "20ft x 8ft",
       "Best for": "Rugged secure storage; Ground-level equipment lock-up; Ranch and farm storage; Jobsite material storage; Workshop conversion base; Weatherproof inventory holding",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/f02764d6-20Ft-Used-Shipping-Container-Wind-Watertight.webp?v=1786519875", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/ddc51c85-20Ft-Used-Shipping-Container-Wind-Watertight-2-1.webp?v=1786519875", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/ddc8960e-20Ft-Used-Shipping-Container-Wind-Watertight-1-2.webp?v=1786519875"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/ddc51c85-20Ft-Used-Shipping-Container-Wind-Watertight-2-1.webp?v=1786519875", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/ddc8960e-20Ft-Used-Shipping-Container-Wind-Watertight-1-2.webp?v=1786519875", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/f02764d6-20Ft-Used-Shipping-Container-Wind-Watertight.webp?v=1786519875"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 140000, sku: "IW-STR-0070" },
@@ -1499,7 +1499,7 @@ export const products: Product[] = [
       "Dimensions": "16ft x 7ft",
       "Best for": "Mobile crew canteen; Towable welfare on live sites; Larger-crew mess room; Highway maintenance base; Restricted-access site welfare; Rest and break space",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/1fc4dd92-16Ft-x-7Ft-6in-Mobile-Canteen-Cabin-1-1.webp?v=1786519870", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/6d28f4ad-16Ft-x-7Ft-6in-Mobile-Canteen-Cabin-2-1.webp?v=1786519871", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e8ec5138-16Ft-x-7Ft-6in-Mobile-Canteen-Cabin-1.webp?v=1786519871"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/6d28f4ad-16Ft-x-7Ft-6in-Mobile-Canteen-Cabin-2-1.webp?v=1786519871", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e8ec5138-16Ft-x-7Ft-6in-Mobile-Canteen-Cabin-1.webp?v=1786519871", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/1fc4dd92-16Ft-x-7Ft-6in-Mobile-Canteen-Cabin-1-1.webp?v=1786519870"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 895000, sku: "IW-STR-0073" },
@@ -1540,7 +1540,7 @@ export const products: Product[] = [
       "Dimensions": "16ft x 10ft",
       "Best for": "Rugged site office; Crew welfare room; Yard admin cabin; Remote worksite base; Site meeting space; Multi-person workspace",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/d92c54c9-16Ft-x-10Ft-Site-Office-Jackleg-Cabin-1.webp?v=1786519870", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/66f8f4d5-16Ft-x-10Ft-Site-Office-Jackleg-Cabin1-1.webp?v=1786519871"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/66f8f4d5-16Ft-x-10Ft-Site-Office-Jackleg-Cabin1-1.webp?v=1786519871", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/d92c54c9-16Ft-x-10Ft-Site-Office-Jackleg-Cabin-1.webp?v=1786519870"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 445000, sku: "IW-STR-0075" },
@@ -1582,7 +1582,7 @@ export const products: Product[] = [
       "Dimensions": "20ft x 8ft",
       "Best for": "Out-of-gauge heavy loads; Machinery and equipment transport; Steel, pipe, and timber loads; Open-deck cargo shipping; Vehicle hauling; Heavy material staging",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/7c0334d1-20Ft-X-8Ft-Used-Flat-Rack-Shipping-Containers.jpg?v=1786519875", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/a384df7f-20Ft-X-8Ft-Used-Flat-Rack-Shipping-Containers1-1.jpg?v=1786519875"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/a384df7f-20Ft-X-8Ft-Used-Flat-Rack-Shipping-Containers1-1.jpg?v=1786519875", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/7c0334d1-20Ft-X-8Ft-Used-Flat-Rack-Shipping-Containers.jpg?v=1786519875"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 170000, sku: "IW-STR-0077" },
@@ -1624,7 +1624,7 @@ export const products: Product[] = [
       "Dimensions": "16ft x 7ft",
       "Best for": "Frontline construction site office; Hardened welfare space for remote sites; Supervisor and safety briefing room; Movable command post around a yard; Secure document and equipment office; Long-haul project headquarters",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/16aba6a2-16Ft-x-7Ft-6in-Mobile-Canteen-Cabin-2-2.webp?v=1786519870", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/3644d117-16Ft-x-7Ft-6in-Steel-Mobile-Anti-Vandal-Office-Cabin.webp?v=1786519870"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/3644d117-16Ft-x-7Ft-6in-Steel-Mobile-Anti-Vandal-Office-Cabin.webp?v=1786519870", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/16aba6a2-16Ft-x-7Ft-6in-Mobile-Canteen-Cabin-2-2.webp?v=1786519870"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 830000, sku: "IW-STR-0079" },
@@ -1750,7 +1750,7 @@ export const products: Product[] = [
       "Dimensions": "7.5ft x 7.5ft",
       "Best for": "Hardened gatehouse or security post; Compact site office; Remote welfare pod; Weighbridge or checkpoint booth; Estate or grounds office; Durable garden studio",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/bba4bc20-2.3m-x-2.3m-Flat-Packed-Office-Cabin2-1.webp?v=1786519870", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/a3feac17-2.3m-x-2.3m-Flat-Packed-Office-Cabin.webp?v=1786519870", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/19ea9b78-2.3m-x-2.3m-Flat-Packed-Office-Cabin1-1.webp?v=1786519870"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/a3feac17-2.3m-x-2.3m-Flat-Packed-Office-Cabin.webp?v=1786519870", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/19ea9b78-2.3m-x-2.3m-Flat-Packed-Office-Cabin1-1.webp?v=1786519870", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/bba4bc20-2.3m-x-2.3m-Flat-Packed-Office-Cabin2-1.webp?v=1786519870"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 165000, sku: "IW-STR-0085" },
@@ -1770,7 +1770,7 @@ export const products: Product[] = [
       "Condition": "Used – Like New, Very Clean",
       "Best for": "Heavy-duty welfare waste base; Long-run job-site sanitation; Remote crew toilet support; Reduced-service waste storage; Event and festival welfare; Durable sanitation infrastructure",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e6de4565-21-Sit-On-Waste-Tank-4800-Ltr.webp?v=1786519870", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/eb64adca-21-Sit-On-Waste-Tank-4800-Ltr-1-2.webp?v=1786519871", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/8a6e3483-21-Sit-On-Waste-Tank-4800-Ltr-2-1.webp?v=1786519871"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/eb64adca-21-Sit-On-Waste-Tank-4800-Ltr-1-2.webp?v=1786519871", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/8a6e3483-21-Sit-On-Waste-Tank-4800-Ltr-2-1.webp?v=1786519871", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e6de4565-21-Sit-On-Waste-Tank-4800-Ltr.webp?v=1786519870"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 165000, sku: "IW-STR-0086" },
@@ -1812,7 +1812,7 @@ export const products: Product[] = [
       "Dimensions": "40ft x 8ft",
       "Best for": "Long-load and machinery storage; Full-side access equipment bay; Weatherproof contractor store; High-clearance inventory lock-up; Farm and estate storage; Heavy-duty site storage",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/3017260f-40Ft-Full-Side-Access-Container-High-Cube-4.webp?v=1786519874", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/77602c94-40Ft-Full-Side-Access-Container-High-Cube-1.webp?v=1786519874", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/1e8ffcf1-40Ft-Full-Side-Access-Container-High-Cube-3-1.webp?v=1786519875"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/77602c94-40Ft-Full-Side-Access-Container-High-Cube-1.webp?v=1786519874", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/1e8ffcf1-40Ft-Full-Side-Access-Container-High-Cube-3-1.webp?v=1786519875", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/3017260f-40Ft-Full-Side-Access-Container-High-Cube-4.webp?v=1786519874"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 735000, sku: "IW-STR-0088" },
@@ -1854,7 +1854,7 @@ export const products: Product[] = [
       "Dimensions": "40ft x 8ft",
       "Best for": "Near-new equipment lock-up; Tall inventory storage; Weatherproof tool and gear store; Forklift-moved site storage; Long-term secure holding; High-clearance contractor storage",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/cc26c3f9-40Ft-High-Cube-Container-One-Trip.webp?v=1786519875", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/dc68f3aa-40Ft-High-Cube-Container-One-Trip-1.webp?v=1786519875", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/d8e92de7-40Ft-High-Cube-Container-One-Trip-4.webp?v=1786519876"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/dc68f3aa-40Ft-High-Cube-Container-One-Trip-1.webp?v=1786519875", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/d8e92de7-40Ft-High-Cube-Container-One-Trip-4.webp?v=1786519876", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/cc26c3f9-40Ft-High-Cube-Container-One-Trip.webp?v=1786519875"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 540000, sku: "IW-STR-0090" },
@@ -1875,7 +1875,7 @@ export const products: Product[] = [
       "Dimensions": "12ft x 9ft",
       "Best for": "Hardened job-site restrooms; High-traffic event toilets; Remote crew sanitation; Secure park and yard facilities; Durable construction welfare; All-weather restroom block",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/82197173-21-Steel-Toilet-Cabin-12Ft-x-9Ft-1-1.png?v=1786519871", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/bf0888b3-21-Steel-Toilet-Cabin-12Ft-x-9Ft1-1-1.png?v=1786519871", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/b08d6b4c-21-Steel-Toilet-Cabin-12Ft-x-9Ft2-1-1.png?v=1786519871"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/bf0888b3-21-Steel-Toilet-Cabin-12Ft-x-9Ft1-1-1.png?v=1786519871", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/b08d6b4c-21-Steel-Toilet-Cabin-12Ft-x-9Ft2-1-1.png?v=1786519871", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/82197173-21-Steel-Toilet-Cabin-12Ft-x-9Ft-1-1.png?v=1786519871"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 545000, sku: "IW-STR-0091" },
@@ -1896,7 +1896,7 @@ export const products: Product[] = [
       "Dimensions": "20ft x 10ft",
       "Best for": "Roomy site headquarters; Open-plan office or canteen; Warm all-season welfare space; Planning and meeting room; Movable crew base; Professional on-site office",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/af491a7c-20Ft-x-10Ft-Jackleg-Office-Cabin.webp?v=1786519871", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/c450c4f4-20Ft-x-10Ft-Jackleg-Office-Cabin1-1.webp?v=1786519871", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/de0b3339-20Ft-x-10Ft-Jackleg-Office-Cabin2-1.webp?v=1786519870"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/c450c4f4-20Ft-x-10Ft-Jackleg-Office-Cabin1-1.webp?v=1786519871", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/de0b3339-20Ft-x-10Ft-Jackleg-Office-Cabin2-1.webp?v=1786519870", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/af491a7c-20Ft-x-10Ft-Jackleg-Office-Cabin.webp?v=1786519871"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 520000, sku: "IW-STR-0092" },
@@ -1959,7 +1959,7 @@ export const products: Product[] = [
       "Dimensions": "40ft x 8ft",
       "Best for": "Hazardous material containment; Chemical and drum storage; Bunded liquid holding; Industrial spill-safe store; Compliant hazardous lock-up; Heavy-duty site containment",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/4dea7e91-40Ft-X-8Ft-Raised-Bunded-Store.webp?v=1786519875", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/967b0bf7-40Ft-X-8Ft-Raised-Bunded-Store1-1.webp?v=1786519875", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/6f52ec57-40Ft-X-8Ft-Raised-Bunded-Store2-1.webp?v=1786519875"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/967b0bf7-40Ft-X-8Ft-Raised-Bunded-Store1-1.webp?v=1786519875", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/6f52ec57-40Ft-X-8Ft-Raised-Bunded-Store2-1.webp?v=1786519875", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/4dea7e91-40Ft-X-8Ft-Raised-Bunded-Store.webp?v=1786519875"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 695000, sku: "IW-STR-0095" },
@@ -1980,7 +1980,7 @@ export const products: Product[] = [
       "Dimensions": "40ft x 8ft",
       "Best for": "Rugged everyday storage; Secure tool and gear lock-up; Weatherproof site store; Contractor bulk storage; Farm and yard storage; Long-term dry storage",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/27f39bfe-40Ft-X-8Ft-Used-Shipping-Container-Standard-1.webp?v=1786519875", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/f9f9ddbc-40Ft-X-8Ft-Used-Shipping-Container-Standard1.webp?v=1786519875"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/f9f9ddbc-40Ft-X-8Ft-Used-Shipping-Container-Standard1.webp?v=1786519875", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/27f39bfe-40Ft-X-8Ft-Used-Shipping-Container-Standard-1.webp?v=1786519875"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 180000, sku: "IW-STR-0096" },
@@ -2043,7 +2043,7 @@ export const products: Product[] = [
       "Dimensions": "20ft x 8ft",
       "Best for": "Hardened mess and store; Crew canteen with lock-up; Welfare plus equipment bay; Stackable dual-purpose unit; Secure site rest and storage; Long-term welfare and store",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/99ccacaf-20Ft-x-8Ft-Steel-Canteen-Store-Cabin.webp?v=1786519870", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/8fb4109f-20Ft-x-8Ft-Steel-Canteen-Store-Cabin1-2.webp?v=1786519870"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/8fb4109f-20Ft-x-8Ft-Steel-Canteen-Store-Cabin1-2.webp?v=1786519870", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/99ccacaf-20Ft-x-8Ft-Steel-Canteen-Store-Cabin.webp?v=1786519870"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 500000, sku: "IW-STR-0099" },
@@ -2064,7 +2064,7 @@ export const products: Product[] = [
       "Dimensions": "13.1ft x 6.9ft",
       "Best for": "Hardened equipment store; Secure grounds and estate store; Modular expandable storage; Club and sports gear lock-up; Tool and kit storage; Relocatable yard store",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/cc181bc7-4M-X-2.1M-Flat-Pack-Container-Store-Galvanised.webp?v=1786519875", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/cee98648-4M-X-2.1M-Flat-Pack-Container-Store-Galvanised1-1.webp?v=1786519874", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/2e91dc29-4M-X-2.1M-Flat-Pack-Container-Store-Galvanised3-1.webp?v=1786519876"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/cee98648-4M-X-2.1M-Flat-Pack-Container-Store-Galvanised1-1.webp?v=1786519874", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/2e91dc29-4M-X-2.1M-Flat-Pack-Container-Store-Galvanised3-1.webp?v=1786519876", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/cc181bc7-4M-X-2.1M-Flat-Pack-Container-Store-Galvanised.webp?v=1786519875"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 90000, sku: "IW-STR-0100" },
@@ -2085,7 +2085,7 @@ export const products: Product[] = [
       "Dimensions": "40ft x 8ft",
       "Best for": "High-clearance machinery storage; Tall inventory lock-up; Forklift-moved equipment store; Weatherproof contractor storage; Bulk and pallet storage; Long-term secure holding",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/9fafd2fc-40Ft-X-8Ft-Used-Shipping-Container-High-Cube.webp?v=1786519875", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/c069cb62-40Ft-X-8Ft-Used-Shipping-Container-High-Cube1.webp?v=1786519874", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/df1f8434-40Ft-X-8Ft-Used-Shipping-Container-High-Cube4.webp?v=1786519874"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/c069cb62-40Ft-X-8Ft-Used-Shipping-Container-High-Cube1.webp?v=1786519874", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/df1f8434-40Ft-X-8Ft-Used-Shipping-Container-High-Cube4.webp?v=1786519874", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/9fafd2fc-40Ft-X-8Ft-Used-Shipping-Container-High-Cube.webp?v=1786519875"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 225000, sku: "IW-STR-0101" },
@@ -2106,7 +2106,7 @@ export const products: Product[] = [
       "Dimensions": "13.1ft x 13.8ft",
       "Best for": "Large heavy-duty store; Linked workshop and equipment bay; Modular field building; Secure long-term storage; Grounds and estate store; Relocatable double-width space",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/32211a82-4M-X-4.2M-Side-Linked-Flat-Pack-Galvanised-2.webp?v=1786519874", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e5666862-4M-X-4.2M-Side-Linked-Flat-Pack-Galvanised2-2.webp?v=1786519875", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/9088c8b7-4M-X-4.2M-Side-Linked-Flat-Pack-Galvanised1-1.webp?v=1786519876"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e5666862-4M-X-4.2M-Side-Linked-Flat-Pack-Galvanised2-2.webp?v=1786519875", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/9088c8b7-4M-X-4.2M-Side-Linked-Flat-Pack-Galvanised1-1.webp?v=1786519876", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/32211a82-4M-X-4.2M-Side-Linked-Flat-Pack-Galvanised-2.webp?v=1786519874"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 200000, sku: "IW-STR-0102" },
@@ -2127,7 +2127,7 @@ export const products: Product[] = [
       "Dimensions": "20ft x 8ft",
       "Best for": "Hardened office or meeting room; Crew canteen or rest space; Flexible site welfare; Contractor headquarters; Secure admin space; Long-term project base",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/d33fcee0-20Ft-x-8Ft-Steel-Office-Canteen-Cabin.webp?v=1786519871", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/fabd195e-20Ft-x-8Ft-Steel-Office-Canteen-Cabin1-1.webp?v=1786519871", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/68cfb87a-20Ft-x-8Ft-Steel-Office-Canteen-Cabin2-2.webp?v=1786519871"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/fabd195e-20Ft-x-8Ft-Steel-Office-Canteen-Cabin1-1.webp?v=1786519871", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/68cfb87a-20Ft-x-8Ft-Steel-Office-Canteen-Cabin2-2.webp?v=1786519871", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/d33fcee0-20Ft-x-8Ft-Steel-Office-Canteen-Cabin.webp?v=1786519871"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 520000, sku: "IW-STR-0103" },
@@ -2190,7 +2190,7 @@ export const products: Product[] = [
       "Dimensions": "13.1ft x 13.8ft",
       "Best for": "Discreet grounds store; Large linked equipment bay; Estate and maintenance store; Modular field building; Secure long-term storage; Relocatable double-width space",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/ab59b35a-4M-X-4.2M-Side-Linked-Flat-Pack-Powder-Coated2-1.webp?v=1786519875", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/fcd0214c-4M-X-4.2M-Side-Linked-Flat-Pack-Powder-Coated1.webp?v=1786519875"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/fcd0214c-4M-X-4.2M-Side-Linked-Flat-Pack-Powder-Coated1.webp?v=1786519875", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/ab59b35a-4M-X-4.2M-Side-Linked-Flat-Pack-Powder-Coated2-1.webp?v=1786519875"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 135000, sku: "IW-STR-0106" },
@@ -2211,7 +2211,7 @@ export const products: Product[] = [
       "Dimensions": "19.7ft x 6.9ft",
       "Best for": "Long-run heavy-duty store; End-linked equipment bay; Long-item and pipe storage; Grounds and estate store; Secure long-term storage; Relocatable extended space",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/8fae8b23-6M-X-2.1M-End-Linked-Flat-Packed-Galvanised.webp?v=1786519875", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/1ceb3845-6M-X-2.1M-End-Linked-Flat-Packed-Galvanised1-1.webp?v=1786519875", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/a097bcc7-6M-X-2.1M-End-Linked-Flat-Packed-Galvanised3-1.webp?v=1786519875"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/1ceb3845-6M-X-2.1M-End-Linked-Flat-Packed-Galvanised1-1.webp?v=1786519875", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/a097bcc7-6M-X-2.1M-End-Linked-Flat-Packed-Galvanised3-1.webp?v=1786519875", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/8fae8b23-6M-X-2.1M-End-Linked-Flat-Packed-Galvanised.webp?v=1786519875"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 160000, sku: "IW-STR-0107" },
@@ -2232,7 +2232,7 @@ export const products: Product[] = [
       "Dimensions": "19.7ft x 6.9ft",
       "Best for": "Club and sports equipment store; Rowing and long-item storage; Expandable modular store; Grounds and estate store; Secure relocatable storage; Long-term gear lock-up",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/b5309c36-8M-X-2.1M-End-Linked-Flat-Packed-Powder-Coated1-3.webp?v=1786519874", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/1ed53093-8M-X-2.1M-End-Linked-Flat-Packed-Powder-Coated3-2.webp?v=1786519875"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/1ed53093-8M-X-2.1M-End-Linked-Flat-Packed-Powder-Coated3-2.webp?v=1786519875", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/b5309c36-8M-X-2.1M-End-Linked-Flat-Packed-Powder-Coated1-3.webp?v=1786519874"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 165000, sku: "IW-STR-0108" },
@@ -2253,7 +2253,7 @@ export const products: Product[] = [
       "Dimensions": "24ft x 9ft",
       "Best for": "Large hardened site office; Team briefing and meeting room; Open-plan crew workspace; Exposed-site welfare office; Contractor command post; Long-term project headquarters",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/0daac0af-24Ft-x-9Ft-Steel-Anti-Vandal-Office-Cabin.webp?v=1786519871", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/489b65ab-24Ft-x-9Ft-Steel-Anti-Vandal-Office-Cabin1-1.webp?v=1786519870"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/489b65ab-24Ft-x-9Ft-Steel-Anti-Vandal-Office-Cabin1-1.webp?v=1786519870", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/0daac0af-24Ft-x-9Ft-Steel-Anti-Vandal-Office-Cabin.webp?v=1786519871"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 545000, sku: "IW-STR-0109" },
@@ -2273,7 +2273,7 @@ export const products: Product[] = [
       "Condition": "Used – Like New, Very Clean",
       "Best for": "Heavy-duty welfare waste base; High-traffic site sanitation; Festival and event welfare; Long-run crew toilet support; Remote sanitation infrastructure; Reduced-service waste storage",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/9f751baf-31-Sit-On-Waste-Tank-6500-LTR.webp?v=1786519870", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/c0913686-31-Sit-On-Waste-Tank-6500-LTR1-1.webp?v=1786519871", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/195d3e26-31-Sit-On-Waste-Tank-6500-LTR2-1.webp?v=1786519871"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/c0913686-31-Sit-On-Waste-Tank-6500-LTR1-1.webp?v=1786519871", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/195d3e26-31-Sit-On-Waste-Tank-6500-LTR2-1.webp?v=1786519871", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/9f751baf-31-Sit-On-Waste-Tank-6500-LTR.webp?v=1786519870"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 205000, sku: "IW-STR-0110" },
@@ -2294,7 +2294,7 @@ export const products: Product[] = [
       "Dimensions": "24ft x 9ft",
       "Best for": "Large hardened office or mess; Crew canteen and workspace; Team briefing room; Flexible site welfare; Contractor headquarters; Long-term project base",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/5f9a4aff-24Ft-x-9Ft-Steel-Office-Canteen-Cabin-2.png?v=1786519871", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/613f3e1d-24Ft-x-9Ft-Steel-Office-Canteen-Cabin1-1.jpg?v=1786519871"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/613f3e1d-24Ft-x-9Ft-Steel-Office-Canteen-Cabin1-1.jpg?v=1786519871", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/5f9a4aff-24Ft-x-9Ft-Steel-Office-Canteen-Cabin-2.png?v=1786519871"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 560000, sku: "IW-STR-0111" },
@@ -2336,7 +2336,7 @@ export const products: Product[] = [
       "Dimensions": "26.2ft x 6.9ft",
       "Best for": "Long-run heavy-duty store; End-linked equipment bay; Custom-length storage; Long-item and pipe storage; Grounds and estate store; Relocatable extended space",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/349072fb-8M-X-2.1M-End-Linked-Flat-Packed-Powder-Coated.webp?v=1786519876", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/af708174-8M-X-2.1M-End-Linked-Flat-Packed-Powder-Coated1-2.webp?v=1786519875", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/8132dda2-8M-X-2.1M-End-Linked-Flat-Packed-Powder-Coated4-1.webp?v=1786519876"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/af708174-8M-X-2.1M-End-Linked-Flat-Packed-Powder-Coated1-2.webp?v=1786519875", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/8132dda2-8M-X-2.1M-End-Linked-Flat-Packed-Powder-Coated4-1.webp?v=1786519876", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/349072fb-8M-X-2.1M-End-Linked-Flat-Packed-Powder-Coated.webp?v=1786519876"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 230000, sku: "IW-STR-0113" },
@@ -2356,7 +2356,7 @@ export const products: Product[] = [
       "Condition": "Used – Like New, Very Clean",
       "Best for": "Heavy-duty parts racking; Three-tier tool storage; Container workshop fit-out; Organized equipment storage; Maximizing vertical space; Durable inventory shelving",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/5fffdbcd-Adjustable-Heavy-Duty-Three-Tier-Single-Bay.webp?v=1786519875", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/43889006-Adjustable-Heavy-Duty-Three-Tier-Single-Bay1-1.webp?v=1786519874"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/43889006-Adjustable-Heavy-Duty-Three-Tier-Single-Bay1-1.webp?v=1786519874", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/5fffdbcd-Adjustable-Heavy-Duty-Three-Tier-Single-Bay.webp?v=1786519875"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 35000, sku: "IW-STR-0114" },
@@ -2376,7 +2376,7 @@ export const products: Product[] = [
       "Condition": "Used – Like New, Very Clean",
       "Best for": "Heavy-duty parts racking; Two-tier tool storage; Single-side container fit-out; Organized equipment storage; Scalable container shelving; Durable inventory racking",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/7e9f07ec-Adjustable-Heavy-Duty-Two-Tier.webp?v=1786519874", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/a415bad0-Adjustable-Heavy-Duty-Two-Tier-1-2.webp?v=1786519874", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/4bdcea85-Adjustable-Heavy-Duty-Two-Tier-2-1.webp?v=1786519875"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/a415bad0-Adjustable-Heavy-Duty-Two-Tier-1-2.webp?v=1786519874", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/4bdcea85-Adjustable-Heavy-Duty-Two-Tier-2-1.webp?v=1786519875", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/7e9f07ec-Adjustable-Heavy-Duty-Two-Tier.webp?v=1786519874"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 25000, sku: "IW-STR-0115" },
@@ -2418,7 +2418,7 @@ export const products: Product[] = [
       "Dimensions": "24ft x 9ft",
       "Best for": "Large hardened lock-up; Stackable secure store; Anti-theft equipment storage; Depot and yard storage; Space-saving stacked units; Long-term bulk storage",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/1947619a-24Ft-x-9Ft-Steel-Store-Suitable-for-stacking.webp?v=1786519870", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/95230cf0-24Ft-x-9Ft-Steel-Store-Suitable-for-stacking1-1.webp?v=1786519871"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/95230cf0-24Ft-x-9Ft-Steel-Store-Suitable-for-stacking1-1.webp?v=1786519871", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/1947619a-24Ft-x-9Ft-Steel-Store-Suitable-for-stacking.webp?v=1786519870"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 325000, sku: "IW-STR-0117" },
@@ -2458,7 +2458,7 @@ export const products: Product[] = [
       "Condition": "Used – Like New, Very Clean",
       "Best for": "Heavy tool and equipment storage; Container fit-out racking; Parts and spares organization; Jobsite stores shelving; Workshop material racks; Fleet and depot storage",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/a3aae81e-Adjustable-Heavy-Duty-Three-Tier-Racking.webp?v=1786519875", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/50949a32-Adjustable-Heavy-Duty-Three-Tier-Racking1-2.webp?v=1786519874"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/50949a32-Adjustable-Heavy-Duty-Three-Tier-Racking1-2.webp?v=1786519874", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/a3aae81e-Adjustable-Heavy-Duty-Three-Tier-Racking.webp?v=1786519875"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 30000, sku: "IW-STR-0119" },
@@ -2499,7 +2499,7 @@ export const products: Product[] = [
       "Dimensions": "10ft x 8ft",
       "Best for": "Bunded chemical storage; Fuel and lubricant containment; Secure equipment store; Farm and agricultural supplies; Contractor materials lockup; Hazardous stock storage",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/80e6f2c8-10Ft-X-8Ft-Flat-Floor-Bunded-Store.webp?v=1786519875", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/5297498d-10Ft-X-8Ft-Flat-Floor-Bunded-Store1-1.webp?v=1786519875", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/acca90a7-10Ft-X-8Ft-Flat-Floor-Bunded-Store3-1.webp?v=1786519875"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/5297498d-10Ft-X-8Ft-Flat-Floor-Bunded-Store1-1.webp?v=1786519875", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/acca90a7-10Ft-X-8Ft-Flat-Floor-Bunded-Store3-1.webp?v=1786519875", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/80e6f2c8-10Ft-X-8Ft-Flat-Floor-Bunded-Store.webp?v=1786519875"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 500000, sku: "IW-STR-0121" },
@@ -2520,7 +2520,7 @@ export const products: Product[] = [
       "Dimensions": "16ft x 9ft",
       "Best for": "Long-run construction welfare; Industrial site sanitation; Large event restroom blocks; Remote crew facilities; Yard and depot washrooms; Festival and venue toilets",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/fc97347f-31-Steel-Toilet-Cabin-16Ft-x-9Ft.png?v=1786519871", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/72e29ed5-31-Steel-Toilet-Cabin-16Ft-x-9Ft1-1.jpg?v=1786519871", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e9263f92-31-Steel-Toilet-Cabin-16Ft-x-9Ft2-1.jpg?v=1786519871"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/72e29ed5-31-Steel-Toilet-Cabin-16Ft-x-9Ft1-1.jpg?v=1786519871", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e9263f92-31-Steel-Toilet-Cabin-16Ft-x-9Ft2-1.jpg?v=1786519871", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/fc97347f-31-Steel-Toilet-Cabin-16Ft-x-9Ft.png?v=1786519871"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 605000, sku: "IW-STR-0122" },
@@ -2581,7 +2581,7 @@ export const products: Product[] = [
       "Dimensions": "10ft x 8ft",
       "Best for": "Secure ground-level storage; Heavy tool and gear lockup; Farm and agricultural storage; Jobsite material store; Compact yard storage; Equipment and spares storage",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/d02b6789-Used-10Ft-Cut-Down-Container6.jpg?v=1786519875", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/b26b17d8-Used-10Ft-Cut-Down-Container-1.jpg?v=1786519875", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/bbd56243-Used-10Ft-Cut-Down-Container1-1.jpg?v=1786519876"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/b26b17d8-Used-10Ft-Cut-Down-Container-1.jpg?v=1786519875", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/bbd56243-Used-10Ft-Cut-Down-Container1-1.jpg?v=1786519876", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/d02b6789-Used-10Ft-Cut-Down-Container6.jpg?v=1786519875"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 160000, sku: "IW-STR-0125" },
@@ -2601,7 +2601,7 @@ export const products: Product[] = [
       "Condition": "Used – Like New, Very Clean",
       "Best for": "Heavy-duty compact storage; Tool and equipment store; Jobsite material lockup; Farm and yard storage; Secure spares storage; Tight-access site storage",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/1a0169cf-8Ft-One-Trip-Shipping-Container-Green-1.webp?v=1786519875", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/94e6db3a-8Ft-One-Trip-Shipping-Container-Green1-1.webp?v=1786519874", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/a68ce3ee-8Ft-One-Trip-Shipping-Container-Green3-1.webp?v=1786519875"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/94e6db3a-8Ft-One-Trip-Shipping-Container-Green1-1.webp?v=1786519874", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/a68ce3ee-8Ft-One-Trip-Shipping-Container-Green3-1.webp?v=1786519875", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/1a0169cf-8Ft-One-Trip-Shipping-Container-Green-1.webp?v=1786519875"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 110000, sku: "IW-STR-0126" },
@@ -2622,7 +2622,7 @@ export const products: Product[] = [
       "Dimensions": "10ft x 8ft",
       "Best for": "Rugged secure storage; Tool and equipment lockup; Jobsite inventory store; Farm and agricultural storage; Compact yard storage; Dry goods and stock storage",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/bbccbcb9-10Ft-X-8Ft-Shipping-Container-One-trip-Blue.webp?v=1786519875", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/11702a2b-10Ft-X-8Ft-Shipping-Container-One-trip-Blue2-1.webp?v=1786519875", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/93501fd7-10Ft-X-8Ft-Shipping-Container-One-trip-Blue1-1.webp?v=1786519874"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/11702a2b-10Ft-X-8Ft-Shipping-Container-One-trip-Blue2-1.webp?v=1786519875", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/93501fd7-10Ft-X-8Ft-Shipping-Container-One-trip-Blue1-1.webp?v=1786519874", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/bbccbcb9-10Ft-X-8Ft-Shipping-Container-One-trip-Blue.webp?v=1786519875"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 170000, sku: "IW-STR-0127" },
@@ -2642,7 +2642,7 @@ export const products: Product[] = [
       "Condition": "Used – Like New, Very Clean",
       "Best for": "Project meeting and briefing room; Site management office; Training and induction space; Client and inspection meetings; Temporary boardroom; Multi-unit welfare complex office",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e658c4a4-32Ft-ECOlink-Meeting-Room-Cabin.webp?v=1786519871", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/4ef1a8f1-32Ft-ECOlink-Meeting-Room-Cabin1-1.webp?v=1786519870", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/b3f0ed4f-32Ft-ECOlink-Meeting-Room-Cabin2-1.webp?v=1786519871"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/4ef1a8f1-32Ft-ECOlink-Meeting-Room-Cabin1-1.webp?v=1786519870", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/b3f0ed4f-32Ft-ECOlink-Meeting-Room-Cabin2-1.webp?v=1786519871", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e658c4a4-32Ft-ECOlink-Meeting-Room-Cabin.webp?v=1786519871"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 885000, sku: "IW-STR-0128" },
@@ -2684,7 +2684,7 @@ export const products: Product[] = [
       "Dimensions": "32ft x 10ft",
       "Best for": "Secure site office; Project management HQ; Reception or sales cabin; Relocatable admin space; Depot and yard office; Multi-project reuse",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/5e950fff-32Ft-x-10Ft-Jackleg-Plastisol-Office-Cabin-1.webp?v=1786519871", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/96c1072b-32Ft-x-10Ft-Jackleg-Plastisol-Office-Cabin1-1-1.webp?v=1786519870", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/29f7d8cb-32Ft-x-10Ft-Jackleg-Plastisol-Office-Cabin2-1.webp?v=1786519871"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/96c1072b-32Ft-x-10Ft-Jackleg-Plastisol-Office-Cabin1-1-1.webp?v=1786519870", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/29f7d8cb-32Ft-x-10Ft-Jackleg-Plastisol-Office-Cabin2-1.webp?v=1786519871", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/5e950fff-32Ft-x-10Ft-Jackleg-Plastisol-Office-Cabin-1.webp?v=1786519871"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 730000, sku: "IW-STR-0130" },
@@ -2724,7 +2724,7 @@ export const products: Product[] = [
       "Condition": "Used – Like New, Very Clean",
       "Best for": "Rugged compact storage; Tool and gear lockup; Secure inventory store; Farm and agricultural storage; Jobsite material storage; Tight-access yard storage",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/39f9ffda-8Ft-Shipping-Container-One-Trip-Blue.webp?v=1786519874", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/77c150dc-8Ft-Shipping-Container-One-Trip-Blue2-1.webp?v=1786519874", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/18d1f5f7-8Ft-Shipping-Container-One-Trip-Blue1-1.webp?v=1786519875"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/77c150dc-8Ft-Shipping-Container-One-Trip-Blue2-1.webp?v=1786519874", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/18d1f5f7-8Ft-Shipping-Container-One-Trip-Blue1-1.webp?v=1786519875", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/39f9ffda-8Ft-Shipping-Container-One-Trip-Blue.webp?v=1786519874"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 105000, sku: "IW-STR-0132" },
@@ -2765,7 +2765,7 @@ export const products: Product[] = [
       "Dimensions": "14.1ft x 7.5ft",
       "Best for": "Durable site office; Hard-to-reach location setup; Reception or gatehouse office; Remote project workspace; Relocatable admin cabin; Small business unit",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/3e1c5d0e-4.3m-X-2.3m-Flat-Packed-Office-Cabin.webp?v=1786519871", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/ed47f988-4.3m-X-2.3m-Flat-Packed-Office-Cabin1-1.webp?v=1786519872", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/eca1a062-4.3m-X-2.3m-Flat-Packed-Office-Cabin2-1.webp?v=1786519871"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/ed47f988-4.3m-X-2.3m-Flat-Packed-Office-Cabin1-1.webp?v=1786519872", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/eca1a062-4.3m-X-2.3m-Flat-Packed-Office-Cabin2-1.webp?v=1786519871", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/3e1c5d0e-4.3m-X-2.3m-Flat-Packed-Office-Cabin.webp?v=1786519871"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 240000, sku: "IW-STR-0134" },
@@ -2807,7 +2807,7 @@ export const products: Product[] = [
       "Dimensions": "40ft x 10ft",
       "Best for": "Large secure site office; Project management HQ; Welfare and admin block; Reception or meeting space; Exposed-site workspace; Multi-project reuse",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/3b62bbf2-40Ft-x-10Ft-Jackleg-Office-Cabin.webp?v=1786519870", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/142d132f-40Ft-x-10Ft-Jackleg-Office-Cabin1-1.webp?v=1786519870"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/142d132f-40Ft-x-10Ft-Jackleg-Office-Cabin1-1.webp?v=1786519870", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/3b62bbf2-40Ft-x-10Ft-Jackleg-Office-Cabin.webp?v=1786519870"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 830000, sku: "IW-STR-0136" },
@@ -2928,7 +2928,7 @@ export const products: Product[] = [
       "Dimensions": "9.8ft x 6.9ft",
       "Best for": "Weatherproof secure storage; Tool and equipment lockup; Farm and agricultural storage; Modular storage expansion; Remote or tight-access sites; Jobsite material store",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/d6286c63-3m-x-2.1m-Flat-Pack-Storage-Container-Galvanised4-3.webp?v=1786519876", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/c657405d-3m-x-2.1m-Flat-Pack-Storage-Container-Galvanised-1.webp?v=1786519876", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/f78421a9-3m-x-2.1m-Flat-Pack-Storage-Container-Galvanised1-3.webp?v=1786519875"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/c657405d-3m-x-2.1m-Flat-Pack-Storage-Container-Galvanised-1.webp?v=1786519876", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/f78421a9-3m-x-2.1m-Flat-Pack-Storage-Container-Galvanised1-3.webp?v=1786519875", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/d6286c63-3m-x-2.1m-Flat-Pack-Storage-Container-Galvanised4-3.webp?v=1786519876"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 90000, sku: "IW-STR-0142" },
@@ -2948,7 +2948,7 @@ export const products: Product[] = [
       "Condition": "Used – Like New, Very Clean",
       "Best for": "Mobile service kiosk; Event concession stand; Security or gatehouse post; Parking control booth; Pop-up retail outlet; Relocatable box office",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/309ac923-4M-Flat-Pack-Kiosk3-1-1.webp?v=1786519875", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/bda1053d-4M-Flat-Pack-Kiosk-1.webp?v=1786519875", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/fbd85640-4M-Flat-Pack-Kiosk2-1-1.webp?v=1786519875"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/bda1053d-4M-Flat-Pack-Kiosk-1.webp?v=1786519875", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/fbd85640-4M-Flat-Pack-Kiosk2-1-1.webp?v=1786519875", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/309ac923-4M-Flat-Pack-Kiosk3-1-1.webp?v=1786519875"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 120000, sku: "IW-STR-0143" },
@@ -2969,7 +2969,7 @@ export const products: Product[] = [
       "Dimensions": "20ft x 8ft",
       "Best for": "Rugged on-site storage; Heavy tool and gear lockup; Inventory and stock storage; Farm and agricultural storage; Jobsite material store; Fleet and depot storage",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/b4c903d8-Grade-A-Standard-20Ft-Shipping-Container-1-2.webp?v=1786519874", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/f14a88e4-Grade-A-Standard-20Ft-Shipping-Container.webp?v=1786519874", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/cf910904-Grade-A-Standard-20Ft-Shipping-Container-2-2.webp?v=1786519875"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/f14a88e4-Grade-A-Standard-20Ft-Shipping-Container.webp?v=1786519874", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/cf910904-Grade-A-Standard-20Ft-Shipping-Container-2-2.webp?v=1786519875", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/b4c903d8-Grade-A-Standard-20Ft-Shipping-Container-1-2.webp?v=1786519874"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 165000, sku: "IW-STR-0144" },
@@ -2990,7 +2990,7 @@ export const products: Product[] = [
       "Dimensions": "9.8ft x 6.9ft",
       "Best for": "Weatherproof secure storage; Tool and equipment lockup; Farm and agricultural storage; Modular storage expansion; Tight-access site setup; Jobsite material store",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/91aed359-3M-X-2.1M-Flat-Pack-Storage-Container-2-3.webp?v=1786519874", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/bf9afe92-3M-X-2.1M-Flat-Pack-Storage-Container-1-6.webp?v=1786519875", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/275388e4-3M-X-2.1M-Flat-Pack-Storage-Container-3-3.webp?v=1786519875"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/bf9afe92-3M-X-2.1M-Flat-Pack-Storage-Container-1-6.webp?v=1786519875", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/275388e4-3M-X-2.1M-Flat-Pack-Storage-Container-3-3.webp?v=1786519875", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/91aed359-3M-X-2.1M-Flat-Pack-Storage-Container-2-3.webp?v=1786519874"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 85000, sku: "IW-STR-0145" },
@@ -3010,7 +3010,7 @@ export const products: Product[] = [
       "Condition": "Used – Like New, Very Clean",
       "Best for": "Demolition and construction debris; Heavy landscaping and yard waste; Estate and property cleanouts; Roofing and remodel waste; Recurring job-site containment; Bulk material collection",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/ea99bcd7-DSC07999-scaled-e1703604880379.jpg?v=1786519886", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/9a2b8c4e-DSC07994-scaled-1.jpg?v=1786519886", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/b3287031-DSC07998-scaled-1.jpg?v=1786519887", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/0af1f717-DSC08003-scaled-1.jpg?v=1786519886"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/9a2b8c4e-DSC07994-scaled-1.jpg?v=1786519886", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/b3287031-DSC07998-scaled-1.jpg?v=1786519887", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/0af1f717-DSC08003-scaled-1.jpg?v=1786519886", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/ea99bcd7-DSC07999-scaled-e1703604880379.jpg?v=1786519886"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 60000, sku: "IW-STR-0146" },
@@ -3031,7 +3031,7 @@ export const products: Product[] = [
       "Dimensions": "10ft x 8ft",
       "Best for": "Heavy-duty jobsite storage; Secure equipment and tool lockup; Inventory and stock overflow; Farm, ranch, or shop storage; Weatherproof document storage; Compact-site secure storage",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e9dd4db2-10Ft-X-8Ft-One-Trip-White.webp?v=1786519878", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/b26feaf6-10Ft-X-8Ft-One-Trip-White1-1.webp?v=1786519878", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/2f7c1fca-10Ft-X-8Ft-One-Trip-White2-1.webp?v=1786519878"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/b26feaf6-10Ft-X-8Ft-One-Trip-White1-1.webp?v=1786519878", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/2f7c1fca-10Ft-X-8Ft-One-Trip-White2-1.webp?v=1786519878", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e9dd4db2-10Ft-X-8Ft-One-Trip-White.webp?v=1786519878"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 170000, sku: "IW-STR-0147" },
@@ -3052,7 +3052,7 @@ export const products: Product[] = [
       "Dimensions": "10ft x 8ft",
       "Best for": "Heavy-duty jobsite storage; Secure tool and equipment lockup; Stock and inventory overflow; Farm, ranch, or shop storage; Weatherproof document storage; Compact-site secure storage",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/f8817f2e-10Ft-X-8Ft-One-Trip-Green.webp?v=1786519878", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/7865e812-10Ft-X-8Ft-One-Trip-Green2-1.webp?v=1786519878", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e063ca7a-10Ft-X-8Ft-One-Trip-Green1-1.webp?v=1786519878"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/7865e812-10Ft-X-8Ft-One-Trip-Green2-1.webp?v=1786519878", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e063ca7a-10Ft-X-8Ft-One-Trip-Green1-1.webp?v=1786519878", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/f8817f2e-10Ft-X-8Ft-One-Trip-Green.webp?v=1786519878"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 170000, sku: "IW-STR-0148" },
@@ -3073,7 +3073,7 @@ export const products: Product[] = [
       "Dimensions": "10ft x 8ft",
       "Best for": "Craning in heavy or awkward loads; Offshore rigging and supply runs; Dense-material transport; Top-loaded bulk storage; Stackable jobsite handling; Heavy-industry ground storage",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/35c5ce16-10ft-DNV-2.7-1-Half-Height-Open-Top-Containers1-600x450-1.webp?v=1786519906", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/5673d808-10ft-DNV-2.7-1-Half-Height-Open-Top-Containers2-600x450-1.webp?v=1786519906", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/c44a0d04-10ft-DNV-2.7-1-Half-Height-Open-Top-Containers5-600x450-1.webp?v=1786519907", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/3ff5be0a-10ft-DNV-2.7-1-Half-Height-Open-Top-Containers3-600x450-1.webp?v=1786519906"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/5673d808-10ft-DNV-2.7-1-Half-Height-Open-Top-Containers2-600x450-1.webp?v=1786519906", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/c44a0d04-10ft-DNV-2.7-1-Half-Height-Open-Top-Containers5-600x450-1.webp?v=1786519907", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/3ff5be0a-10ft-DNV-2.7-1-Half-Height-Open-Top-Containers3-600x450-1.webp?v=1786519906", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/35c5ce16-10ft-DNV-2.7-1-Half-Height-Open-Top-Containers1-600x450-1.webp?v=1786519906"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 255000, sku: "IW-STR-0149" },
@@ -3094,7 +3094,7 @@ export const products: Product[] = [
       "Dimensions": "10ft x 8ft",
       "Best for": "Premium pop-up and event bars; Brewery and taproom builds; Backyard entertaining spaces; Festival and market service; Mobile hospitality venues; Secure lockup between events",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/85ede19d-10ft-Bar-Container3-1.webp?v=1786519906", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/dd085eab-10ft-Bar-Container1-1-1.webp?v=1786519906", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/cecb2e00-10ft-Bar-Container2-1-1.webp?v=1786519907"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/dd085eab-10ft-Bar-Container1-1-1.webp?v=1786519906", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/cecb2e00-10ft-Bar-Container2-1-1.webp?v=1786519907", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/85ede19d-10ft-Bar-Container3-1.webp?v=1786519906"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 180000, sku: "IW-STR-0150" },
@@ -3115,7 +3115,7 @@ export const products: Product[] = [
       "Dimensions": "10ft x 8ft",
       "Best for": "Spill-contained chemical storage; Fuel and oil drum containment; Hazardous-material lockup; Industrial site storage; Secure compact material storage; Ground-level jobsite duty",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/c9edefb3-125-07102008530-final-960x640-1-600x400-1.jpg?v=1786519906", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/c0ab38a4-125-07102008527-final-960x640-1-600x400-1.jpg?v=1786519906", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/d81da90e-125-07102008528-final-960x640-1-800x533-1.jpg?v=1786519907"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/c0ab38a4-125-07102008527-final-960x640-1-600x400-1.jpg?v=1786519906", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/d81da90e-125-07102008528-final-960x640-1-800x533-1.jpg?v=1786519907", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/c9edefb3-125-07102008530-final-960x640-1-600x400-1.jpg?v=1786519906"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 550000, sku: "IW-STR-0151" },
@@ -3136,7 +3136,7 @@ export const products: Product[] = [
       "Dimensions": "10ft x 8ft",
       "Best for": "Compact secure storage; Tool and equipment lockup; Home and garden storage; Retail inventory overflow; Jobsite storage on tight sites; Weatherproof long-term storage",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/8641cafb-11-10ft-dark-blue-open-final-960x640-1-600x400-1.jpg?v=1786519906", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e7075b35-11-10ft-dark-blue-front-final-960x640-1-600x400-1.jpg?v=1786519906"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e7075b35-11-10ft-dark-blue-front-final-960x640-1-600x400-1.jpg?v=1786519906", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/8641cafb-11-10ft-dark-blue-open-final-960x640-1-600x400-1.jpg?v=1786519906"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 125000, sku: "IW-STR-0152" },
@@ -3157,7 +3157,7 @@ export const products: Product[] = [
       "Dimensions": "20ft x 8ft",
       "Best for": "Rugged everyday site storage; Secure tool and equipment lockup; Inventory and retail storage; Farm and ranch duty; Contractor jobsite storage; Long-term weatherproof holding",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/a05c4d64-s-l1600-7-1-800x600-1.webp?v=1786519906", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/283e9745-s-l1600-8-1-800x600-1.webp?v=1786519906", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/ad97c48e-s-l1600-2-1-800x600-1.webp?v=1786519906", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/dd728574-s-l1600-1-800x600-1.webp?v=1786519907"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/283e9745-s-l1600-8-1-800x600-1.webp?v=1786519906", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/ad97c48e-s-l1600-2-1-800x600-1.webp?v=1786519906", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/dd728574-s-l1600-1-800x600-1.webp?v=1786519907", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/a05c4d64-s-l1600-7-1-800x600-1.webp?v=1786519906"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 195000, sku: "IW-STR-0153" },
@@ -3178,7 +3178,7 @@ export const products: Product[] = [
       "Dimensions": "40ft x 8ft",
       "Best for": "Side-access parts and tool storage; Long-material loading and staging; Walk-up warehouse-style access; Trade and contractor storage; Inventory organization; Ground-level heavy-duty storage",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/9455108c-images-2-800x800-1.jpg?v=1786519903", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/2eb0fdac-images-3-800x800-1.jpg?v=1786519903", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/7ab58392-images-4-800x800-1.jpg?v=1786519903", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/c7ce8e5b-images-5-800x800-1.jpg?v=1786519907"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/2eb0fdac-images-3-800x800-1.jpg?v=1786519903", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/7ab58392-images-4-800x800-1.jpg?v=1786519903", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/c7ce8e5b-images-5-800x800-1.jpg?v=1786519907", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/9455108c-images-2-800x800-1.jpg?v=1786519903"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 460000, sku: "IW-STR-0154" },
@@ -3199,7 +3199,7 @@ export const products: Product[] = [
       "Dimensions": "40ft x 8ft",
       "Best for": "High-volume site storage; Secure equipment and tool lockup; Farm and ranch duty; Contractor material storage; Inventory and retail holding; Long-term rugged storage",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/dc6dfb3c-IMG_1562-800x800-1.jpg?v=1786519903", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/d4f96f1c-IMG_1563-800x800-1.jpg?v=1786519902", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/09172f6e-IMG_1564-800x800-1.jpg?v=1786519903"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/d4f96f1c-IMG_1563-800x800-1.jpg?v=1786519902", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/09172f6e-IMG_1564-800x800-1.jpg?v=1786519903", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/dc6dfb3c-IMG_1562-800x800-1.jpg?v=1786519903"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 130000, sku: "IW-STR-0155" },
@@ -3241,7 +3241,7 @@ export const products: Product[] = [
       "Dimensions": "10ft x 8ft",
       "Best for": "Roll-up quick-access storage; Retail and vending builds; Secure tool and gear lockup; Home and garden storage; Pop-up and market use; Compact tight-site storage",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/95587f5b-IMG_1450-1.jpg?v=1786519903", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/7afdbef9-IMG_1448.jpg?v=1786519903", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/708c6383-IMG_1451-1.jpg?v=1786519903"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/7afdbef9-IMG_1448.jpg?v=1786519903", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/708c6383-IMG_1451-1.jpg?v=1786519903", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/95587f5b-IMG_1450-1.jpg?v=1786519903"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 95000, sku: "IW-STR-0157" },
@@ -3283,7 +3283,7 @@ export const products: Product[] = [
       "Dimensions": "10ft x 8ft",
       "Best for": "Rugged jobsite office; Compact on-site workshop; Site security office; Remote field workspace; Combined tool room and office; Expandable modular space",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/5ee129ca-IMG_2813-800x800-1.jpg?v=1786519904", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/2cd540a5-IMG_2812-800x800-1.jpg?v=1786519903", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/800f3387-IMG_2814-800x800-1.jpg?v=1786519902"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/2cd540a5-IMG_2812-800x800-1.jpg?v=1786519903", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/800f3387-IMG_2814-800x800-1.jpg?v=1786519902", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/5ee129ca-IMG_2813-800x800-1.jpg?v=1786519904"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 545000, sku: "IW-STR-0159" },
@@ -3303,7 +3303,7 @@ export const products: Product[] = [
       "Condition": "New",
       "Best for": "Maximum-volume storage; Tall-cargo and racking builds; Warehouse-grade overflow; Container conversion projects; Bulk farm and contractor storage; Long-term rugged holding",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/2bee3979-45Ft-New-HC-800x600-1.webp?v=1786519902", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/efd9bca4-45Ft-New-HC1-800x1067-1.webp?v=1786519902", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/eede3829-45Ft-New-HC3-800x600-1.webp?v=1786519902", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/767dd5ca-45Ft-New-HC4-800x1067-1.webp?v=1786519903"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/efd9bca4-45Ft-New-HC1-800x1067-1.webp?v=1786519902", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/eede3829-45Ft-New-HC3-800x600-1.webp?v=1786519902", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/767dd5ca-45Ft-New-HC4-800x1067-1.webp?v=1786519903", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/2bee3979-45Ft-New-HC-800x600-1.webp?v=1786519902"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 360000, sku: "IW-STR-0160" },
@@ -3324,7 +3324,7 @@ export const products: Product[] = [
       "Dimensions": "20ft x 8ft",
       "Best for": "Turnkey climate-controlled office; Rugged field office; Site management headquarters; Reception or sales space; Backyard studio or workspace; Relocatable modular office",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/f850e062-20-ft-20-Slate-Gray-Shiplap-120V-Shipping-Container-Office-Minisplit-800x600-1.webp?v=1786519903", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/8915c4df-20-ft-20-Slate-Gray-Shiplap-120V-Shipping-Container-Office-Minisplit3-800x1067-1.webp?v=1786519903", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/6497cff7-20-ft-20-Slate-Gray-Shiplap-120V-Shipping-Container-Office-Minisplit4-800x1067-1.webp?v=1786519902", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/8fd84356-20-ft-20-Slate-Gray-Shiplap-120V-Shipping-Container-Office-Minisplit5-800x600-1.webp?v=1786519902"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/8915c4df-20-ft-20-Slate-Gray-Shiplap-120V-Shipping-Container-Office-Minisplit3-800x1067-1.webp?v=1786519903", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/6497cff7-20-ft-20-Slate-Gray-Shiplap-120V-Shipping-Container-Office-Minisplit4-800x1067-1.webp?v=1786519902", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/8fd84356-20-ft-20-Slate-Gray-Shiplap-120V-Shipping-Container-Office-Minisplit5-800x600-1.webp?v=1786519902", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/f850e062-20-ft-20-Slate-Gray-Shiplap-120V-Shipping-Container-Office-Minisplit-800x600-1.webp?v=1786519903"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 545000, sku: "IW-STR-0161" },
@@ -3345,7 +3345,7 @@ export const products: Product[] = [
       "Dimensions": "10ft x 8ft",
       "Best for": "Compact secure storage; Tool and gear lockup; Home and garden storage; Light material storage; Tight-site jobsite storage; Rugged weatherproof holding",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/ae1a41bc-337-10ft-Cut-Down-Used-Container-Side-Profile-960x640-1-800x533-1.jpg?v=1786519902", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/6113fdfe-337-10ft-Cut-Down-Used-Doors-Open-960x640-1-800x533-1.jpg?v=1786519902", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/f5b002e9-337-10ft-Cut-Down-Used-End-Doors-Open-960x640-1-800x533-1.jpg?v=1786519903", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/edc76502-337-10ft-Cut-Down-Used-Container-960x640-1-800x533-1.jpg?v=1786519902"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/6113fdfe-337-10ft-Cut-Down-Used-Doors-Open-960x640-1-800x533-1.jpg?v=1786519902", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/f5b002e9-337-10ft-Cut-Down-Used-End-Doors-Open-960x640-1-800x533-1.jpg?v=1786519903", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/edc76502-337-10ft-Cut-Down-Used-Container-960x640-1-800x533-1.jpg?v=1786519902", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/ae1a41bc-337-10ft-Cut-Down-Used-Container-Side-Profile-960x640-1-800x533-1.jpg?v=1786519902"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 115000, sku: "IW-STR-0162" },
@@ -3365,7 +3365,7 @@ export const products: Product[] = [
       "Condition": "Used – Like New, Very Clean",
       "Best for": "Reliable on-site refrigeration; Restaurant and kitchen cold storage; Farm and produce cooling; Catering and event cold-chain; Pharmaceutical cold storage; Seasonal refrigerated capacity",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/09c60eda-s-l1600-9-1.webp?v=1786519902", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/375de7b0-s-l1600-8-2.webp?v=1786519903", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/b720e0d2-s-l1600-7-2.webp?v=1786519903", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/d13df8f6-s-l1600-6-2-800x603-1.webp?v=1786519902"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/375de7b0-s-l1600-8-2.webp?v=1786519903", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/b720e0d2-s-l1600-7-2.webp?v=1786519903", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/d13df8f6-s-l1600-6-2-800x603-1.webp?v=1786519902", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/09c60eda-s-l1600-9-1.webp?v=1786519902"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 560000, sku: "IW-STR-0163" },
@@ -3386,7 +3386,7 @@ export const products: Product[] = [
       "Dimensions": "40ft x 8ft",
       "Best for": "Side-access staging and storage; Long-material loading; High-cube racking builds; Walk-up warehouse access; Trade and contractor storage; Ground-level heavy-duty storage",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/8cd9227e-s-l1600-11-800x600-1.webp?v=1786519902", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/3f07a3a4-s-l1600-12-800x600-1.webp?v=1786519903", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e0e1ecbc-s-l1600-13-800x600-1.webp?v=1786519902", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/625f9ca9-s-l1600-14-800x600-1.webp?v=1786519903"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/3f07a3a4-s-l1600-12-800x600-1.webp?v=1786519903", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e0e1ecbc-s-l1600-13-800x600-1.webp?v=1786519902", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/625f9ca9-s-l1600-14-800x600-1.webp?v=1786519903", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/8cd9227e-s-l1600-11-800x600-1.webp?v=1786519902"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 655000, sku: "IW-STR-0164" },
@@ -3406,7 +3406,7 @@ export const products: Product[] = [
       "Condition": "Used – Like New, Very Clean",
       "Best for": "Rugged on-site refrigeration; Restaurant and kitchen cold storage; Farm and produce cooling; Event and catering cold-chain; Pharmaceutical cold storage; Seasonal refrigerated capacity",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/019316f4-s-l1600-18-800x584-1.webp?v=1786519903", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/82c0714f-s-l1600-19-800x595-1.webp?v=1786519902", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/48a6d80a-s-l1600-20.webp?v=1786519903", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/b9438067-s-l1600-23-800x594-1.webp?v=1786519902"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/82c0714f-s-l1600-19-800x595-1.webp?v=1786519902", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/48a6d80a-s-l1600-20.webp?v=1786519903", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/b9438067-s-l1600-23-800x594-1.webp?v=1786519902", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/019316f4-s-l1600-18-800x584-1.webp?v=1786519903"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 345000, sku: "IW-STR-0165" },
@@ -3427,7 +3427,7 @@ export const products: Product[] = [
       "Dimensions": "20ft x 8ft",
       "Best for": "Hazardous material containment; Flammable and chemical lockup; Fuel and solvent storage; Compliant industrial DG storage; Site safety storage; Secure hazardous inventory holding",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/54b46f15-s-l1600-1-2-800x600-1.webp?v=1786519902", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/5f65bb17-s-l1600-2-3-800x600-1.webp?v=1786519902", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/a4a9bf63-s-l1600-3-3-800x600-1.webp?v=1786519902", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/6d22b1be-s-l1600-4-3-800x600-1.webp?v=1786519902"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/5f65bb17-s-l1600-2-3-800x600-1.webp?v=1786519902", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/a4a9bf63-s-l1600-3-3-800x600-1.webp?v=1786519902", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/6d22b1be-s-l1600-4-3-800x600-1.webp?v=1786519902", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/54b46f15-s-l1600-1-2-800x600-1.webp?v=1786519902"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 920000, sku: "IW-STR-0166" },
@@ -3448,7 +3448,7 @@ export const products: Product[] = [
       "Dimensions": "40ft x 8ft",
       "Best for": "High-volume site storage; Secure tool and equipment lockup; Farm and ranch duty; Contractor material storage; Inventory and retail holding; Long-term rugged storage",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/da34360d-s-l1600-1-3-800x1067-1.webp?v=1786519902", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/3d2731eb-s-l1600-2-4-800x600-1.webp?v=1786519902"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/3d2731eb-s-l1600-2-4-800x600-1.webp?v=1786519902", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/da34360d-s-l1600-1-3-800x1067-1.webp?v=1786519902"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 120000, sku: "IW-STR-0167" },
@@ -3489,7 +3489,7 @@ export const products: Product[] = [
       "Dimensions": "40ft x 8ft",
       "Best for": "Insulated dry storage; Climate-buffered storage; Secure tool and gear lockup; Dry goods needing stable temps; Cold-room conversion base; Rugged ground-level storage",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/f1a4cc1d-s-l1600-7-4.webp?v=1786519904", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/4d2d78a5-s-l1600-6-4-800x379-1.webp?v=1786519902", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/6c68a95d-s-l1600-5-4-800x379-1.webp?v=1786519903", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/514316db-s-l1600-4-4-800x647-1.webp?v=1786519902"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/4d2d78a5-s-l1600-6-4-800x379-1.webp?v=1786519902", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/6c68a95d-s-l1600-5-4-800x379-1.webp?v=1786519903", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/514316db-s-l1600-4-4-800x647-1.webp?v=1786519902", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/f1a4cc1d-s-l1600-7-4.webp?v=1786519904"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 470000, sku: "IW-STR-0169" },
@@ -3509,7 +3509,7 @@ export const products: Product[] = [
       "Condition": "Used – Like New, Very Clean",
       "Best for": "Rugged everyday storage; Secure tool and equipment lockup; Inventory and retail holding; Farm and ranch duty; Contractor jobsite storage; Long-term weatherproof holding",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/d1d7362b-s-l1600-3-5-800x1067-1.webp?v=1786519903", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/7596b12e-s-l1600-1-4-800x1067-1.webp?v=1786519903", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/10fea03a-s-l1600-4-5-800x1067-1.webp?v=1786519903", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/5c588ca1-s-l1600-5-5-800x1067-1.webp?v=1786519903"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/7596b12e-s-l1600-1-4-800x1067-1.webp?v=1786519903", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/10fea03a-s-l1600-4-5-800x1067-1.webp?v=1786519903", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/5c588ca1-s-l1600-5-5-800x1067-1.webp?v=1786519903", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/d1d7362b-s-l1600-3-5-800x1067-1.webp?v=1786519903"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 225000, sku: "IW-STR-0170" },
@@ -3530,7 +3530,7 @@ export const products: Product[] = [
       "Dimensions": "40ft x 8ft",
       "Best for": "Heavy equipment and tool storage; Industrial materials staging; Weatherproof jobsite lockup; Farm and agricultural storage; Fleet parts and supply storage; Secure long-term yard storage",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/94c1e3e4-s-l1600-1-5-800x1220-1.webp?v=1786519902", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/770df193-s-l1600-2-6-800x451-1.webp?v=1786519903", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/71a3d2a7-s-l1600-3-6-800x1337-1.webp?v=1786519904", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/a8812aad-s-l1600-4-6-800x451-1.webp?v=1786519903"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/770df193-s-l1600-2-6-800x451-1.webp?v=1786519903", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/71a3d2a7-s-l1600-3-6-800x1337-1.webp?v=1786519904", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/a8812aad-s-l1600-4-6-800x451-1.webp?v=1786519903", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/94c1e3e4-s-l1600-1-5-800x1220-1.webp?v=1786519902"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 480000, sku: "IW-STR-0171" },
@@ -3551,7 +3551,7 @@ export const products: Product[] = [
       "Dimensions": "40ft x 8ft",
       "Best for": "Cold-chain distribution staging; Frozen product storage; High-volume produce handling; Industrial food processing support; Temporary walk-in replacement; Seasonal cold storage surge",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/12fccbfc-s-l1600-2-7-800x1067-1.webp?v=1786519903", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/952233bd-s-l1600-1-6-800x1067-1.webp?v=1786519902", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/861e5cf0-s-l1600-27-800x1067-1.webp?v=1786519903", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/54a477de-s-l1600-8-6-800x1067-1.webp?v=1786519903"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/952233bd-s-l1600-1-6-800x1067-1.webp?v=1786519902", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/861e5cf0-s-l1600-27-800x1067-1.webp?v=1786519903", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/54a477de-s-l1600-8-6-800x1067-1.webp?v=1786519903", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/12fccbfc-s-l1600-2-7-800x1067-1.webp?v=1786519903"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 680000, sku: "IW-STR-0172" },
@@ -3571,7 +3571,7 @@ export const products: Product[] = [
       "Condition": "Used – Like New, Very Clean",
       "Best for": "Industrial cold-chain storage; Frozen inventory holding; Bulk produce cold storage; Pharmaceutical-grade cold storage; On-site refrigerated overflow; Long-term cold storage duty",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/08571880-s-l1600-5-8-800x1067-1.webp?v=1786519903", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/4469d891-s-l1600-2-8-800x1067-1.webp?v=1786519902", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/d47434dd-s-l1600-4-8-800x600-1.webp?v=1786519902", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/77a92511-s-l1600-10-4-800x600-1.webp?v=1786519902"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/4469d891-s-l1600-2-8-800x1067-1.webp?v=1786519902", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/d47434dd-s-l1600-4-8-800x600-1.webp?v=1786519902", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/77a92511-s-l1600-10-4-800x600-1.webp?v=1786519902", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/08571880-s-l1600-5-8-800x1067-1.webp?v=1786519903"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 545000, sku: "IW-STR-0173" },
@@ -3591,7 +3591,7 @@ export const products: Product[] = [
       "Condition": "Used – Like New, Very Clean",
       "Best for": "Contractor equipment storage; Industrial materials lockup; Jobsite weatherproof storage; Farm equipment storage; Fleet supply storage; Long-term secure storage",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/3295c02d-s-l1600-6-9-800x600-1.webp?v=1786519903", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/fe0f8b62-s-l1600-7-9-800x1067-1.webp?v=1786519902", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/5e904765-s-l1600-8-8-800x1067-1.webp?v=1786519903", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/6b4e8b08-s-l1600-9-6-800x1067-1.webp?v=1786519903"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/fe0f8b62-s-l1600-7-9-800x1067-1.webp?v=1786519902", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/5e904765-s-l1600-8-8-800x1067-1.webp?v=1786519903", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/6b4e8b08-s-l1600-9-6-800x1067-1.webp?v=1786519903", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/3295c02d-s-l1600-6-9-800x600-1.webp?v=1786519903"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 150000, sku: "IW-STR-0174" },
@@ -3611,7 +3611,7 @@ export const products: Product[] = [
       "Condition": "Used – Like New, Very Clean",
       "Best for": "Machinery and equipment hauling; Oversize industrial cargo; Open-deck heavy storage; Construction material staging; Rigging and project loads; Yard equipment platform",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e9ee8849-s-l1600-2-10-800x1067-1.webp?v=1786519902", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/728d415e-s-l1600-1-9-800x600-1.webp?v=1786519902", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/163c943e-s-l1600-3-10-800x1067-1.webp?v=1786519902", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/b31a39f7-s-l1600-4-10-800x600-1.webp?v=1786519902"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/728d415e-s-l1600-1-9-800x600-1.webp?v=1786519902", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/163c943e-s-l1600-3-10-800x1067-1.webp?v=1786519902", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/b31a39f7-s-l1600-4-10-800x600-1.webp?v=1786519902", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e9ee8849-s-l1600-2-10-800x1067-1.webp?v=1786519902"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 290000, sku: "IW-STR-0175" },
@@ -3632,7 +3632,7 @@ export const products: Product[] = [
       "Dimensions": "40ft x 8ft",
       "Best for": "Oversize equipment storage; Full-side machinery loading; Industrial racking and shelving; Bulk materials staging; Weatherproof jobsite lockup; Long-term heavy storage",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/392b75eb-s-l1600-1-10-800x599-1.webp?v=1786519902", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/3301e091-s-l1600-2-11-800x599-1.webp?v=1786519902", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e5972d65-s-l1600-3-11-800x599-1.webp?v=1786519902", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/ade48e80-s-l1600-4-11-800x599-1.webp?v=1786519902"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/3301e091-s-l1600-2-11-800x599-1.webp?v=1786519902", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e5972d65-s-l1600-3-11-800x599-1.webp?v=1786519902", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/ade48e80-s-l1600-4-11-800x599-1.webp?v=1786519902", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/392b75eb-s-l1600-1-10-800x599-1.webp?v=1786519902"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 840000, sku: "IW-STR-0176" },
@@ -3652,7 +3652,7 @@ export const products: Product[] = [
       "Condition": "Used – Like New, Very Clean",
       "Best for": "Long-haul commercial freight; Heavy palletized loads; Fleet dry-van hauling; Secure over-the-road cargo; Industrial dry storage; Yard spotting and staging",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/6a11bea5-5.jpg?v=1786519898", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/45c66881-2.jpg?v=1786519898", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/a1d0a0c9-10.jpg?v=1786519899"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/45c66881-2.jpg?v=1786519898", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/a1d0a0c9-10.jpg?v=1786519899", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/6a11bea5-5.jpg?v=1786519898"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 1200000, sku: "IW-STR-0177" },
@@ -3673,7 +3673,7 @@ export const products: Product[] = [
       "Dimensions": "40ft x 8ft",
       "Best for": "Industrial cold-chain storage; Frozen inventory holding; Bulk produce cold storage; Cold-chain distribution staging; Pharmaceutical cold storage; Long-term refrigerated duty",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/23daf680-s-l1600-11-5-800x1067-1.webp?v=1786519902", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/2aa35d65-s-l1600-5-13-800x600-1.webp?v=1786519902", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/c63d0d53-s-l1600-6-14-800x1067-1.webp?v=1786519902", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/eaa74039-s-l1600-10-8-800x1067-1.webp?v=1786519902"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/2aa35d65-s-l1600-5-13-800x600-1.webp?v=1786519902", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/c63d0d53-s-l1600-6-14-800x1067-1.webp?v=1786519902", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/eaa74039-s-l1600-10-8-800x1067-1.webp?v=1786519902", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/23daf680-s-l1600-11-5-800x1067-1.webp?v=1786519902"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 785000, sku: "IW-STR-0178" },
@@ -3694,7 +3694,7 @@ export const products: Product[] = [
       "Dimensions": "40ft x 8ft",
       "Best for": "Cold-chain distribution; Frozen inventory storage; Industrial produce cooling; Restaurant walk-in overflow; Seasonal cold storage surge; Long-term refrigerated storage",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/1d466b56-s-l1600-4-13-800x1067-1.webp?v=1786519903", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/f0275007-s-l1600-3-13-800x600-1.webp?v=1786519902", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/a69974e2-s-l1600-2-12-800x1067-1.webp?v=1786519903", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/af9582e7-s-l1600-1-12-800x600-1.webp?v=1786519903"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/f0275007-s-l1600-3-13-800x600-1.webp?v=1786519902", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/a69974e2-s-l1600-2-12-800x1067-1.webp?v=1786519903", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/af9582e7-s-l1600-1-12-800x600-1.webp?v=1786519903", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/1d466b56-s-l1600-4-13-800x1067-1.webp?v=1786519903"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 1200000, sku: "IW-STR-0179" },
@@ -3818,7 +3818,7 @@ export const products: Product[] = [
       "Dimensions": "45ft x 8ft",
       "Best for": "Bulk equipment storage; Industrial materials lockup; Contractor jobsite storage; Fleet supply storage; Weatherproof yard storage; Long-term heavy storage",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/70f8578a-511165746_23998020696531920_5247283910426233053_n.jpg?v=1786519899", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/66420940-511626671_23998020949865228_5765342095809560940_n.jpg?v=1786519899", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/fea9febd-511191671_23998020883198568_8282265872593744029_n.jpg?v=1786519899", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/0ff13b0d-510631176_23998021113198545_7887283231137689143_n.jpg?v=1786519899"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/66420940-511626671_23998020949865228_5765342095809560940_n.jpg?v=1786519899", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/fea9febd-511191671_23998020883198568_8282265872593744029_n.jpg?v=1786519899", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/0ff13b0d-510631176_23998021113198545_7887283231137689143_n.jpg?v=1786519899", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/70f8578a-511165746_23998020696531920_5247283910426233053_n.jpg?v=1786519899"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 150000, sku: "IW-STR-0185" },
@@ -3860,7 +3860,7 @@ export const products: Product[] = [
       "Dimensions": "20ft x 8ft",
       "Best for": "Rugged jobsite office; High-security site office; Remote command post; Industrial field office; Relocatable workspace; Long-term modular office",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/0a0b2be4-38085746_1977106379050001_4170291220100153344_n.jpg?v=1786519899", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e165e447-38072027_1977106402383332_2678849575862665216_n.jpg?v=1786519899", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/d4d7547b-38052310_1977106395716666_1441305838156251136_n.jpg?v=1786519898", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/3943e4da-38041924_1977106445716661_9068379612173565952_n.jpg?v=1786519899"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e165e447-38072027_1977106402383332_2678849575862665216_n.jpg?v=1786519899", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/d4d7547b-38052310_1977106395716666_1441305838156251136_n.jpg?v=1786519898", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/3943e4da-38041924_1977106445716661_9068379612173565952_n.jpg?v=1786519899", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/0a0b2be4-38085746_1977106379050001_4170291220100153344_n.jpg?v=1786519899"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 220000, sku: "IW-STR-0187" },
@@ -3881,7 +3881,7 @@ export const products: Product[] = [
       "Dimensions": "20ft x 8ft",
       "Best for": "High-access equipment storage; Contractor jobsite lockup; Industrial materials storage; Farm equipment storage; Fast-load inventory storage; Long-term secure storage",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e91e14e2-40273643_2030194867074485_7848831976415952896_n-2.jpg?v=1786519899", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/c9b1b0e9-40273643_2030194867074485_7848831976415952896_n-2-1.jpg?v=1786519899", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/a1e4672f-40325262_2030190340408271_6045424369021222912_n-2.jpg?v=1786519899", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/85927da0-67357402_2535082479919052_4467377543938310144_n-2.jpg?v=1786519899"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/c9b1b0e9-40273643_2030194867074485_7848831976415952896_n-2-1.jpg?v=1786519899", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/a1e4672f-40325262_2030190340408271_6045424369021222912_n-2.jpg?v=1786519899", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/85927da0-67357402_2535082479919052_4467377543938310144_n-2.jpg?v=1786519899", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e91e14e2-40273643_2030194867074485_7848831976415952896_n-2.jpg?v=1786519899"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 250000, sku: "IW-STR-0188" },
@@ -3902,7 +3902,7 @@ export const products: Product[] = [
       "Dimensions": "20ft x 8ft",
       "Best for": "Offshore lifting and transport; Rig and platform storage; Certified heavy-duty handling; Marine and port operations; Harsh-environment equipment storage; Industrial project logistics",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/b3ade646-52700608_2283161258444510_8804902966499737600_n.jpg?v=1786519898", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/3b773797-52536796_2283161341777835_1445930736249995264_n.jpg?v=1786519899", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/88880c99-52561474_2283161248444511_7549869288740356096_n.jpg?v=1786519899", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/44716b0b-52072581_2283161255111177_2640304799886606336_n.jpg?v=1786519899"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/3b773797-52536796_2283161341777835_1445930736249995264_n.jpg?v=1786519899", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/88880c99-52561474_2283161248444511_7549869288740356096_n.jpg?v=1786519899", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/44716b0b-52072581_2283161255111177_2640304799886606336_n.jpg?v=1786519899", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/b3ade646-52700608_2283161258444510_8804902966499737600_n.jpg?v=1786519898"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 630000, sku: "IW-STR-0189" },
@@ -3923,7 +3923,7 @@ export const products: Product[] = [
       "Dimensions": "20ft x 8ft",
       "Best for": "High-access equipment storage; Contractor jobsite lockup; Industrial materials storage; Farm equipment storage; Fast-load inventory storage; Long-term secure storage",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/09b83a56-518277105_24084520581203502_1136656330675810502_n.jpg?v=1786519900", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/a08b6110-518204565_24084520587870168_1359365613162896163_n.jpg?v=1786519898", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/7db7a855-518288731_24084520584536835_7796433739846501905_n.jpg?v=1786519899", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/46eced50-518319815_24084520591203501_6401163788766369853_n.jpg?v=1786519900"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/a08b6110-518204565_24084520587870168_1359365613162896163_n.jpg?v=1786519898", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/7db7a855-518288731_24084520584536835_7796433739846501905_n.jpg?v=1786519899", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/46eced50-518319815_24084520591203501_6401163788766369853_n.jpg?v=1786519900", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/09b83a56-518277105_24084520581203502_1136656330675810502_n.jpg?v=1786519900"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 230000, sku: "IW-STR-0190" },
@@ -3944,7 +3944,7 @@ export const products: Product[] = [
       "Dimensions": "40ft x 8ft",
       "Best for": "Heavy equipment storage; Industrial bulk storage; High-capacity racking; Weatherproof jobsite lockup; Fleet supply storage; Long-term durable storage",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/321ef8d7-92469277_3066071983486763_3860475296096452608_n.jpg?v=1786519899", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/25d15122-92228620_3066072003486761_2666282578863980544_n.jpg?v=1786519899", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/47703b62-92243012_3066071876820107_4024774201943523328_n.jpg?v=1786519899", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/08f54aeb-92262437_3066071780153450_8970160728090607616_n.jpg?v=1786519899"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/25d15122-92228620_3066072003486761_2666282578863980544_n.jpg?v=1786519899", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/47703b62-92243012_3066071876820107_4024774201943523328_n.jpg?v=1786519899", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/08f54aeb-92262437_3066071780153450_8970160728090607616_n.jpg?v=1786519899", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/321ef8d7-92469277_3066071983486763_3860475296096452608_n.jpg?v=1786519899"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 235000, sku: "IW-STR-0191" },
@@ -3965,7 +3965,7 @@ export const products: Product[] = [
       "Dimensions": "20ft x 8ft",
       "Best for": "Rugged on-site workshop; Heavy tool and equipment storage; Industrial repair station; Contractor workspace; Farm and ranch shop; Secure jobsite lockup",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/6ce342e6-121085785_3571450462948910_4678892742211896381_n-1.jpg?v=1786519899", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/4e6a35c4-121099833_3571450726282217_8763689542071105302_n-1.jpg?v=1786519899", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/34bb2d0b-121121955_3571450459615577_4612497685751828721_n-1.jpg?v=1786519899", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/f36da89a-121072527_3571450456282244_6795495699326747161_n-1.jpg?v=1786519899"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/4e6a35c4-121099833_3571450726282217_8763689542071105302_n-1.jpg?v=1786519899", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/34bb2d0b-121121955_3571450459615577_4612497685751828721_n-1.jpg?v=1786519899", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/f36da89a-121072527_3571450456282244_6795495699326747161_n-1.jpg?v=1786519899", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/6ce342e6-121085785_3571450462948910_4678892742211896381_n-1.jpg?v=1786519899"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 515000, sku: "IW-STR-0192" },
@@ -3986,7 +3986,7 @@ export const products: Product[] = [
       "Dimensions": "45ft x 8ft",
       "Best for": "Bulk equipment storage; Industrial materials lockup; Contractor jobsite storage; Fleet supply storage; Weatherproof yard storage; Long-term heavy storage",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/8015dbc5-511165746_23998020696531920_5247283910426233053_n-2.jpg?v=1786519900", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/3a65ca2a-511626671_23998020949865228_5765342095809560940_n-2.jpg?v=1786519899", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/331c930d-511191671_23998020883198568_8282265872593744029_n-2.jpg?v=1786519899", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/137ae753-510631176_23998021113198545_7887283231137689143_n-2.jpg?v=1786519899"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/3a65ca2a-511626671_23998020949865228_5765342095809560940_n-2.jpg?v=1786519899", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/331c930d-511191671_23998020883198568_8282265872593744029_n-2.jpg?v=1786519899", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/137ae753-510631176_23998021113198545_7887283231137689143_n-2.jpg?v=1786519899", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/8015dbc5-511165746_23998020696531920_5247283910426233053_n-2.jpg?v=1786519900"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 160000, sku: "IW-STR-0193" },
@@ -4006,7 +4006,7 @@ export const products: Product[] = [
       "Condition": "Used – Like New, Very Clean",
       "Best for": "Industrial cold-chain storage; Frozen inventory holding; Bulk produce cold storage; Restaurant walk-in overflow; Pharmaceutical cold storage; Long-term refrigerated duty",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/2a6d7453-92789849_3069999226427372_7603563883248222208_n.jpg?v=1786519899", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/4b5ba085-92368573_3069999276427367_2320408398660632576_n.jpg?v=1786519898"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/4b5ba085-92368573_3069999276427367_2320408398660632576_n.jpg?v=1786519898", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/2a6d7453-92789849_3069999226427372_7603563883248222208_n.jpg?v=1786519899"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 520000, sku: "IW-STR-0194" },
@@ -4026,7 +4026,7 @@ export const products: Product[] = [
       "Condition": "Used – Like New, Very Clean",
       "Best for": "Rugged jobsite office; Modular site complex; On-site accommodation; Remote command post; Expandable workspace; Long-term modular build",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/dea260e7-95120108_3115910308502930_4052245869330694144_n.jpg?v=1786519899", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/2281c4ce-95142880_3115910685169559_8226219929397886976_n-2.jpg?v=1786519899", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/057cf723-95120108_3115910308502930_4052245869330694144_n-1.jpg?v=1786519898", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/49ef1004-95264379_3115910475169580_4687138346026139648_n.jpg?v=1786519899"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/2281c4ce-95142880_3115910685169559_8226219929397886976_n-2.jpg?v=1786519899", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/057cf723-95120108_3115910308502930_4052245869330694144_n-1.jpg?v=1786519898", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/49ef1004-95264379_3115910475169580_4687138346026139648_n.jpg?v=1786519899", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/dea260e7-95120108_3115910308502930_4052245869330694144_n.jpg?v=1786519899"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 230000, sku: "IW-STR-0195" },
@@ -4047,7 +4047,7 @@ export const products: Product[] = [
       "Dimensions": "20ft x 8ft",
       "Best for": "Tall equipment storage; Industrial racking storage; Contractor jobsite lockup; Farm equipment storage; Fleet supply storage; Long-term secure storage",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/21dee845-6-20ft-one-trip-HC-Front-final-960x640-2-600x400-1.jpg?v=1786519910", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/b72de9ba-6-20ft-one-trip-HC-Front-doors-open-final-960x640-1-600x400-1.jpg?v=1786519910", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/1c00ce59-6-20ft-one-trip-HC-final-960x640-1-600x400-1.jpg?v=1786519910"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/b72de9ba-6-20ft-one-trip-HC-Front-doors-open-final-960x640-1-600x400-1.jpg?v=1786519910", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/1c00ce59-6-20ft-one-trip-HC-final-960x640-1-600x400-1.jpg?v=1786519910", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/21dee845-6-20ft-one-trip-HC-Front-final-960x640-2-600x400-1.jpg?v=1786519910"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 230000, sku: "IW-STR-0196" },
@@ -4068,7 +4068,7 @@ export const products: Product[] = [
       "Dimensions": "20ft x 8ft",
       "Best for": "Contractor equipment storage; Industrial materials lockup; Weatherproof jobsite storage; Farm equipment storage; Fleet supply storage; Long-term secure storage",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/2ddfb830-620-sale-20ft-std-one-trip-ral5013-open-960x640-1-600x400-1.jpg?v=1786519910", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/9d9e9d19-620-sale-20ft-std-one-trip-ral5013-front-960x640-1-600x400-1.jpg?v=1786519911", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/295a8c77-620-sale-20ft-std-one-trip-ral5013-front-open-960x640-1-600x400-1.jpg?v=1786519910"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/9d9e9d19-620-sale-20ft-std-one-trip-ral5013-front-960x640-1-600x400-1.jpg?v=1786519911", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/295a8c77-620-sale-20ft-std-one-trip-ral5013-front-open-960x640-1-600x400-1.jpg?v=1786519910", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/2ddfb830-620-sale-20ft-std-one-trip-ral5013-open-960x640-1-600x400-1.jpg?v=1786519910"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 185000, sku: "IW-STR-0197" },
@@ -4089,7 +4089,7 @@ export const products: Product[] = [
       "Dimensions": "20ft x 8ft",
       "Best for": "Oversize equipment loading; Machinery storage; Long-material staging; Contractor jobsite lockup; Industrial inventory storage; Full-access yard storage",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e9e1bc22-10-Portable-Space-Day2-2.5.18-20ft-FSA-Front-final-960x640-2-600x400-1.jpg?v=1786519910", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/7e6ee3dc-10-Portable-Space-Day2-2.5.18-20ft-FSA-Front-Open-All-final-960x640-2-600x400-1.jpg?v=1786519910", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/c445f086-10-Portable-Space-Day2-2.5.18-20ft-FSA-Front-Open-final-960x640-2-600x400-1.jpg?v=1786519910"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/7e6ee3dc-10-Portable-Space-Day2-2.5.18-20ft-FSA-Front-Open-All-final-960x640-2-600x400-1.jpg?v=1786519910", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/c445f086-10-Portable-Space-Day2-2.5.18-20ft-FSA-Front-Open-final-960x640-2-600x400-1.jpg?v=1786519910", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e9e1bc22-10-Portable-Space-Day2-2.5.18-20ft-FSA-Front-final-960x640-2-600x400-1.jpg?v=1786519910"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 330000, sku: "IW-STR-0198" },
@@ -4131,7 +4131,7 @@ export const products: Product[] = [
       "Dimensions": "20ft x 8ft",
       "Best for": "Contractor equipment storage; Industrial materials lockup; Weatherproof jobsite storage; Farm equipment storage; Fleet supply storage; Long-term secure storage",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/217f3907-1008-SALE-20FT-STD-ONE-TRIP-RAL-9003-open-960x640-1-600x400-1.jpg?v=1786519910", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/1f10691b-1008-SALE-20FT-STD-ONE-TRIP-RAL-9003-front-960x640-1-600x400-1.jpg?v=1786519910", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/c34242a2-1008-SALE-20FT-STD-ONE-TRIP-RAL-9003-front-open-960x640-1-600x400-1.jpg?v=1786519911"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/1f10691b-1008-SALE-20FT-STD-ONE-TRIP-RAL-9003-front-960x640-1-600x400-1.jpg?v=1786519910", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/c34242a2-1008-SALE-20FT-STD-ONE-TRIP-RAL-9003-front-open-960x640-1-600x400-1.jpg?v=1786519911", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/217f3907-1008-SALE-20FT-STD-ONE-TRIP-RAL-9003-open-960x640-1-600x400-1.jpg?v=1786519910"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 190000, sku: "IW-STR-0200" },
@@ -4152,7 +4152,7 @@ export const products: Product[] = [
       "Dimensions": "20ft x 8ft",
       "Best for": "Contractor equipment storage; Industrial materials lockup; Weatherproof jobsite storage; Farm equipment storage; Fleet supply storage; Long-term secure storage",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/bf342d07-353-20ft-Used-Container-Doors-Open-960x640-1-600x400-1.jpg?v=1786519910", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/2f50c5e6-353-Used-20ft-Container-960x640-1-600x400-1.jpg?v=1786519910"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/2f50c5e6-353-Used-20ft-Container-960x640-1-600x400-1.jpg?v=1786519910", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/bf342d07-353-20ft-Used-Container-Doors-Open-960x640-1-600x400-1.jpg?v=1786519910"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 115000, sku: "IW-STR-0201" },
@@ -4215,7 +4215,7 @@ export const products: Product[] = [
       "Dimensions": "20ft x 8ft",
       "Best for": "Industrial blast freezing; Bulk deep-frozen storage; Seafood and meat processing; Cold-chain distribution support; Frozen inventory holding; Long-term freezer duty",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/f6d04633-fe95417d45ec60c3e3d1ad9f4ebc2f91.20ft-blast-freezer-container_0-1.webp?v=1786519911", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/87eafd90-2c850f6a445a5e21f8ddfd764f818ba8.20ft-blast-freezer-container_2-2-800x450-1.webp?v=1786519910", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/ad43cde0-2c850f6a445a5e21f8ddfd764f818ba8.20ft-blast-freezer-container_2-2-300x300-1.webp?v=1786519910"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/87eafd90-2c850f6a445a5e21f8ddfd764f818ba8.20ft-blast-freezer-container_2-2-800x450-1.webp?v=1786519910", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/ad43cde0-2c850f6a445a5e21f8ddfd764f818ba8.20ft-blast-freezer-container_2-2-300x300-1.webp?v=1786519910", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/f6d04633-fe95417d45ec60c3e3d1ad9f4ebc2f91.20ft-blast-freezer-container_0-1.webp?v=1786519911"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 460000, sku: "IW-STR-0204" },
@@ -4276,7 +4276,7 @@ export const products: Product[] = [
       "Dimensions": "20ft x 8ft",
       "Best for": "Rugged jobsite office; Mobile command post; Remote site workspace; Industrial field office; Relocatable modular office; Long-term site office",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/b7cc84ee-20ft-mobile-office-cabin-exterior-door-side-1.png-1.png?v=1786519910", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/19f50b60-20ft-mobile-office-interior-1.png?v=1786519911", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/36ca12ab-20ft-mobile-office-cabin-exterior-1.png?v=1786519910", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/6ab002dd-20ft-mobile-office-cabin-exterior-front-view-1.png-1.png?v=1786519910"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/19f50b60-20ft-mobile-office-interior-1.png?v=1786519911", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/36ca12ab-20ft-mobile-office-cabin-exterior-1.png?v=1786519910", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/6ab002dd-20ft-mobile-office-cabin-exterior-front-view-1.png-1.png?v=1786519910", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/b7cc84ee-20ft-mobile-office-cabin-exterior-door-side-1.png-1.png?v=1786519910"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 1355000, sku: "IW-STR-0207" },
@@ -4338,7 +4338,7 @@ export const products: Product[] = [
       "Dimensions": "20ft x 8ft",
       "Best for": "Hardened security lookout; Site monitoring and control post; All-weather spotting station; Gatehouse with wide sightlines; Relocatable observation office; Exposed-site watch post",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/89fd8a22-20ft-High-Cube-Observation-Container5-1.webp?v=1786519910", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/56ef859d-20ft-High-Cube-Observation-Container1-1-1.webp?v=1786519910", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/3eb41b79-20ft-High-Cube-Observation-Container2-1-1.webp?v=1786519910", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/09ed10bc-20ft-High-Cube-Observation-Container3-1.webp?v=1786519910"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/56ef859d-20ft-High-Cube-Observation-Container1-1-1.webp?v=1786519910", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/3eb41b79-20ft-High-Cube-Observation-Container2-1-1.webp?v=1786519910", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/09ed10bc-20ft-High-Cube-Observation-Container3-1.webp?v=1786519910", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/89fd8a22-20ft-High-Cube-Observation-Container5-1.webp?v=1786519910"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 520000, sku: "IW-STR-0210" },
@@ -4358,7 +4358,7 @@ export const products: Product[] = [
       "Condition": "Used – Like New, Very Clean",
       "Best for": "Rugged container restaurant; High-traffic coffee or food bar; Festival and event food unit; Relocatable hospitality build; Market and forecourt kiosk; All-weather street-food outlet",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/bc2985fc-Shipping-Container-Cafe-Container-Restaurants1-1-1024x683-1-800x534-1.webp?v=1786519910", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/ceab0a05-Shipping-Container-Cafe-Container-Restaurants2-1024x683-1-800x534-1.webp?v=1786519910", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/d84d38a0-Shipping-Container-Cafe-Container-Restaurants3-1024x683-1-800x534-1.webp?v=1786519910", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/f4648fc5-Shipping-Container-Cafe-Container-Restaurants4-1024x683-1-800x534-1.webp?v=1786519910"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/ceab0a05-Shipping-Container-Cafe-Container-Restaurants2-1024x683-1-800x534-1.webp?v=1786519910", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/d84d38a0-Shipping-Container-Cafe-Container-Restaurants3-1024x683-1-800x534-1.webp?v=1786519910", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/f4648fc5-Shipping-Container-Cafe-Container-Restaurants4-1024x683-1-800x534-1.webp?v=1786519910", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/bc2985fc-Shipping-Container-Cafe-Container-Restaurants1-1-1024x683-1-800x534-1.webp?v=1786519910"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 565000, sku: "IW-STR-0211" },
@@ -4379,7 +4379,7 @@ export const products: Product[] = [
       "Dimensions": "6.6ft x 6.9ft",
       "Best for": "Secure garden equipment store; Tool and hardware lockup; Yard and grounds storage; Bike or machinery shelter; Compact durable outdoor store; Residential secure storage",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/1026c552-291-wood-effect-flatpack-front-1024x683-2-800x534-1.webp?v=1786519910", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/f758f4f1-291-wood-effect-flatpack-store-1024x683-1-800x534-1.webp?v=1786519910", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/1b6f7acf-291-wood-effect-flat-pack-store-open-1024x683-1-800x534-1.webp?v=1786519910"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/f758f4f1-291-wood-effect-flatpack-store-1024x683-1-800x534-1.webp?v=1786519910", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/1b6f7acf-291-wood-effect-flat-pack-store-open-1024x683-1-800x534-1.webp?v=1786519910", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/1026c552-291-wood-effect-flatpack-front-1024x683-2-800x534-1.webp?v=1786519910"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 200000, sku: "IW-STR-0212" },
@@ -4399,7 +4399,7 @@ export const products: Product[] = [
       "Condition": "Used – Like New, Very Clean",
       "Best for": "Rugged project office; Crew accommodation unit; Linked multi-bay workspace; Relocatable site admin; Durable modular building block; Fast-install work office",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/6707ac0c-2348-0-full-131130-4-3.webp?v=1786519910", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/d25ef096-2348-0-full-131130-3-clean-floor-3.webp?v=1786519910", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/6f9f6a52-2348-0-full-131130-3-1152x1536-1-800x1067-1.webp?v=1786519910", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/49c5e029-2348-0-full-131130-2-3.webp?v=1786519910"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/d25ef096-2348-0-full-131130-3-clean-floor-3.webp?v=1786519910", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/6f9f6a52-2348-0-full-131130-3-1152x1536-1-800x1067-1.webp?v=1786519910", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/49c5e029-2348-0-full-131130-2-3.webp?v=1786519910", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/6707ac0c-2348-0-full-131130-4-3.webp?v=1786519910"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 650000, sku: "IW-STR-0213" },
@@ -4419,7 +4419,7 @@ export const products: Product[] = [
       "Condition": "Used – Like New, Very Clean",
       "Best for": "Secure garden tool store; Grounds and yard equipment lockup; Machinery and mower shelter; Durable backyard storage; Allotment or estate store; Outdoor gear security",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/3d3bfa64-460-flatpack-garden-store-exterior-door-closed-1024x683-1-800x534-1.webp?v=1786519910", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/8d06c66b-460-flatpack-garden-store-exterior-front-door-open-1024x683-1-800x534-1.webp?v=1786519910", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/b9e2df4d-460-flatpack-garden-store-ramp-1024x683-1-800x534-1.webp?v=1786519911", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/44ea2a7c-460-flatpack-garden-store-exterior-door-open-1024x683-1-800x534-1.webp?v=1786519910"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/8d06c66b-460-flatpack-garden-store-exterior-front-door-open-1024x683-1-800x534-1.webp?v=1786519910", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/b9e2df4d-460-flatpack-garden-store-ramp-1024x683-1-800x534-1.webp?v=1786519911", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/44ea2a7c-460-flatpack-garden-store-exterior-door-open-1024x683-1-800x534-1.webp?v=1786519910", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/3d3bfa64-460-flatpack-garden-store-exterior-door-closed-1024x683-1-800x534-1.webp?v=1786519910"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 110000, sku: "IW-STR-0214" },
@@ -4440,7 +4440,7 @@ export const products: Product[] = [
       "Dimensions": "45ft x 8ft",
       "Best for": "Heavy bulk and pallet storage; Long-load equipment storage; Cargo-worthy shipping and export; Racked or shelved warehousing; Industrial site lockup; High-capacity ground storage",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/6e698445-45ft-shipping-container-2-800x533-1.jpg?v=1786519906", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/f06278ad-45ft-shipping-container-4-800x533-1.jpg?v=1786519910", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/85fe4e86-45ft-shipping-container-2-1-800x533-1.jpg?v=1786519910", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/4fb4d0fc-45ft-shipping-container-3-1-800x533-1.jpg?v=1786519910"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/f06278ad-45ft-shipping-container-4-800x533-1.jpg?v=1786519910", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/85fe4e86-45ft-shipping-container-2-1-800x533-1.jpg?v=1786519910", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/4fb4d0fc-45ft-shipping-container-3-1-800x533-1.jpg?v=1786519910", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/6e698445-45ft-shipping-container-2-800x533-1.jpg?v=1786519906"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 240000, sku: "IW-STR-0215" },
@@ -4461,7 +4461,7 @@ export const products: Product[] = [
       "Dimensions": "20ft x 8ft",
       "Best for": "Bulk material and aggregate storage; Heavy tool and equipment lockup; Agricultural and ranch storage; Warehouse overflow capacity; Exposed-site secure storage; Industrial ground-level store",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/17ae57ef-H805132e0cbda493e952120d33d29c18eu-scaled-1-800x600-1.webp?v=1786519906", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/3643530b-Haf274b58a78c429da0ef4b6b8f50a155R-scaled-1-800x600-1.webp?v=1786519907", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/75d79c59-He2725c02845d4411bb67799d6b88bb1dK-scaled-1-800x600-1.webp?v=1786519907"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/3643530b-Haf274b58a78c429da0ef4b6b8f50a155R-scaled-1-800x600-1.webp?v=1786519907", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/75d79c59-He2725c02845d4411bb67799d6b88bb1dK-scaled-1-800x600-1.webp?v=1786519907", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/17ae57ef-H805132e0cbda493e952120d33d29c18eu-scaled-1-800x600-1.webp?v=1786519906"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 290000, sku: "IW-STR-0216" },
@@ -4482,7 +4482,7 @@ export const products: Product[] = [
       "Dimensions": "45ft x 8ft",
       "Best for": "Heavy bulk and pallet storage; Long-load and oversized equipment; Racked industrial warehousing; Site lockup on exposed ground; High-capacity ground storage; Conversion and build-out base",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/bcccab21-WhatsApp-Image-2024-09-30-at-21.13.19-800x1067-1.jpg?v=1786519906", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/2634a611-WhatsApp-Image-2024-09-30-at-20.42.18-2-800x533-1.jpg?v=1786519906", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/0eea3116-WhatsApp-Image-2024-09-30-at-21.13.18-2-800x600-1.jpg?v=1786519906"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/2634a611-WhatsApp-Image-2024-09-30-at-20.42.18-2-800x533-1.jpg?v=1786519906", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/0eea3116-WhatsApp-Image-2024-09-30-at-21.13.18-2-800x600-1.jpg?v=1786519906", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/bcccab21-WhatsApp-Image-2024-09-30-at-21.13.19-800x1067-1.jpg?v=1786519906"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 430000, sku: "IW-STR-0217" },
@@ -4502,7 +4502,7 @@ export const products: Product[] = [
       "Condition": "Used – Like New, Very Clean",
       "Best for": "Heavy tool and gear lockup; Industrial equipment storage; Agricultural and ranch storage; Exposed-site secure storage; Warehouse overflow capacity; Relocatable ground-level store",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/5be88427-Cube-Shipping-Carbon-Steel-Container.webp?v=1786519906", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/82b4133a-H499cba2e2a3f43e2bc27c1d8c5f37591R.webp?v=1786519906", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/cd1e1f36-H738cab16398d4b71a5ceeec58dd380805.webp?v=1786519907", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/efe3b13d-H28512e4baa0949729343a260452a141cU.webp?v=1786519906"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/82b4133a-H499cba2e2a3f43e2bc27c1d8c5f37591R.webp?v=1786519906", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/cd1e1f36-H738cab16398d4b71a5ceeec58dd380805.webp?v=1786519907", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/efe3b13d-H28512e4baa0949729343a260452a141cU.webp?v=1786519906", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/5be88427-Cube-Shipping-Carbon-Steel-Container.webp?v=1786519906"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 1400000, sku: "IW-STR-0218" },
@@ -4523,7 +4523,7 @@ export const products: Product[] = [
       "Dimensions": "20ft x 8ft",
       "Best for": "Bulk and dry cargo storage; Heavy tool and equipment lockup; Agricultural and ranch storage; Warehouse overflow capacity; Exposed-site secure storage; ISO-standard shipping and transport",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/884d4b8e-H1ed07bcf80284e5d80e346e70f7ccbccz.webp?v=1786519906", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/2a61bee7-H980a374047984181a906d2cdb779470dX-scaled-1-800x600-1.webp?v=1786519907", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/c3ae486e-Hae8f6cd8c8ea4ebb8e28b17d3a5f91d9c-scaled-1-800x600-1.webp?v=1786519906", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e6586fca-H486527d6dfda4e318be0663e6f0c85a89-scaled-1-800x600-1.webp?v=1786519906"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/2a61bee7-H980a374047984181a906d2cdb779470dX-scaled-1-800x600-1.webp?v=1786519907", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/c3ae486e-Hae8f6cd8c8ea4ebb8e28b17d3a5f91d9c-scaled-1-800x600-1.webp?v=1786519906", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e6586fca-H486527d6dfda4e318be0663e6f0c85a89-scaled-1-800x600-1.webp?v=1786519906", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/884d4b8e-H1ed07bcf80284e5d80e346e70f7ccbccz.webp?v=1786519906"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 280000, sku: "IW-STR-0219" },
@@ -4544,7 +4544,7 @@ export const products: Product[] = [
       "Dimensions": "40ft x 8ft",
       "Best for": "Heavy bulk and pallet storage; Long-load equipment storage; Racked industrial warehousing; Exposed-site secure lockup; High-capacity ground storage; Conversion and build-out base",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/5882c658-s-l500-13-2.webp?v=1786519906", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/a132aeaf-s-l500-10-2-1.webp?v=1786519906"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/a132aeaf-s-l500-10-2-1.webp?v=1786519906", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/5882c658-s-l500-13-2.webp?v=1786519906"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 105000, sku: "IW-STR-0220" },
@@ -4606,7 +4606,7 @@ export const products: Product[] = [
       "Dimensions": "20ft x 8ft",
       "Best for": "Durable backyard pool; Rooftop or courtyard installation; Resort and hospitality feature; Fitness and training plunge pool; Year-round heated pool; Relocatable steel-framed pool",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/d52f7f6c-h3-800x785-1.webp?v=1786519906", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/9cba5dda-h4-800x783-1.webp?v=1786519906", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/16adb299-h5-800x790-1.webp?v=1786519906", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/a5dd865b-h6-800x788-1.webp?v=1786519906"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/9cba5dda-h4-800x783-1.webp?v=1786519906", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/16adb299-h5-800x790-1.webp?v=1786519906", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/a5dd865b-h6-800x788-1.webp?v=1786519906", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/d52f7f6c-h3-800x785-1.webp?v=1786519906"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 640000, sku: "IW-STR-0223" },
@@ -4627,7 +4627,7 @@ export const products: Product[] = [
       "Dimensions": "20ft x 8ft",
       "Best for": "Durable backyard pool; Fitness and training plunge pool; Resort and hospitality feature; Rooftop or deck pool; Relocatable steel-framed pool; Year-round heated pool",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/a62f8111-WhatsApp-Image-2024-01-04-at-17.34.06_adb0ea34-800x792-1.webp?v=1786519906", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/b36420ea-WhatsApp-Image-2024-01-04-at-17.34.23_2a68eadd-1-800x785-1.jpg?v=1786519907", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/4b1e2de2-WhatsApp-Image-2024-01-04-at-17.34.23_3af83642-800x781-1.webp?v=1786519906", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/62c010c6-WhatsApp-Image-2024-01-04-at-17.34.23_ad81d33c-800x787-1.webp?v=1786519906"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/b36420ea-WhatsApp-Image-2024-01-04-at-17.34.23_2a68eadd-1-800x785-1.jpg?v=1786519907", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/4b1e2de2-WhatsApp-Image-2024-01-04-at-17.34.23_3af83642-800x781-1.webp?v=1786519906", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/62c010c6-WhatsApp-Image-2024-01-04-at-17.34.23_ad81d33c-800x787-1.webp?v=1786519906", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/a62f8111-WhatsApp-Image-2024-01-04-at-17.34.06_adb0ea34-800x792-1.webp?v=1786519906"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 720000, sku: "IW-STR-0224" },
@@ -4647,7 +4647,7 @@ export const products: Product[] = [
       "Condition": "Used – Like New, Very Clean",
       "Best for": "Durable backyard lap pool; Resort and hospitality feature; Rooftop or courtyard pool; Fitness and training pool; Heated year-round pool; Relocatable steel-framed pool",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/c4ac363b-g1-800x784-1.webp?v=1786519907", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/c0d76689-g2-800x784-1.webp?v=1786519906", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/30334070-g3-800x764-1.webp?v=1786519906"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/c0d76689-g2-800x784-1.webp?v=1786519906", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/30334070-g3-800x764-1.webp?v=1786519906", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/c4ac363b-g1-800x784-1.webp?v=1786519907"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 880000, sku: "IW-STR-0225" },
@@ -4668,7 +4668,7 @@ export const products: Product[] = [
       "Dimensions": "40ft x 8ft",
       "Best for": "Full-length lap pool; Resort and hospitality feature; Rooftop or estate installation; Swim-training pool; Heated year-round pool; Relocatable steel-framed pool",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/616b3913-u6-800x587-1.webp?v=1786519906", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/2df775a2-u4-800x437-1.webp?v=1786519906", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/9e7c6b4e-u3.webp?v=1786519907", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/cb728a71-u2.webp?v=1786519906"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/2df775a2-u4-800x437-1.webp?v=1786519906", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/9e7c6b4e-u3.webp?v=1786519907", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/cb728a71-u2.webp?v=1786519906", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/616b3913-u6-800x587-1.webp?v=1786519906"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 960000, sku: "IW-STR-0226" },
@@ -4709,7 +4709,7 @@ export const products: Product[] = [
       "Dimensions": "40ft x 8ft",
       "Best for": "Full-length lap pool; Fitness and training pool; Resort and hospitality feature; Rooftop or estate installation; Year-round heated pool; Relocatable steel-framed pool",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/ee5b547c-y1-800x589-1.webp?v=1786519906", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/8248d5a4-y2-800x591-1.webp?v=1786519906", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/c02ef757-y3-800x588-1.webp?v=1786519906", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/2447e05a-y4-800x595-1.jpg?v=1786519906"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/8248d5a4-y2-800x591-1.webp?v=1786519906", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/c02ef757-y3-800x588-1.webp?v=1786519906", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/2447e05a-y4-800x595-1.jpg?v=1786519906", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/ee5b547c-y1-800x589-1.webp?v=1786519906"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 1040000, sku: "IW-STR-0228" },
@@ -4730,7 +4730,7 @@ export const products: Product[] = [
       "Dimensions": "40ft x 8ft",
       "Best for": "Full-length lap pool; Fitness and training pool; Resort and hospitality feature; Rooftop or estate installation; Year-round heated pool; Relocatable steel-framed pool",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/55ebfe3c-WhatsApp-Image-2024-01-04-at-18.16.48_8153012b-800x792-1.webp?v=1786519907", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/7163bb52-WhatsApp-Image-2024-01-04-at-18.16.48_a59ed787-800x778-1.webp?v=1786519906", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/0d7c6623-WhatsApp-Image-2024-01-04-at-18.16.48_71c7767f-800x785-1.webp?v=1786519906"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/7163bb52-WhatsApp-Image-2024-01-04-at-18.16.48_a59ed787-800x778-1.webp?v=1786519906", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/0d7c6623-WhatsApp-Image-2024-01-04-at-18.16.48_71c7767f-800x785-1.webp?v=1786519906", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/55ebfe3c-WhatsApp-Image-2024-01-04-at-18.16.48_8153012b-800x792-1.webp?v=1786519907"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 1440000, sku: "IW-STR-0229" },
@@ -4751,7 +4751,7 @@ export const products: Product[] = [
       "Dimensions": "8ft x 5ft",
       "Best for": "Heavy-use construction welfare; Event and festival toilets; Exposed-site sanitation; Farm and industrial facilities; Mains- or tank-fed operation; Crew restroom on live sites",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/5a3512e9-005-Double-Toilet-ral6005-detail1-960x640-1-800x533-1.jpg?v=1786519907", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/f4aa5742-005-Double-Toilet-ral6005-detail2-960x640-1-800x533-1.jpg?v=1786519906", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/a461e816-005-Double-Toilet-ral6005-detail4-960x640-1-800x533-1.jpg?v=1786519906"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/f4aa5742-005-Double-Toilet-ral6005-detail2-960x640-1-800x533-1.jpg?v=1786519906", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/a461e816-005-Double-Toilet-ral6005-detail4-960x640-1-800x533-1.jpg?v=1786519906", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/5a3512e9-005-Double-Toilet-ral6005-detail1-960x640-1-800x533-1.jpg?v=1786519907"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 210000, sku: "IW-STR-0230" },
@@ -4772,7 +4772,7 @@ export const products: Product[] = [
       "Dimensions": "21.3ft x 7.5ft",
       "Best for": "Rugged project office; Crew accommodation unit; Linked multi-bay workspace; Relocatable site admin; Durable modular building block; Fast-install work office",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/bd3f04da-602-flatpack-cabin-delivered-1-960x640-1-800x533-1.jpg?v=1786519906", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/b6cf6761-602-6m-flatpack-cabin-2-1-960x640-1-800x533-1.jpg?v=1786519906", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/8c4f0654-602-flatpack-cabin-first-stage-being-built-1-960x640-1-800x533-1.jpg?v=1786519906"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/b6cf6761-602-6m-flatpack-cabin-2-1-960x640-1-800x533-1.jpg?v=1786519906", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/8c4f0654-602-flatpack-cabin-first-stage-being-built-1-960x640-1-800x533-1.jpg?v=1786519906", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/bd3f04da-602-flatpack-cabin-delivered-1-960x640-1-800x533-1.jpg?v=1786519906"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 330000, sku: "IW-STR-0231" },
@@ -4792,7 +4792,7 @@ export const products: Product[] = [
       "Condition": "Used – Like New, Very Clean",
       "Best for": "Hardened multi-bay site office; Anti-vandal crew accommodation; Exposed or unattended sites; Linked secure workspace; Durable welfare building; Relocatable modular structure",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/d821ce64-1021-Fifth-Unit-In-Position-960x640-1-800x533-1.jpg?v=1786519906", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/4654629f-1021-Internal-View-A-960x640-1-800x533-1.jpg?v=1786519906", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/7c0af328-1021-Second-Unit-Lift-960x640-1-800x533-1.jpg?v=1786519906", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/06489547-1021-Seventh-Unit-In-Position-960x640-1-800x533-1.jpg?v=1786519906"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/4654629f-1021-Internal-View-A-960x640-1-800x533-1.jpg?v=1786519906", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/7c0af328-1021-Second-Unit-Lift-960x640-1-800x533-1.jpg?v=1786519906", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/06489547-1021-Seventh-Unit-In-Position-960x640-1-800x533-1.jpg?v=1786519906", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/d821ce64-1021-Fifth-Unit-In-Position-960x640-1-800x533-1.jpg?v=1786519906"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 4160000, sku: "IW-STR-0232" },
@@ -4812,7 +4812,7 @@ export const products: Product[] = [
       "Condition": "Used – Like New, Very Clean",
       "Best for": "Large-scale site office; Crew accommodation block; Linked multi-bay workspace; Durable admin building; Welfare and meeting facilities; Relocatable modular structure",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/588c59c1-007-creeting-school-classroom-960x640-1-800x533-1.jpg?v=1786519906", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/dc7874ff-007-creeting-school-new-building-rear-view-960x640-1-800x533-1.jpg?v=1786519906", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/86fc3efa-007-exterior-view-school-classroom-modular-960x640-1-800x533-1.jpg?v=1786519907", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/eedf1254-007-school-modular-classroom-external-960x640-1-800x533-1.jpg?v=1786519906"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/dc7874ff-007-creeting-school-new-building-rear-view-960x640-1-800x533-1.jpg?v=1786519906", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/86fc3efa-007-exterior-view-school-classroom-modular-960x640-1-800x533-1.jpg?v=1786519907", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/eedf1254-007-school-modular-classroom-external-960x640-1-800x533-1.jpg?v=1786519906", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/588c59c1-007-creeting-school-classroom-960x640-1-800x533-1.jpg?v=1786519906"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 3840000, sku: "IW-STR-0233" },
@@ -4832,7 +4832,7 @@ export const products: Product[] = [
       "Condition": "Used – Like New, Very Clean",
       "Best for": "Rugged multi-bay office; Crew accommodation unit; Linked durable workspace; Welfare and meeting facilities; Turnkey admin building; Relocatable modular structure",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/b967de3a-006-modular-building-kitchen-960x640-1-800x533-1.jpg?v=1786519906", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/073bacb8-006-modular-building-meeting-room-960x640-1-800x533-1.jpg?v=1786519906", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/3d892d9c-006-modular-building-offices-960x640-1-800x533-1.jpg?v=1786519907", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/26a186b6-006-modular-office-building-960x640-1-800x533-1.jpg?v=1786519907"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/073bacb8-006-modular-building-meeting-room-960x640-1-800x533-1.jpg?v=1786519906", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/3d892d9c-006-modular-building-offices-960x640-1-800x533-1.jpg?v=1786519907", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/26a186b6-006-modular-office-building-960x640-1-800x533-1.jpg?v=1786519907", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/b967de3a-006-modular-building-kitchen-960x640-1-800x533-1.jpg?v=1786519906"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 5600000, sku: "IW-STR-0234" },
@@ -4893,7 +4893,7 @@ export const products: Product[] = [
       "Dimensions": "20ft x 8ft",
       "Best for": "Heavy tool and equipment lockup; Agricultural and ranch storage; Exposed-site secure storage; Warehouse overflow capacity; Near-new presentable store; Relocatable ground-level storage",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e52fae6e-rsw_1200-800x1067-1.jpg?v=1786519906", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/c99006bd-rsw_1200-2-800x600-1.jpg?v=1786519906", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/1e957e80-rsw_400h_400.jpg?v=1786519906"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/c99006bd-rsw_1200-2-800x600-1.jpg?v=1786519906", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/1e957e80-rsw_400h_400.jpg?v=1786519906", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e52fae6e-rsw_1200-800x1067-1.jpg?v=1786519906"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 275000, sku: "IW-STR-0237" },
@@ -4913,7 +4913,7 @@ export const products: Product[] = [
       "Condition": "Used – Like New, Very Clean",
       "Best for": "Compact heavy-duty storage; Tight-site tool lockup; Job-site secure store; Equipment and gear storage; Near-new presentable store; Relocatable ground-level storage",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/82185731-rsw_403h_537-1.webp?v=1786519906", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/74afacfe-rsw_716h_537.webp?v=1786519906", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e36070be-rsw_273h_205.webp?v=1786519906", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/0badb54c-rsw_403h_537-2.webp?v=1786519906"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/74afacfe-rsw_716h_537.webp?v=1786519906", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e36070be-rsw_273h_205.webp?v=1786519906", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/0badb54c-rsw_403h_537-2.webp?v=1786519906", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/82185731-rsw_403h_537-1.webp?v=1786519906"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 395000, sku: "IW-STR-0238" },
@@ -4934,7 +4934,7 @@ export const products: Product[] = [
       "Dimensions": "10ft x 8ft",
       "Best for": "Compact crew accommodation; Rugged welfare or rest space; Small hardened site office; Guard or security post; Tight-site occupied unit; Relocatable steel unit",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/70d32907-10ft-Accommodation-Container1-1.webp?v=1786519907", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/4e3a6ea1-10ft-Accommodation-Container2.webp?v=1786519906", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/6ec9cc68-10ft-Accommodation-Container3.webp?v=1786519906", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/5379544a-10ft-Accommodation-Container4-1.webp?v=1786519906"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/4e3a6ea1-10ft-Accommodation-Container2.webp?v=1786519906", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/6ec9cc68-10ft-Accommodation-Container3.webp?v=1786519906", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/5379544a-10ft-Accommodation-Container4-1.webp?v=1786519906", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/70d32907-10ft-Accommodation-Container1-1.webp?v=1786519907"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 260000, sku: "IW-STR-0239" },
@@ -4976,7 +4976,7 @@ export const products: Product[] = [
       "Dimensions": "10ft x 8ft",
       "Best for": "Drum and chemical storage; Fuel and oil spill containment; Hazardous material lockup; Raised bunded containment; Industrial yard chemical store; Compact secure store",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/bacb22be-133-10f-x-8ft-raised-bunded-doors-closed-angle-960x640-1-600x400-1.jpg?v=1786519906", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/c9bdaee3-133-10ft-x-8ft-raised-bunded-end-doors-closed-960x640-1-600x400-1.jpg?v=1786519906", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e5b1a4da-133-10ft-x-8ft-raised-bunded-end-doors-open-960x640-1-600x400-1.jpg?v=1786519907"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/c9bdaee3-133-10ft-x-8ft-raised-bunded-end-doors-closed-960x640-1-600x400-1.jpg?v=1786519906", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e5b1a4da-133-10ft-x-8ft-raised-bunded-end-doors-open-960x640-1-600x400-1.jpg?v=1786519907", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/bacb22be-133-10f-x-8ft-raised-bunded-doors-closed-angle-960x640-1-600x400-1.jpg?v=1786519906"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 520000, sku: "IW-STR-0241" },
@@ -5017,7 +5017,7 @@ export const products: Product[] = [
       "Condition": "Used – Like New, Very Clean",
       "Best for": "Rugged site office; Hardened container workspace; Crew or admin office; Meeting or plan room; Security or gatehouse post; Relocatable steel office",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/770e4ff5-20-foot-office-in-refurbished-shipping-container10-800x600-1.webp?v=1786519902", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/6fcddca8-20-foot-office-in-refurbished-shipping-container18-800x1067-1.webp?v=1786519902", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/2455225d-20-foot-office-in-refurbished-shipping-container20-800x600-1.webp?v=1786519903", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/59f08a15-20-foot-office-in-refurbished-shipping-container23-800x1067-1.webp?v=1786519902"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/6fcddca8-20-foot-office-in-refurbished-shipping-container18-800x1067-1.webp?v=1786519902", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/2455225d-20-foot-office-in-refurbished-shipping-container20-800x600-1.webp?v=1786519903", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/59f08a15-20-foot-office-in-refurbished-shipping-container23-800x1067-1.webp?v=1786519902", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/770e4ff5-20-foot-office-in-refurbished-shipping-container10-800x600-1.webp?v=1786519902"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 430000, sku: "IW-STR-0243" },
@@ -5038,7 +5038,7 @@ export const products: Product[] = [
       "Dimensions": "10ft x 8ft",
       "Best for": "Compact rugged office; Small hardened workspace; Guard or security post; Linked modular building block; Relocatable site office; Meeting or plan room",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/4eb43f76-2339-0-full-img_3649-3-1024x727-1-800x568-1.webp?v=1786519907", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/5bd9d2ca-2339-0-full-img_3648-3-1024x682-1-800x533-1.webp?v=1786519906"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/5bd9d2ca-2339-0-full-img_3648-3-1024x682-1-800x533-1.webp?v=1786519906", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/4eb43f76-2339-0-full-img_3649-3-1024x727-1-800x568-1.webp?v=1786519907"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 355000, sku: "IW-STR-0244" },
@@ -5080,7 +5080,7 @@ export const products: Product[] = [
       "Dimensions": "10ft x 8ft",
       "Best for": "Hardened security lookout; Site monitoring post; All-weather spotting station; Gatehouse with wide sightlines; Relocatable observation office; Exposed-site watch post",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/4ed3650e-10ft-Observation-Full-Glass-Unit3-1.webp?v=1786519906", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/abac7c39-10ft-Observation-Full-Glass-Unit2.webp?v=1786519906", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/8953f153-10ft-Observation-Full-Glass-Unit1.webp?v=1786519906"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/abac7c39-10ft-Observation-Full-Glass-Unit2.webp?v=1786519906", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/8953f153-10ft-Observation-Full-Glass-Unit1.webp?v=1786519906", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/4ed3650e-10ft-Observation-Full-Glass-Unit3-1.webp?v=1786519906"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 260000, sku: "IW-STR-0246" },
@@ -5143,7 +5143,7 @@ export const products: Product[] = [
       "Dimensions": "13.1ft x 6.9ft",
       "Best for": "Heavy-duty tool store; Corrosion-resistant coastal storage; Linkable modular workspace; Secure equipment lockup; Contractor site store; Stackable expandable storage",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/5330176c-255-4M-Galv_Store_Pack2-960x640-1-1-800x533-1.jpg?v=1786519915", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/f9266d56-255-4M-Galv_Store_Pack_Front-960x640-1-800x533-1.jpg?v=1786519914", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/7f2a6083-255-4M-Galv_Store_Pack_Front_Open-960x640-1-800x533-1.jpg?v=1786519914"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/f9266d56-255-4M-Galv_Store_Pack_Front-960x640-1-800x533-1.jpg?v=1786519914", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/7f2a6083-255-4M-Galv_Store_Pack_Front_Open-960x640-1-800x533-1.jpg?v=1786519914", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/5330176c-255-4M-Galv_Store_Pack2-960x640-1-1-800x533-1.jpg?v=1786519915"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 100000, sku: "IW-STR-0249" },
@@ -5164,7 +5164,7 @@ export const products: Product[] = [
       "Dimensions": "13.1ft x 6.9ft",
       "Best for": "Rugged finished-steel store; Weatherproof equipment lockup; Expandable modular workspace; Contractor gear storage; Linkable site building; Durable temporary office",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/27c6f01d-257-4M-Green-Store-Front-960x640-1-100x100-1.jpg?v=1786519914", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/bde182ee-257-4M-Green-Store-Front_Open-960x640-1-100x100-1.jpg?v=1786519914", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/4a7068e3-257-4M-Green-Store-960x640-1-100x100-1.jpg?v=1786519914"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/bde182ee-257-4M-Green-Store-Front_Open-960x640-1-100x100-1.jpg?v=1786519914", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/4a7068e3-257-4M-Green-Store-960x640-1-100x100-1.jpg?v=1786519914", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/27c6f01d-257-4M-Green-Store-Front-960x640-1-100x100-1.jpg?v=1786519914"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 115000, sku: "IW-STR-0250" },
@@ -5205,7 +5205,7 @@ export const products: Product[] = [
       "Condition": "Used – Like New, Very Clean",
       "Best for": "High-traffic site welfare; Large-crew restroom block; Remote or off-grid sanitation; Industrial job-site facilities; Event welfare with hand-wash; Long-term worksite restrooms",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/877ccd42-1007-61-toliet-block-male-end-open-960x640-1-100x100-1.jpg?v=1786519915", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/2219227b-1007-61-toliet-block-female-end-closed-960x640-1-100x100-1.jpg?v=1786519914", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/1e75264f-705-24x10-Standard-Jack-Leg-door-open-960x640-1-300x300-1.jpg?v=1786519914", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/2218b10c-249-3M-Galv-Pack-Store-960x640-1-300x300-1.jpg?v=1786519914"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/2219227b-1007-61-toliet-block-female-end-closed-960x640-1-100x100-1.jpg?v=1786519914", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/1e75264f-705-24x10-Standard-Jack-Leg-door-open-960x640-1-300x300-1.jpg?v=1786519914", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/2218b10c-249-3M-Galv-Pack-Store-960x640-1-300x300-1.jpg?v=1786519914", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/877ccd42-1007-61-toliet-block-male-end-open-960x640-1-100x100-1.jpg?v=1786519915"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 1000000, sku: "IW-STR-0252" },
@@ -5266,7 +5266,7 @@ export const products: Product[] = [
       "Condition": "Used – Like New, Very Clean",
       "Best for": "High-traffic access control; Industrial site gate; Secure facility entry; Two-lane crowd management; Event security checkpoint; Controlled personnel access",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/c4dac2ff-882-Turnstile-3-960x640-1-800x533-1.jpg?v=1786519914", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/a12a6858-882-Turnstile-Cabin-960x640-1-800x533-1.jpg?v=1786519914"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/a12a6858-882-Turnstile-Cabin-960x640-1-800x533-1.jpg?v=1786519914", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/c4dac2ff-882-Turnstile-3-960x640-1-800x533-1.jpg?v=1786519914"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 920000, sku: "IW-STR-0255" },
@@ -5366,7 +5366,7 @@ export const products: Product[] = [
       "Condition": "Used – Like New, Very Clean",
       "Best for": "Industrial site entry; Secure facility checkpoint; Single-lane access control; Construction gate security; Event entry point; Controlled personnel access",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/2c8ed660-881-Turnstyle-Int-960x640-1-800x533-1.jpg?v=1786519914", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/57e9cd8e-881-Turnstile-Closed-1-960x640-1-800x533-1.jpg?v=1786519914", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/a2e4588d-881-Turnstile-Open-960x640-1-800x533-1.jpg?v=1786519914"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/57e9cd8e-881-Turnstile-Closed-1-960x640-1-800x533-1.jpg?v=1786519914", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/a2e4588d-881-Turnstile-Open-960x640-1-800x533-1.jpg?v=1786519914", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/2c8ed660-881-Turnstyle-Int-960x640-1-800x533-1.jpg?v=1786519914"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 790000, sku: "IW-STR-0260" },
@@ -5446,7 +5446,7 @@ export const products: Product[] = [
       "Condition": "Used – Like New, Very Clean",
       "Best for": "High-capacity waste storage; Heavy-use welfare blocks; Extended service intervals; Off-sewer toilet support; Large-event sanitation; Industrial site welfare",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/428e05e2-WhatsApp-Image-2020-03-27-at-07.48.491-800x533-1.jpg?v=1786519915", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/9a3cee5b-WhatsApp-Image-2020-03-27-at-07.48.49-800x533-1.jpg?v=1786519914", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/72b0a89a-650-Double-mains-and-Tank-Set_up-960x640-1-800x533-1.jpg?v=1786519914"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/9a3cee5b-WhatsApp-Image-2020-03-27-at-07.48.49-800x533-1.jpg?v=1786519914", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/72b0a89a-650-Double-mains-and-Tank-Set_up-960x640-1-800x533-1.jpg?v=1786519914", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/428e05e2-WhatsApp-Image-2020-03-27-at-07.48.491-800x533-1.jpg?v=1786519915"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 135000, sku: "IW-STR-0264" },
@@ -5547,7 +5547,7 @@ export const products: Product[] = [
       "Dimensions": "24ft x 10ft",
       "Best for": "Rugged site office; Secure crew room; Anti-vandal welfare cabin; Industrial yard base; Divided office layout; Long-term site accommodation",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/83e2fc72-24x10-Standard-Jack-Leg-inside1-960x640-1-800x533-1.jpg?v=1786519914", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/4f90a86f-24x10-Standard-Jack-Leg-inside3-960x640-2-800x533-1.jpg?v=1786519914", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/82a56657-24x10-Standard-Jack-Leg-inside2-960x640-1-800x533-1.jpg?v=1786519914"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/4f90a86f-24x10-Standard-Jack-Leg-inside3-960x640-2-800x533-1.jpg?v=1786519914", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/82a56657-24x10-Standard-Jack-Leg-inside2-960x640-1-800x533-1.jpg?v=1786519914", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/83e2fc72-24x10-Standard-Jack-Leg-inside1-960x640-1-800x533-1.jpg?v=1786519914"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 590000, sku: "IW-STR-0269" },
@@ -5568,7 +5568,7 @@ export const products: Product[] = [
       "Dimensions": "21.3ft x 15.1ft",
       "Best for": "Large open-plan site office; Linked multi-bay workspace; Durable project HQ; Expandable modular building; Team accommodation; Relocatable office building",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/ece32100-987-side-link-flatpack-office-inside1-800x534-1.jpg?v=1786519915", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/1e397b88-WhatsApp-Image-2023-01-30-at-10.50.50-PM-800x533-1.jpg?v=1786519914"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/1e397b88-WhatsApp-Image-2023-01-30-at-10.50.50-PM-800x533-1.jpg?v=1786519914", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/ece32100-987-side-link-flatpack-office-inside1-800x534-1.jpg?v=1786519915"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 1210000, sku: "IW-STR-0270" },
@@ -5588,7 +5588,7 @@ export const products: Product[] = [
       "Condition": "Used – Like New, Very Clean",
       "Best for": "Secure explosives magazine; Detonator and blasting storage; Mining and quarry sites; Demolition supply storage; Remote-site secure store; Hardened relocatable magazine",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/9436add8-explosive-magazine-internal.webp?v=1786519914", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/8155b53d-explosive-magazine-1.jpg?v=1786519914", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/aae350d5-port-shipping-explosive-containers-0061.webp?v=1786519914", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/4ce7f5c3-port-shipping-explosive-containers-0021.webp?v=1786519914"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/8155b53d-explosive-magazine-1.jpg?v=1786519914", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/aae350d5-port-shipping-explosive-containers-0061.webp?v=1786519914", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/4ce7f5c3-port-shipping-explosive-containers-0021.webp?v=1786519914", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/9436add8-explosive-magazine-internal.webp?v=1786519914"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 545000, sku: "IW-STR-0271" },
@@ -5608,7 +5608,7 @@ export const products: Product[] = [
       "Condition": "Used – Like New, Very Clean",
       "Best for": "Secure gas cylinder store; Industrial cylinder storage; Farm and workshop use; Contractor hazardous storage; Weatherproof cylinder cage; Relocatable gas store",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/1a4b2249-shipping-containers-gas-storage-bg.webp?v=1786519914", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/b06ef71e-shipping-containers-gas-storage-03.webp?v=1786519914", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e46ce72d-shipping-containers-gas-storage-04.jpg?v=1786519914", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/3548e0de-shipping-containers-gas-storage-05.webp?v=1786519914"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/b06ef71e-shipping-containers-gas-storage-03.webp?v=1786519914", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e46ce72d-shipping-containers-gas-storage-04.jpg?v=1786519914", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/3548e0de-shipping-containers-gas-storage-05.webp?v=1786519914", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/1a4b2249-shipping-containers-gas-storage-bg.webp?v=1786519914"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 190000, sku: "IW-STR-0272" },
@@ -5628,7 +5628,7 @@ export const products: Product[] = [
       "Condition": "Used – Like New, Very Clean",
       "Best for": "Crew change and locker room; PPE and kit storage; Industrial welfare space; Secure gear stowage; Remote-site changing facility; Relocatable crew room",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/10e1a774-portable-buildings-008.webp?v=1786519914", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/94792c3a-shipping-container-change-rooms-0051.webp?v=1786519914", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/d99abbff-shipping-container-change-rooms-0041.webp?v=1786519914", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/114df0a0-shipping-container-change-rooms-0071.webp?v=1786519915"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/94792c3a-shipping-container-change-rooms-0051.webp?v=1786519914", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/d99abbff-shipping-container-change-rooms-0041.webp?v=1786519914", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/114df0a0-shipping-container-change-rooms-0071.webp?v=1786519915", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/10e1a774-portable-buildings-008.webp?v=1786519914"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 360000, sku: "IW-STR-0273" },
@@ -5648,7 +5648,7 @@ export const products: Product[] = [
       "Condition": "Used – Like New, Very Clean",
       "Best for": "Heavy-duty site workshop; Fabrication and repair bay; Secure tool and equipment store; Mobile maintenance unit; Industrial workspace; Remote-site workshop",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/a7feeaa6-workshop-023-e1645298633761.webp?v=1786519914", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/fda7a3c0-workshop-025-e1645298724788.webp?v=1786519915", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/83b0ff71-workshop-026-e1645298760303.webp?v=1786519914", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/d98bfcb4-workshop-032-e1645298798920.webp?v=1786519914"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/fda7a3c0-workshop-025-e1645298724788.webp?v=1786519915", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/83b0ff71-workshop-026-e1645298760303.webp?v=1786519914", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/d98bfcb4-workshop-032-e1645298798920.webp?v=1786519914", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/a7feeaa6-workshop-023-e1645298633761.webp?v=1786519914"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 135000, sku: "IW-STR-0274" },
@@ -5668,7 +5668,7 @@ export const products: Product[] = [
       "Condition": "Used – Like New, Very Clean",
       "Best for": "Site medical room; Remote-site treatment space; Emergency response station; Industrial first aid post; Crew welfare and rest; Relocatable medical unit",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/eb04fb0b-First-Aid-Room-2.webp?v=1786519914", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e175b05d-First-Aid-Room-3.webp?v=1786519914", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/b3a59ac6-first-aid-container-5.webp?v=1786519914", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/3e3c9505-first-aid-container-8.webp?v=1786519914"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e175b05d-First-Aid-Room-3.webp?v=1786519914", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/b3a59ac6-first-aid-container-5.webp?v=1786519914", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/3e3c9505-first-aid-container-8.webp?v=1786519914", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/eb04fb0b-First-Aid-Room-2.webp?v=1786519914"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 545000, sku: "IW-STR-0275" },
@@ -5688,7 +5688,7 @@ export const products: Product[] = [
       "Condition": "Used – Like New, Very Clean",
       "Best for": "Heavy-use camp ablutions; Remote-site toilet and shower; Industrial crew washroom; Off-grid sanitation; Large-event welfare block; Long-term site facilities",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/71c79e09-Shipping-Container-Abluition-Block-009.webp?v=1786519914", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/db21b9c5-Shipping-Container-Abluition-Block-006.jpg?v=1786519914", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/aec64323-ablution-unit.webp?v=1786519914", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/58f64787-Shipping-Container-Abluition-Block-001.webp?v=1786519914"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/db21b9c5-Shipping-Container-Abluition-Block-006.jpg?v=1786519914", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/aec64323-ablution-unit.webp?v=1786519914", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/58f64787-Shipping-Container-Abluition-Block-001.webp?v=1786519914", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/71c79e09-Shipping-Container-Abluition-Block-009.webp?v=1786519914"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 210000, sku: "IW-STR-0276" },
@@ -5708,7 +5708,7 @@ export const products: Product[] = [
       "Condition": "Used – Like New, Very Clean",
       "Best for": "Switchgear enclosure; Industrial power distribution; Remote-site electrical room; Substation housing; Control gear protection; Relocatable power infrastructure",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/db23f8cd-Sw1-800x600-1.webp?v=1786519915", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/9d4a546a-hqdefault-1-e1645299636920.webp?v=1786519914", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/8a78a8c0-port-shipping-containers-switched-rooms-007.jpg?v=1786519914", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/079c07b2-port-switch-room-container-30.webp?v=1786519914"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/9d4a546a-hqdefault-1-e1645299636920.webp?v=1786519914", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/8a78a8c0-port-shipping-containers-switched-rooms-007.jpg?v=1786519914", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/079c07b2-port-switch-room-container-30.webp?v=1786519914", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/db23f8cd-Sw1-800x600-1.webp?v=1786519915"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 145000, sku: "IW-STR-0277" },
@@ -5728,7 +5728,7 @@ export const products: Product[] = [
       "Condition": "Used – Like New, Very Clean",
       "Best for": "Confined space entry drills; Rescue technique training; Industrial safety instruction; Relocatable training unit; Certification programs; On-site crew training",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e4514b2d-10ft-training-container-3-e1645299826383.jpg?v=1786519914", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/d78d6f4f-20ft-training-container-1-e1645299912974.webp?v=1786519914", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/eb3a9ecb-20ft-training-container-3-e1645299937219.jpg?v=1786519914", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/068d6f5d-40ft-training-container-4-e1645299961823.webp?v=1786519914"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/d78d6f4f-20ft-training-container-1-e1645299912974.webp?v=1786519914", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/eb3a9ecb-20ft-training-container-3-e1645299937219.jpg?v=1786519914", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/068d6f5d-40ft-training-container-4-e1645299961823.webp?v=1786519914", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e4514b2d-10ft-training-container-3-e1645299826383.jpg?v=1786519914"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 560000, sku: "IW-STR-0278" },
@@ -5748,7 +5748,7 @@ export const products: Product[] = [
       "Condition": "Used – Like New, Very Clean",
       "Best for": "Durable exhibition unit; Branded event display; Portable marketing stand; Product showcase space; Roadshow activation; Secure display storage",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/19066264-trade-show-display-container-2.webp?v=1786519914", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/d0d09008-shipping-containers-tradeshow-displays-003.webp?v=1786519915", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/de97521b-shipping-containers-tradeshow-displays-006.jpg?v=1786519914", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e36df248-trade-show-display-container-1.webp?v=1786519914"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/d0d09008-shipping-containers-tradeshow-displays-003.webp?v=1786519915", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/de97521b-shipping-containers-tradeshow-displays-006.jpg?v=1786519914", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e36df248-trade-show-display-container-1.webp?v=1786519914", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/19066264-trade-show-display-container-2.webp?v=1786519914"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 145000, sku: "IW-STR-0279" },
@@ -5768,7 +5768,7 @@ export const products: Product[] = [
       "Condition": "Used – Like New, Very Clean",
       "Best for": "Heavy-duty covered work bay; Weatherproof equipment cover; Materials and stock protection; Industrial storage shelter; Vehicle and plant cover; Relocatable covered space",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e2c9ed09-shipping-container-shelters-010.webp?v=1786519911", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/68eebb05-shipping-container-shelters-006.webp?v=1786519910", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/d8852924-shipping-container-shelters-012.webp?v=1786519910", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/dce1b7f5-shipping-container-shelters-001.webp?v=1786519914"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/68eebb05-shipping-container-shelters-006.webp?v=1786519910", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/d8852924-shipping-container-shelters-012.webp?v=1786519910", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/dce1b7f5-shipping-container-shelters-001.webp?v=1786519914", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e2c9ed09-shipping-container-shelters-010.webp?v=1786519911"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 145000, sku: "IW-STR-0280" },
@@ -5788,7 +5788,7 @@ export const products: Product[] = [
       "Condition": "Used – Like New, Very Clean",
       "Best for": "Durable pop-up cafe; Festival and event catering; Mobile food venue; Urban coffee kiosk; Retail food outlet; Secure trading unit",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/7522d748-container-cafe-2.webp?v=1786519910", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/dc5226f8-container-cafe-05.webp?v=1786519910", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e43f1f9a-container-cafe-11.webp?v=1786519911", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/97977da8-container-cafe-12.webp?v=1786519910"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/dc5226f8-container-cafe-05.webp?v=1786519910", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e43f1f9a-container-cafe-11.webp?v=1786519911", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/97977da8-container-cafe-12.webp?v=1786519910", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/7522d748-container-cafe-2.webp?v=1786519910"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 545000, sku: "IW-STR-0281" },
@@ -5808,7 +5808,7 @@ export const products: Product[] = [
       "Condition": "Used – Like New, Very Clean",
       "Best for": "Durable site office; Project management base; Secure workspace; Crew room and welfare; Industrial yard office; Relocatable office building",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/0abe0fa1-shipping-container-office-3.jpg?v=1786519910", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/29e67ea1-call-centre-container-01-e1645300677134.jpg?v=1786519910", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/4f55f2ee-call-centre-container-07-e1645300717172.webp?v=1786519910", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/f46eeddf-site-office-007-e1645300744734.jpg?v=1786519910"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/29e67ea1-call-centre-container-01-e1645300677134.jpg?v=1786519910", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/4f55f2ee-call-centre-container-07-e1645300717172.webp?v=1786519910", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/f46eeddf-site-office-007-e1645300744734.jpg?v=1786519910", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/0abe0fa1-shipping-container-office-3.jpg?v=1786519910"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 1000000, sku: "IW-STR-0282" },
@@ -5828,7 +5828,7 @@ export const products: Product[] = [
       "Condition": "Used – Like New, Very Clean",
       "Best for": "Remote crew accommodation; Worker camp housing; Off-grid living quarters; Industrial site lodging; Durable temporary housing; Relocatable accommodation unit",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/a78682ff-container-home-10.jpg?v=1786519910", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/350fe8e0-container-home-01.webp?v=1786519910", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/2f5f9fcc-container-home-05.webp?v=1786519910", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/51c4d01c-container-home-02.webp?v=1786519910"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/350fe8e0-container-home-01.webp?v=1786519910", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/2f5f9fcc-container-home-05.webp?v=1786519910", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/51c4d01c-container-home-02.webp?v=1786519910", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/a78682ff-container-home-10.jpg?v=1786519910"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 545000, sku: "IW-STR-0283" },
@@ -5848,7 +5848,7 @@ export const products: Product[] = [
       "Condition": "Used – Like New, Very Clean",
       "Best for": "Crew mess and canteen; Site break room; Welfare and rest space; Remote-site dining unit; Industrial welfare cabin; Relocatable crew room",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/d75fff6e-shipping-container-lunch-rooms-002.webp?v=1786519910", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/a3621ced-shipping-container-lunch-rooms-005.jpg?v=1786519910", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/ebdd397a-shipping-container-lunch-rooms-006.jpg?v=1786519910", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/74eaa30c-shipping-container-lunch-rooms-004.webp?v=1786519910"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/a3621ced-shipping-container-lunch-rooms-005.jpg?v=1786519910", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/ebdd397a-shipping-container-lunch-rooms-006.jpg?v=1786519910", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/74eaa30c-shipping-container-lunch-rooms-004.webp?v=1786519910", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/d75fff6e-shipping-container-lunch-rooms-002.webp?v=1786519910"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 300000, sku: "IW-STR-0284" },
@@ -5868,7 +5868,7 @@ export const products: Product[] = [
       "Condition": "Used – Like New, Very Clean",
       "Best for": "Crane-loaded heavy cargo; Oversized machinery storage; Bulk material handling; Top-loading awkward loads; Industrial equipment storage; Secure ground-level lockup",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/317605d0-Open-Top-Shipping-Container-1.webp?v=1786519910", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/ce15d29e-Open-Top-Shipping-Container-2.jpg?v=1786519910", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/6004e0b7-open-top-container.webp?v=1786519910"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/ce15d29e-Open-Top-Shipping-Container-2.jpg?v=1786519910", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/6004e0b7-open-top-container.webp?v=1786519910", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/317605d0-Open-Top-Shipping-Container-1.webp?v=1786519910"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 305000, sku: "IW-STR-0285" },
@@ -5888,7 +5888,7 @@ export const products: Product[] = [
       "Condition": "Used – Like New, Very Clean",
       "Best for": "Insulated equipment store; Condensation-controlled storage; Temperature-stable workspace; Sensitive stock protection; Industrial insulated store; Relocatable climate-buffered unit",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/988b8928-Insulated-Containers-004.webp?v=1786519910", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/be6f8f27-Insulated-Containers-001.jpg?v=1786519910", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/a1c14acf-Insulated-Containers-003.webp?v=1786519910", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/45a89fc1-Insulated-Container.webp?v=1786519910"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/be6f8f27-Insulated-Containers-001.jpg?v=1786519910", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/a1c14acf-Insulated-Containers-003.webp?v=1786519910", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/45a89fc1-Insulated-Container.webp?v=1786519910", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/988b8928-Insulated-Containers-004.webp?v=1786519910"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 200000, sku: "IW-STR-0286" },
@@ -5908,7 +5908,7 @@ export const products: Product[] = [
       "Condition": "Used – Like New, Very Clean",
       "Best for": "Crane and grab loading of bulk material; Heavy scrap and aggregate storage; Demanding construction and demolition sites; Mining and quarry material staging; Low-profile heavy-load handling; Weatherproof secured yard storage",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/7229999a-half-height-containers-6.webp?v=1786519910", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/fbbe7682-half-height-containers-5.webp?v=1786519910", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/f7a7872c-half-height-containers-4.webp?v=1786519910", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/46a2e2fb-half-height-containers-3.webp?v=1786519910"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/fbbe7682-half-height-containers-5.webp?v=1786519910", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/f7a7872c-half-height-containers-4.webp?v=1786519910", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/46a2e2fb-half-height-containers-3.webp?v=1786519910", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/7229999a-half-height-containers-6.webp?v=1786519910"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 495000, sku: "IW-STR-0287" },
@@ -5928,7 +5928,7 @@ export const products: Product[] = [
       "Condition": "Used – Like New, Very Clean",
       "Best for": "Heavy-duty commercial food production; Remote and off-grid catering; Disaster-relief and field feeding; High-volume event kitchens; Industrial site meal service; Relocatable restaurant builds",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/28fb87f1-container-kitchen-2.webp?v=1786519910", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/590bc38f-outdoor-container-kitchen.webp?v=1786519911", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/2ed9d5b3-container-kitchen-4-1.webp?v=1786519910", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/ea5a1d68-container-kitchen-5-1.webp?v=1786519910"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/590bc38f-outdoor-container-kitchen.webp?v=1786519911", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/2ed9d5b3-container-kitchen-4-1.webp?v=1786519910", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/ea5a1d68-container-kitchen-5-1.webp?v=1786519910", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/28fb87f1-container-kitchen-2.webp?v=1786519910"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 440000, sku: "IW-STR-0288" },
@@ -5948,7 +5948,7 @@ export const products: Product[] = [
       "Condition": "Used – Like New, Very Clean",
       "Best for": "Heavy-duty job-site storage; Industrial equipment shelter; Mobile crew and tool buildings; Secure yard and depot storage; Relocatable field operations; Weatherproof workshop space",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e56691ab-portable-building-2-1.webp?v=1786519910", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/24459991-portable-buildings-007.jpg?v=1786519910", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e90e8a14-portable-building-1-1.webp?v=1786519911", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/cc23f078-portable-building-3-1.webp?v=1786519910"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/24459991-portable-buildings-007.jpg?v=1786519910", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e90e8a14-portable-building-1-1.webp?v=1786519911", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/cc23f078-portable-building-3-1.webp?v=1786519910", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e56691ab-portable-building-2-1.webp?v=1786519910"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 330000, sku: "IW-STR-0289" },
@@ -5989,7 +5989,7 @@ export const products: Product[] = [
       "Dimensions": "10ft x 8ft",
       "Best for": "Compact job-site lockup; Rugged tool and gear storage; Confined-space yard storage; Secure equipment cache; Small footprint site storage; Weatherproof residential storage",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/c81a8896-1000-10ft-white-one-trip-front-final-960x640-1-600x400-1.jpg?v=1786519910", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/dd9f044b-1000-10ft-white-one-trip-doors-open-final-960x640-1-600x400-1.jpg?v=1786519910", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/3ad5ca82-1000-10ft-white-one-trip-front-doors-open-final-960x640-1-600x400-1.jpg?v=1786519911"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/dd9f044b-1000-10ft-white-one-trip-doors-open-final-960x640-1-600x400-1.jpg?v=1786519910", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/3ad5ca82-1000-10ft-white-one-trip-front-doors-open-final-960x640-1-600x400-1.jpg?v=1786519911", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/c81a8896-1000-10ft-white-one-trip-front-final-960x640-1-600x400-1.jpg?v=1786519910"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 170000, sku: "IW-STR-0291" },
@@ -6030,7 +6030,7 @@ export const products: Product[] = [
       "Dimensions": "20ft x 8ft",
       "Best for": "Industrial cold-chain storage; Heavy-duty frozen goods storage; Remote-site refrigeration; Cold-storage for production sites; Pharmaceutical and lab cold storage; Continuous-duty reefer operations",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/bee77158-40ft-refrigerated-container-2.webp?v=1786519911", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/58da156f-Shipping-Container-Refrigerated-Container-001.webp?v=1786519910", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/4e0a3e3b-Shipping-Container-Refrigerated-Container-003.jpg?v=1786519910", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/d48a9f53-Shipping-Container-Refrigerated-Container-004.webp?v=1786519910"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/58da156f-Shipping-Container-Refrigerated-Container-001.webp?v=1786519910", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/4e0a3e3b-Shipping-Container-Refrigerated-Container-003.jpg?v=1786519910", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/d48a9f53-Shipping-Container-Refrigerated-Container-004.webp?v=1786519910", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/bee77158-40ft-refrigerated-container-2.webp?v=1786519911"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 440000, sku: "IW-STR-0293" },
@@ -6051,7 +6051,7 @@ export const products: Product[] = [
       "Dimensions": "40ft x 8ft",
       "Best for": "Heavy-duty racked storage; Tall machinery and gear storage; Rugged container build-outs; High-volume job-site storage; Industrial inventory lockup; Weatherproof bulk staging",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/f922db4e-7-Portable-Space-40FT-HC-Front-open-final-960x640-1-600x400-1.jpg?v=1786519919", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/4c360a63-7-Portable-Space-40FT-HC-doors-open2-final-960x640-1-600x400-1.jpg?v=1786519918", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/b53728b9-7-Portable-Space-40FT-HC-door-open1-final-960x640-1-800x533-1.jpg?v=1786519919"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/4c360a63-7-Portable-Space-40FT-HC-doors-open2-final-960x640-1-600x400-1.jpg?v=1786519918", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/b53728b9-7-Portable-Space-40FT-HC-door-open1-final-960x640-1-800x533-1.jpg?v=1786519919", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/f922db4e-7-Portable-Space-40FT-HC-Front-open-final-960x640-1-600x400-1.jpg?v=1786519919"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 345000, sku: "IW-STR-0294" },
@@ -6072,7 +6072,7 @@ export const products: Product[] = [
       "Dimensions": "20ft x 8ft",
       "Best for": "Heavy IBC tote storage; Tall industrial stock storage; Chemical and liquid tote lockup; Compact high-capacity site storage; Rugged racked storage; Weatherproof secured storage",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/79e63c5b-713-20ft-high-cube-doors-closed-960x640-3-600x400-1.jpg?v=1786519911", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/6a20c18f-713-20ft-high-cube-IBC-960x640-3-600x400-1.jpg?v=1786519911", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/a37dcb26-713-20ft-high-cube-doors-open-ibc-side-960x640-4-600x400-1.jpg?v=1786519911"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/6a20c18f-713-20ft-high-cube-IBC-960x640-3-600x400-1.jpg?v=1786519911", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/a37dcb26-713-20ft-high-cube-doors-open-ibc-side-960x640-4-600x400-1.jpg?v=1786519911", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/79e63c5b-713-20ft-high-cube-doors-closed-960x640-3-600x400-1.jpg?v=1786519911"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 350000, sku: "IW-STR-0295" },
@@ -6177,7 +6177,7 @@ export const products: Product[] = [
       "Dimensions": "40ft x 8ft",
       "Best for": "Heavy-duty drum storage; Hazardous liquid containment; Fuel, oil, and chemical lockup; Industrial spill-control storage; Compliant hazmat storage; Weatherproof secured containment",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/20c75f4c-137-40ft-raised-bunded-internal-600x450-1.png?v=1786519919", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/443e7bfe-137-40ft-raised-bunded-close-up-960x640-1-600x400-1.jpg?v=1786519918"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/443e7bfe-137-40ft-raised-bunded-close-up-960x640-1-600x400-1.jpg?v=1786519918", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/20c75f4c-137-40ft-raised-bunded-internal-600x450-1.png?v=1786519919"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 720000, sku: "IW-STR-0300" },
@@ -6198,7 +6198,7 @@ export const products: Product[] = [
       "Dimensions": "40ft x 8ft",
       "Best for": "Drive-through equipment loading; Dual-access job-site storage; Pass-through material handling; Split storage arrangements; Heavy-duty gear lockup; Weatherproof secured storage",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/a3e007cc-Tunnel-Container-Double-End-Door-exterior.jpg?v=1786519919", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/7537bb24-Tunnel-Container-Double-End-Door-intterior.jpg?v=1786519919", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/bcc5ec43-Tunnel-Container-Double-End-Door-intterior-rightside-view.jpg?v=1786519919", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/290078c5-Tunnel-Container-Double-End-Door-intterior-leftside-view.jpg?v=1786519919"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/7537bb24-Tunnel-Container-Double-End-Door-intterior.jpg?v=1786519919", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/bcc5ec43-Tunnel-Container-Double-End-Door-intterior-rightside-view.jpg?v=1786519919", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/290078c5-Tunnel-Container-Double-End-Door-intterior-leftside-view.jpg?v=1786519919", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/a3e007cc-Tunnel-Container-Double-End-Door-exterior.jpg?v=1786519919"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 400000, sku: "IW-STR-0301" },
@@ -6240,7 +6240,7 @@ export const products: Product[] = [
       "Dimensions": "40ft x 8ft",
       "Best for": "Heavy racked storage; Tall machinery and gear storage; Rugged container conversions; High-volume job-site storage; Industrial inventory lockup; Weatherproof bulk staging",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/10bb8e46-345-Portable-Space-40FT-Hire-doors-open2-final-960x640-2-600x400-1.jpg?v=1786519919", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/5e68d258-345-Portable-Space-40FT-Hire-front-final-960x640-2-600x400-1.jpg?v=1786519918", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/055c0872-355-40ft-x-8ft-used-container-cut-out-960x640-2-1-600x400-1.jpg?v=1786519918"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/5e68d258-345-Portable-Space-40FT-Hire-front-final-960x640-2-600x400-1.jpg?v=1786519918", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/055c0872-355-40ft-x-8ft-used-container-cut-out-960x640-2-1-600x400-1.jpg?v=1786519918", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/10bb8e46-345-Portable-Space-40FT-Hire-doors-open2-final-960x640-2-600x400-1.jpg?v=1786519919"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 170000, sku: "IW-STR-0303" },
@@ -6282,7 +6282,7 @@ export const products: Product[] = [
       "Dimensions": "13.1ft x 6.9ft",
       "Best for": "Rust-resistant site storage; Fast-assemble modular lockup; Relocatable job-site storage; Restricted-access site delivery; Expandable storage bays; Weatherproof tool storage",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/a23a2ca6-255-4M-Galv_Store_Pack_Front_Open-960x640-1-600x400-1.jpg?v=1786519919", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/0741b993-255-4M-Galv_Store_Pack_Front-960x640-1-600x400-1.jpg?v=1786519919", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/76301510-255-4M-Galv_Store_Pack2-960x640-1-600x400-1.jpg?v=1786519918", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/9f3e1372-255-4M-Galv_Store_Pack-960x640-1-600x400-1.jpg?v=1786519918"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/0741b993-255-4M-Galv_Store_Pack_Front-960x640-1-600x400-1.jpg?v=1786519919", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/76301510-255-4M-Galv_Store_Pack2-960x640-1-600x400-1.jpg?v=1786519918", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/9f3e1372-255-4M-Galv_Store_Pack-960x640-1-600x400-1.jpg?v=1786519918", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/a23a2ca6-255-4M-Galv_Store_Pack_Front_Open-960x640-1-600x400-1.jpg?v=1786519919"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 90000, sku: "IW-STR-0305" },
@@ -6303,7 +6303,7 @@ export const products: Product[] = [
       "Dimensions": "13.1ft x 13.8ft",
       "Best for": "Wide-span rugged workspace; Multi-bay modular buildings; Rust-resistant site facilities; Relocatable linked units; Expandable job-site space; Weatherproof crew buildings",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/8faa6b19-973AEC1-960x640-3-600x400-1.jpg?v=1786519919", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/b47e0142-975-Linked-FlatPack-Containers-960x640-1-600x400-1.jpg?v=1786519920", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/537513f6-975-Linked-Flatpacks-Side-by-Si-960x640-1-600x400-1.jpg?v=1786519919"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/b47e0142-975-Linked-FlatPack-Containers-960x640-1-600x400-1.jpg?v=1786519920", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/537513f6-975-Linked-Flatpacks-Side-by-Si-960x640-1-600x400-1.jpg?v=1786519919", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/8faa6b19-973AEC1-960x640-3-600x400-1.jpg?v=1786519919"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 205000, sku: "IW-STR-0306" },
@@ -6324,7 +6324,7 @@ export const products: Product[] = [
       "Dimensions": "19.7ft x 6.9ft",
       "Best for": "Long-run rugged workspace; End-linked modular buildings; Rust-resistant site facilities; Relocatable linked units; Expandable job-site layouts; Weatherproof crew space",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/0c7ac39d-976-Linked-Flatpack-Exterior-v3-960x640-1-600x400-1.jpg?v=1786519919", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/5c2106a7-976-Linked-Flatpacks-Internal-End-960x640-1-600x400-1.jpg?v=1786519919", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/75fdcf9b-976-Linked-Flatpacks-Linking-Kit-960x640-1-600x400-1.jpg?v=1786519918"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/5c2106a7-976-Linked-Flatpacks-Internal-End-960x640-1-600x400-1.jpg?v=1786519919", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/75fdcf9b-976-Linked-Flatpacks-Linking-Kit-960x640-1-600x400-1.jpg?v=1786519918", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/0c7ac39d-976-Linked-Flatpack-Exterior-v3-960x640-1-600x400-1.jpg?v=1786519919"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 160000, sku: "IW-STR-0307" },
@@ -6345,7 +6345,7 @@ export const products: Product[] = [
       "Dimensions": "13.1ft x 13.8ft",
       "Best for": "Wide-span rugged workspace; Powder-coated site buildings; Multi-bay modular facilities; Relocatable linked units; Expandable job-site space; Weatherproof crew buildings",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/6039e38c-971-LI4-960x640-1-1-600x400-1.jpg?v=1786519919", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/c5be2978-973AEC1-960x640-2-1-600x400-1.jpg?v=1786519919"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/c5be2978-973AEC1-960x640-2-1-600x400-1.jpg?v=1786519919", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/6039e38c-971-LI4-960x640-1-1-600x400-1.jpg?v=1786519919"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 140000, sku: "IW-STR-0308" },
@@ -6366,7 +6366,7 @@ export const products: Product[] = [
       "Dimensions": "19.7ft x 6.9ft",
       "Best for": "Turnkey rugged offices; Long-run modular buildings; End-linked crew accommodation; Fast-install project space; Relocatable linked units; Weatherproof workspace",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/05e41330-972-Linked-Flatpacks-End-View-960x640-1-600x400-1.jpg?v=1786519918", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/0f7bd396-972-Linked-Flatpacks-Internal-End-960x640-1-600x400-1.jpg?v=1786519919", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/01c1e511-972-Linked-Flatpacks-Linking-Kit-960x640-1-600x400-1.jpg?v=1786519918"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/0f7bd396-972-Linked-Flatpacks-Internal-End-960x640-1-600x400-1.jpg?v=1786519919", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/01c1e511-972-Linked-Flatpacks-Linking-Kit-960x640-1-600x400-1.jpg?v=1786519918", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/05e41330-972-Linked-Flatpacks-End-View-960x640-1-600x400-1.jpg?v=1786519918"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 170000, sku: "IW-STR-0309" },
@@ -6429,7 +6429,7 @@ export const products: Product[] = [
       "Dimensions": "26.2ft x 6.9ft",
       "Best for": "Long-run rugged workspace; End-linked modular buildings; Multi-bay crew facilities; Relocatable linked units; Expandable job-site space; Weatherproof accommodation",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/95e2fd8a-972-Linked-Flatpacks-Exterior-960x640-2-600x400-1.jpg?v=1786519919", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/8a863ec1-972-Linked-Flatpacks-Interior-960x640-3-600x400-1.jpg?v=1786519918", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/432cee27-972-Linked-Flatpacks-Internal-End-960x640-2-600x400-1.jpg?v=1786519918"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/8a863ec1-972-Linked-Flatpacks-Interior-960x640-3-600x400-1.jpg?v=1786519918", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/432cee27-972-Linked-Flatpacks-Internal-End-960x640-2-600x400-1.jpg?v=1786519918", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/95e2fd8a-972-Linked-Flatpacks-Exterior-960x640-2-600x400-1.jpg?v=1786519919"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 240000, sku: "IW-STR-0312" },
@@ -6469,7 +6469,7 @@ export const products: Product[] = [
       "Condition": "Used – Like New, Very Clean",
       "Best for": "Heavy-load two-tier storage; Rugged container organization; Parts and tool shelving; Vertical space optimization; Industrial container fit-outs; Job-site inventory racking",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/59d30d2b-1050-2-Tier-Racking-Single-Bay-960x640-1-600x400-1.jpg?v=1786519919", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/4c1c6988-1050-2-Tier-Racking-for-10ft-Both-Sides-960x640-1-600x400-1.jpg?v=1786519919"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/4c1c6988-1050-2-Tier-Racking-for-10ft-Both-Sides-960x640-1-600x400-1.jpg?v=1786519919", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/59d30d2b-1050-2-Tier-Racking-Single-Bay-960x640-1-600x400-1.jpg?v=1786519919"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 25000, sku: "IW-STR-0314" },
@@ -6529,7 +6529,7 @@ export const products: Product[] = [
       "Condition": "Used – Like New, Very Clean",
       "Best for": "Compact job-site lockup; Rugged tool and gear storage; Confined-space storage; Secure equipment cache; Farm and yard storage; Weatherproof residential storage",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/045a57d1-636-Portable-Space-Day2-2.5.18-8ft-Onetrip-Front-Open-final-960x640-1-600x400-1.jpg?v=1786519919", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/3a9eccdd-636-Portable-Space-Day2-2.5.18-8ft-Onetrip-Front-final-960x640-1-600x400-1.jpg?v=1786519919"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/3a9eccdd-636-Portable-Space-Day2-2.5.18-8ft-Onetrip-Front-final-960x640-1-600x400-1.jpg?v=1786519919", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/045a57d1-636-Portable-Space-Day2-2.5.18-8ft-Onetrip-Front-Open-final-960x640-1-600x400-1.jpg?v=1786519919"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 130000, sku: "IW-STR-0317" },
@@ -6550,7 +6550,7 @@ export const products: Product[] = [
       "Dimensions": "10ft x 8ft",
       "Best for": "Compact job-site lockup; Rugged tool and gear storage; Confined-space storage; Secure equipment cache; Small-footprint site storage; Weatherproof yard storage",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/687083df-337-10ft-Cut-Down-Used-Doors-Open-960x640-2-600x400-1.jpg?v=1786519918", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/8a718eb5-337-10ft-Cut-Down-Used-Container-End-Doors-960x640-2-600x400-1.jpg?v=1786519919"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/8a718eb5-337-10ft-Cut-Down-Used-Container-End-Doors-960x640-2-600x400-1.jpg?v=1786519919", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/687083df-337-10ft-Cut-Down-Used-Doors-Open-960x640-2-600x400-1.jpg?v=1786519918"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 175000, sku: "IW-STR-0318" },
@@ -6571,7 +6571,7 @@ export const products: Product[] = [
       "Dimensions": "40ft x 8ft",
       "Best for": "Heavy-duty racked storage; Tall machinery and gear storage; Rugged container build-outs; High-volume job-site storage; Industrial inventory lockup; Weatherproof bulk staging",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/38e500a7-7-Portable-Space-40FT-HC-Front-final-960x640-2-600x400-1.jpg?v=1786519919", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/05c89042-7-Portable-Space-40FT-HC-doors-open2-final-960x640-2-600x400-1.jpg?v=1786519918", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/c9315804-9-40ft-tunnel-open-both-ends-1-1-600x450-1.png?v=1786519919"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/05c89042-7-Portable-Space-40FT-HC-doors-open2-final-960x640-2-600x400-1.jpg?v=1786519918", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/c9315804-9-40ft-tunnel-open-both-ends-1-1-600x450-1.png?v=1786519919", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/38e500a7-7-Portable-Space-40FT-HC-Front-final-960x640-2-600x400-1.jpg?v=1786519919"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 665000, sku: "IW-STR-0319" },
@@ -6591,7 +6591,7 @@ export const products: Product[] = [
       "Condition": "Used – Like New, Very Clean",
       "Best for": "Compact job-site lockup; Rugged tool and gear storage; Confined-space storage; Secure equipment cache; Small-footprint site storage; Weatherproof residential storage",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/5d15dd33-12-8ft-Dark-Blue-container-final-960x640-1-600x400-1.jpg?v=1786519919", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/8724bf4b-12-8ft-Dark-Blue-container-open-final-960x640-1-600x400-1.jpg?v=1786519918"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/8724bf4b-12-8ft-Dark-Blue-container-open-final-960x640-1-600x400-1.jpg?v=1786519918", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/5d15dd33-12-8ft-Dark-Blue-container-final-960x640-1-600x400-1.jpg?v=1786519919"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 115000, sku: "IW-STR-0320" },
@@ -6651,7 +6651,7 @@ export const products: Product[] = [
       "Condition": "Used – Like New, Very Clean",
       "Best for": "Rugged backyard office; Job-site project office; Durable small-business workspace; Remote and off-grid office; Relocatable studio space; Weatherproof workspace",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/06d6845b-container-home-office-exterior.jpg?v=1786519919", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/98d5fc2d-container-home-office-exterior-opened-door-view_jpg.jpg?v=1786519920", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/2f2dab8e-container-home-office-exterior-closed-door-view_jpg.jpg?v=1786519919"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/98d5fc2d-container-home-office-exterior-opened-door-view_jpg.jpg?v=1786519920", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/2f2dab8e-container-home-office-exterior-closed-door-view_jpg.jpg?v=1786519919", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/06d6845b-container-home-office-exterior.jpg?v=1786519919"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 480000, sku: "IW-STR-0323" },
@@ -6671,7 +6671,7 @@ export const products: Product[] = [
       "Condition": "Used – Like New, Very Clean",
       "Best for": "Rugged retail kiosks; Gatehouse and gate kiosks; Ticketing and control booths; Event and pop-up points; Parking and security booths; Weatherproof service booths",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/956751dc-258-Flat-Pack-Canopy-RAL5013-7-960x640-1-600x400-1.jpg?v=1786519918", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/a212aa24-258-Flat-Pack-Canopy-RAL5013-10-960x640-1-600x400-1.jpg?v=1786519919"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/a212aa24-258-Flat-Pack-Canopy-RAL5013-10-960x640-1-600x400-1.jpg?v=1786519919", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/956751dc-258-Flat-Pack-Canopy-RAL5013-7-960x640-1-600x400-1.jpg?v=1786519918"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 125000, sku: "IW-STR-0324" },
@@ -6772,7 +6772,7 @@ export const products: Product[] = [
       "Dimensions": "9.8ft x 6.9ft",
       "Best for": "Job-site secure storage; Weatherproof tool storage; Relocatable equipment store; Yard and depot storage; Corrosion-resistant outdoor use; Contractor material storage",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/42cb37db-249-3M-Galv_Store_Pack_Front-960x640-1-600x400-1.jpg?v=1786519918", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/7c83f7c5-249-3M-Galv_Store-detail-Copy-960x640-1-600x400-1.jpg?v=1786519919", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/1560143b-Portable-Space-Day2-2.5.18-3M-Galv_Store-Flat-Shelved-960x640-1-600x400-1.jpg?v=1786519919"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/7c83f7c5-249-3M-Galv_Store-detail-Copy-960x640-1-600x400-1.jpg?v=1786519919", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/1560143b-Portable-Space-Day2-2.5.18-3M-Galv_Store-Flat-Shelved-960x640-1-600x400-1.jpg?v=1786519919", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/42cb37db-249-3M-Galv_Store_Pack_Front-960x640-1-600x400-1.jpg?v=1786519918"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 75000, sku: "IW-STR-0329" },
@@ -6793,7 +6793,7 @@ export const products: Product[] = [
       "Dimensions": "20ft x 8ft",
       "Best for": "Rugged job-site storage; Contractor equipment lockup; Farm and agricultural storage; Industrial and yard storage; Secure tool and material storage; Weather-resistant on-site storage",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/9cd52637-375-20ft-Container-Grade-A-960x640-2-600x400-1.jpg?v=1786519914", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/423a1059-375-20ft-Container-Grade-A-End-View-960x640-2-600x400-1.jpg?v=1786519914", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/471c03eb-375-Grade-A-20ft-Angle-960x640-2-600x400-1.jpg?v=1786519918"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/423a1059-375-20ft-Container-Grade-A-End-View-960x640-2-600x400-1.jpg?v=1786519914", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/471c03eb-375-Grade-A-20ft-Angle-960x640-2-600x400-1.jpg?v=1786519918", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/9cd52637-375-20ft-Container-Grade-A-960x640-2-600x400-1.jpg?v=1786519914"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 165000, sku: "IW-STR-0330" },
@@ -6814,7 +6814,7 @@ export const products: Product[] = [
       "Dimensions": "9.8ft x 6.9ft",
       "Best for": "Job-site secure storage; Weatherproof tool store; Relocatable equipment storage; Yard and depot use; Contractor material storage; Temporary site storage",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/aed05d7a-251-3M-Green-Store-Pack-960x640-1-600x400-1.jpg?v=1786519918", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/df05d3b7-251-3M-Green-Store-front-960x640-1-600x400-1.jpg?v=1786519918"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/df05d3b7-251-3M-Green-Store-front-960x640-1-600x400-1.jpg?v=1786519918", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/aed05d7a-251-3M-Green-Store-Pack-960x640-1-600x400-1.jpg?v=1786519918"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 85000, sku: "IW-STR-0331" },
@@ -6874,7 +6874,7 @@ export const products: Product[] = [
       "Condition": "Used – Like New, Very Clean",
       "Best for": "High-traffic pop-up cafe; Container restaurant build; Festival and event catering; Mobile trade venue; Food and drink kiosk; Relocatable commercial kitchen",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/b6dd5360-1200-cafe-container-conversion-interior_7429-rs-960x640-1-600x400-1.jpg?v=1786519914", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/53cf0f3d-1200-cafe-container-conversion_7454-960x640-1-600x400-1.jpg?v=1786519914", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/2524bd1e-1200-cafe-container-conversion-interior_7426-rs-960x640-1-600x400-1.jpg?v=1786519914"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/53cf0f3d-1200-cafe-container-conversion_7454-960x640-1-600x400-1.jpg?v=1786519914", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/2524bd1e-1200-cafe-container-conversion-interior_7426-rs-960x640-1-600x400-1.jpg?v=1786519914", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/b6dd5360-1200-cafe-container-conversion-interior_7429-rs-960x640-1-600x400-1.jpg?v=1786519914"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 585000, sku: "IW-STR-0334" },
@@ -6955,7 +6955,7 @@ export const products: Product[] = [
       "Condition": "Used – Like New, Very Clean",
       "Best for": "Site meeting and briefing room; Rugged on-site office; Crew welfare room; Anti-vandal secure space; Supervisor and admin office; Long-term site accommodation",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/053e7e97-1006-Special-Feature-Door-Closers-resized-960x640-1-800x533-1.jpg?v=1786519914", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/3a1bb128-1006-ECOlink-office-cabin-interior-960x640-1-800x533-1.jpg?v=1786519914", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/2027d179-1006-Planning-meeting-in-an-ECOlink-office-cabin-960x640-1-800x533-1.jpg?v=1786519914", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/a60207f4-1006-Boardroom-table-in-ECOlink-cabin-960x640-1-800x533-1.jpg?v=1786519914"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/3a1bb128-1006-ECOlink-office-cabin-interior-960x640-1-800x533-1.jpg?v=1786519914", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/2027d179-1006-Planning-meeting-in-an-ECOlink-office-cabin-960x640-1-800x533-1.jpg?v=1786519914", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/a60207f4-1006-Boardroom-table-in-ECOlink-cabin-960x640-1-800x533-1.jpg?v=1786519914", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/053e7e97-1006-Special-Feature-Door-Closers-resized-960x640-1-800x533-1.jpg?v=1786519914"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 965000, sku: "IW-STR-0338" },
@@ -6976,7 +6976,7 @@ export const products: Product[] = [
       "Dimensions": "20ft x 8ft",
       "Best for": "Heavy side-load storage; Pallet and machinery access; Jobsite material handling; Retail and event setups; Rugged ground-level storage; Fast-loading equipment store",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/4f0c9e1f-1001-Used-open-container-final-960x640-2-600x400-1.jpg?v=1786519914", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/9b183e1b-1001-Used-open-container-front-view-open-final-960x640-2-600x400-1.jpg?v=1786519914", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/bb376a09-1001-Used-open-container-sides-open-final-960x640-2-600x400-1.jpg?v=1786519914"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/9b183e1b-1001-Used-open-container-front-view-open-final-960x640-2-600x400-1.jpg?v=1786519914", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/bb376a09-1001-Used-open-container-sides-open-final-960x640-2-600x400-1.jpg?v=1786519914", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/4f0c9e1f-1001-Used-open-container-final-960x640-2-600x400-1.jpg?v=1786519914"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 280000, sku: "IW-STR-0339" },
@@ -6996,7 +6996,7 @@ export const products: Product[] = [
       "Condition": "Used – Like New, Very Clean",
       "Best for": "Job-site drying room; Wet-weather crew welfare; Boot and clothing drying; Anti-vandal welfare space; Long-term site facilities; Secure staff drying room",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/28629d01-1006-32ft-External-007-960x640-1-800x533-1.jpg?v=1786519914", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/8deda669-1006-Special-Feature-Door-Closers-resized-960x640-1-800x533-1-1.jpg?v=1786519914"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/8deda669-1006-Special-Feature-Door-Closers-resized-960x640-1-800x533-1-1.jpg?v=1786519914", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/28629d01-1006-32ft-External-007-960x640-1-800x533-1.jpg?v=1786519914"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 820000, sku: "IW-STR-0340" },
@@ -7038,7 +7038,7 @@ export const products: Product[] = [
       "Dimensions": "45ft x 8ft",
       "Best for": "Crane-loaded heavy materials; Tall machinery storage; Oversized project cargo; Industrial specialty loads; Construction site use; Top-load bulk handling",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/d8f2706c-40ft-open-top-container-1.png?v=1786519933", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/edce09d0-40ft-open-top-container-2-600x375-1.jpg?v=1786519931"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/edce09d0-40ft-open-top-container-2-600x375-1.jpg?v=1786519931", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/d8f2706c-40ft-open-top-container-1.png?v=1786519933"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 665000, sku: "IW-STR-0342" },
@@ -7100,7 +7100,7 @@ export const products: Product[] = [
       "Dimensions": "45ft x 8ft",
       "Best for": "Heavy-duty construction storage; Large inventory overflow; Equipment and machinery protection; Industrial material storage; Warehouse-scale storage; Commercial secure storage",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/82b6e84f-s-l500-4-3.jpg?v=1786519932", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/555a9605-s-l500-3-3.jpg?v=1786519931", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/4ee94db3-s-l500-7-3.jpg?v=1786519930", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/2ab28932-s-l500-6-2.jpg?v=1786519931"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/555a9605-s-l500-3-3.jpg?v=1786519931", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/4ee94db3-s-l500-7-3.jpg?v=1786519930", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/2ab28932-s-l500-6-2.jpg?v=1786519931", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/82b6e84f-s-l500-4-3.jpg?v=1786519932"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 320000, sku: "IW-STR-0345" },
@@ -7121,7 +7121,7 @@ export const products: Product[] = [
       "Dimensions": "45ft x 8ft",
       "Best for": "Heavy-duty jobsite storage; Large inventory overflow; Equipment and tool protection; Industrial material storage; Commercial secure storage; High-volume container storage",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/1ea63217-40gp-dry-container-1.jpg?v=1786519931", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/1aad636a-40gp-dry-container-1-1-1.jpg?v=1786519931"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/1aad636a-40gp-dry-container-1-1-1.jpg?v=1786519931", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/1ea63217-40gp-dry-container-1.jpg?v=1786519931"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 905000, sku: "IW-STR-0346" },
@@ -7142,7 +7142,7 @@ export const products: Product[] = [
       "Dimensions": "45ft x 8ft",
       "Best for": "Heavy-duty site storage; Large-scale inventory storage; Equipment and tool protection; Industrial material storage; Project and transport cargo; Commercial secure storage",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/cd4987b8-45-ft-container-2.png?v=1786519931", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/f009bc95-45-ft-container-3-600x375-1.png?v=1786519932", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/d319ba35-45-ft-container-1-600x375-1.jpg?v=1786519932"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/f009bc95-45-ft-container-3-600x375-1.png?v=1786519932", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/d319ba35-45-ft-container-1-600x375-1.jpg?v=1786519932", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/cd4987b8-45-ft-container-2.png?v=1786519931"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 415000, sku: "IW-STR-0347" },
@@ -7163,7 +7163,7 @@ export const products: Product[] = [
       "Dimensions": "40ft x 8ft",
       "Best for": "Heavy-duty construction storage; Large inventory overflow; Equipment and machinery protection; Racking and tall-load storage; Industrial material storage; Weather-resistant secure storage",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/be620dad-s-l500-39-2.jpg?v=1786519931", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e4894c40-s-l500-9-4.jpg?v=1786519931"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e4894c40-s-l500-9-4.jpg?v=1786519931", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/be620dad-s-l500-39-2.jpg?v=1786519931"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 465000, sku: "IW-STR-0348" },
@@ -7184,7 +7184,7 @@ export const products: Product[] = [
       "Dimensions": "40ft x 8ft",
       "Best for": "Heavy-duty construction storage; Container conversion base; Equipment and machinery protection; Racking and tall-load storage; Industrial material storage; Long-term secure storage",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/d92be4e7-s-l500-1-5.jpg?v=1786519930", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/6699c61e-HHXU3115006-5new_40_foot_hc_shipping_container-300x400-2.jpg?v=1786519930", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/f0371616-HHXU3115006-4new_40_foot_hc_shipping_container-300x400-2.jpg?v=1786519930", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/8187a686-HHXU3115006-7new_40_foot_hc_shipping_container-300x400-2.jpg?v=1786519931"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/6699c61e-HHXU3115006-5new_40_foot_hc_shipping_container-300x400-2.jpg?v=1786519930", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/f0371616-HHXU3115006-4new_40_foot_hc_shipping_container-300x400-2.jpg?v=1786519930", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/8187a686-HHXU3115006-7new_40_foot_hc_shipping_container-300x400-2.jpg?v=1786519931", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/d92be4e7-s-l500-1-5.jpg?v=1786519930"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 450000, sku: "IW-STR-0349" },
@@ -7205,7 +7205,7 @@ export const products: Product[] = [
       "Dimensions": "40ft x 8ft",
       "Best for": "Heavy-duty construction storage; Container conversion base; Equipment and machinery protection; Racking and tall-load storage; Industrial material storage; Near-new secure storage",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/6558a6bb-s-l500-39.jpg?v=1786519931", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/d70e8e71-s-l500-26.jpg?v=1786519931", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/0430d969-s-l500-1-3.jpg?v=1786519931", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/c091132b-s-l500-2-3.jpg?v=1786519930", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/ff253ca1-s-l500-3-2.jpg?v=1786519931"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/d70e8e71-s-l500-26.jpg?v=1786519931", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/0430d969-s-l500-1-3.jpg?v=1786519931", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/c091132b-s-l500-2-3.jpg?v=1786519930", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/ff253ca1-s-l500-3-2.jpg?v=1786519931", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/6558a6bb-s-l500-39.jpg?v=1786519931"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 560000, sku: "IW-STR-0350" },
@@ -7226,7 +7226,7 @@ export const products: Product[] = [
       "Dimensions": "40ft x 8ft",
       "Best for": "Heavy-duty construction storage; Large inventory overflow; Equipment and tool protection; Industrial material storage; Commercial secure storage; Full-size jobsite storage",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/0a95897e-s-l500.png?v=1786519927", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/1a1c5e30-s-l500-3.png?v=1786519932", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/a772e9cf-s-l500-5.png?v=1786519931", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/213abbff-s-l500-1-1.png?v=1786519931"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/1a1c5e30-s-l500-3.png?v=1786519932", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/a772e9cf-s-l500-5.png?v=1786519931", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/213abbff-s-l500-1-1.png?v=1786519931", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/0a95897e-s-l500.png?v=1786519927"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 215000, sku: "IW-STR-0351" },
@@ -7247,7 +7247,7 @@ export const products: Product[] = [
       "Dimensions": "40ft x 8ft",
       "Best for": "Heavy-duty construction storage; Large inventory overflow; Equipment and tool protection; Industrial material storage; Weather-resistant secure storage; Full-size jobsite storage",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/9001a758-s-l500-12-2.jpg?v=1786519930", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/3b0a771e-s-l500-13-2.jpg?v=1786519932"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/3b0a771e-s-l500-13-2.jpg?v=1786519932", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/9001a758-s-l500-12-2.jpg?v=1786519930"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 190000, sku: "IW-STR-0352" },
@@ -7268,7 +7268,7 @@ export const products: Product[] = [
       "Dimensions": "40ft x 8ft",
       "Best for": "Heavy-duty construction storage; Container conversion base; Equipment and machinery protection; Racking and tall-load storage; Industrial material storage; Long-term secure storage",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/db34658c-s-l500-23.jpg?v=1786519927", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/a0ebb656-s-l500-24.jpg?v=1786519927", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/6e8761de-s-l500-25.jpg?v=1786519928"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/a0ebb656-s-l500-24.jpg?v=1786519927", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/6e8761de-s-l500-25.jpg?v=1786519928", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/db34658c-s-l500-23.jpg?v=1786519927"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 690000, sku: "IW-STR-0353" },
@@ -7289,7 +7289,7 @@ export const products: Product[] = [
       "Dimensions": "40ft x 8ft",
       "Best for": "Heavy-duty construction storage; Container conversion base; Equipment and tool protection; Industrial material storage; Presentable on-site storage; Near-new secure storage",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/47563545-s-l500-19.jpg?v=1786519926", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e1232376-s-l500-19-1.jpg?v=1786519927", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/ec4e7608-s-l500-1-1.jpg?v=1786519927"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e1232376-s-l500-19-1.jpg?v=1786519927", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/ec4e7608-s-l500-1-1.jpg?v=1786519927", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/47563545-s-l500-19.jpg?v=1786519926"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 430000, sku: "IW-STR-0354" },
@@ -7310,7 +7310,7 @@ export const products: Product[] = [
       "Dimensions": "40ft x 8ft",
       "Best for": "Drive-through material handling; Heavy-duty construction storage; Large inventory overflow; Equipment and machinery protection; Racking and tall-load storage; Dual-access secure storage",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/1f72d88d-s-l500-4-1.jpg?v=1786519926", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/6c93a31a-s-l500-3-1.jpg?v=1786519927", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/29e95b98-s-l500-1-2.jpg?v=1786519926", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/92ef2eda-s-l500-2-2.jpg?v=1786519927"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/6c93a31a-s-l500-3-1.jpg?v=1786519927", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/29e95b98-s-l500-1-2.jpg?v=1786519926", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/92ef2eda-s-l500-2-2.jpg?v=1786519927", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/1f72d88d-s-l500-4-1.jpg?v=1786519926"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 880000, sku: "IW-STR-0355" },
@@ -7331,7 +7331,7 @@ export const products: Product[] = [
       "Dimensions": "40ft x 8ft",
       "Best for": "Heavy-duty construction storage; Large inventory overflow; Equipment and machinery protection; Racking and tall-load storage; Industrial material storage; Weather-resistant secure storage",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/6774dc0d-s-l500-10-1.jpg?v=1786519926", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/33fa4370-s-l500-11-1.jpg?v=1786519927", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/611c2f96-s-l500-12-1.jpg?v=1786519927", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/0cfe6cec-s-l500-13-1-1.jpg?v=1786519927"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/33fa4370-s-l500-11-1.jpg?v=1786519927", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/611c2f96-s-l500-12-1.jpg?v=1786519927", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/0cfe6cec-s-l500-13-1-1.jpg?v=1786519927", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/6774dc0d-s-l500-10-1.jpg?v=1786519926"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 360000, sku: "IW-STR-0356" },
@@ -7352,7 +7352,7 @@ export const products: Product[] = [
       "Dimensions": "40ft x 8ft",
       "Best for": "Cold and frozen storage; Food and beverage cold chain; Frozen goods backup capacity; Event and seasonal refrigeration; Commercial inventory protection; On-demand cold storage",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/b4af892a-s-l500-15-1.jpg?v=1786519926", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/b19ee083-s-l500-17-1.jpg?v=1786519926", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/3a6a3789-s-l500-16-1.jpg?v=1786519926"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/b19ee083-s-l500-17-1.jpg?v=1786519926", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/3a6a3789-s-l500-16-1.jpg?v=1786519926", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/b4af892a-s-l500-15-1.jpg?v=1786519926"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 255000, sku: "IW-STR-0357" },
@@ -7373,7 +7373,7 @@ export const products: Product[] = [
       "Dimensions": "40ft x 8ft",
       "Best for": "Heavy side-load storage; Jobsite pallet and tool access; Retail and event setups; Fast-loading material handling; Construction and commercial storage; Display and pop-up builds",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/50ed4723-s-l500-28.jpg?v=1786519926", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/0d783c08-s-l500-32.jpg?v=1786519926", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/6c9b85d6-s-l500-31.jpg?v=1786519926"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/0d783c08-s-l500-32.jpg?v=1786519926", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/6c9b85d6-s-l500-31.jpg?v=1786519926", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/50ed4723-s-l500-28.jpg?v=1786519926"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 1120000, sku: "IW-STR-0358" },
@@ -7394,7 +7394,7 @@ export const products: Product[] = [
       "Dimensions": "20ft x 8ft",
       "Best for": "Rugged jobsite storage; Contractor equipment lockup; Container conversion base; Industrial and yard storage; Tool and material protection; Presentable secure storage",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/43031693-s-l1600-2.jpg?v=1786519927", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/43681783-s-l1600.jpg?v=1786519927", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/b179604d-s-l1600-1-1-600x450-1.jpg?v=1786519926"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/43681783-s-l1600.jpg?v=1786519927", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/b179604d-s-l1600-1-1-600x450-1.jpg?v=1786519926", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/43031693-s-l1600-2.jpg?v=1786519927"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 240000, sku: "IW-STR-0359" },
@@ -7415,7 +7415,7 @@ export const products: Product[] = [
       "Dimensions": "20ft x 8ft",
       "Best for": "Jobsite office or workspace; Secure operations storage; Construction and facility support; Temporary crew space; Yard and depot store; Rugged mobile site building",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/1c64ec57-s-l500.jpg?v=1786519927", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/4a4d0286-s-l500-1.jpg?v=1786519927"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/4a4d0286-s-l500-1.jpg?v=1786519927", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/1c64ec57-s-l500.jpg?v=1786519927"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 270000, sku: "IW-STR-0360" },
@@ -7436,7 +7436,7 @@ export const products: Product[] = [
       "Dimensions": "40ft x 8ft",
       "Best for": "Heavy-duty construction storage; Large inventory overflow; Equipment and machinery protection; Racking and tall-load storage; Industrial material storage; Weather-resistant secure storage",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e8fea4e3-s-l500-20.jpg?v=1786519926", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/1d924b02-s-l500-21.jpg?v=1786519926", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/87bc1267-s-l500-22-1.jpg?v=1786519927"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/1d924b02-s-l500-21.jpg?v=1786519926", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/87bc1267-s-l500-22-1.jpg?v=1786519927", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e8fea4e3-s-l500-20.jpg?v=1786519926"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 215000, sku: "IW-STR-0361" },
@@ -7457,7 +7457,7 @@ export const products: Product[] = [
       "Dimensions": "20ft x 8ft",
       "Best for": "Rugged jobsite storage; Contractor equipment lockup; Container conversion base; Industrial and yard storage; Tool and material protection; Presentable secure storage",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/1a1f25a8-s-l500-12.jpg?v=1786519927", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/b6113c6d-s-l500-11.jpg?v=1786519926", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/85ae9996-s-l500-13-1.jpg?v=1786519926"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/b6113c6d-s-l500-11.jpg?v=1786519926", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/85ae9996-s-l500-13-1.jpg?v=1786519926", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/1a1f25a8-s-l500-12.jpg?v=1786519927"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 240000, sku: "IW-STR-0362" },
@@ -7478,7 +7478,7 @@ export const products: Product[] = [
       "Dimensions": "20ft x 8ft",
       "Best for": "Presentable jobsite storage; Retail and hospitality use; Construction site lockup; Business inventory storage; Design-led secure storage; Residential and yard storage",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/b836388b-s-l500-2-1.jpg?v=1786519927", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/4b287065-s-l500-4.jpg?v=1786519926", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/a02da6bc-s-l500-5.jpg?v=1786519926", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/7758126c-s-l500-3.jpg?v=1786519927"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/4b287065-s-l500-4.jpg?v=1786519926", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/a02da6bc-s-l500-5.jpg?v=1786519926", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/7758126c-s-l500-3.jpg?v=1786519927", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/b836388b-s-l500-2-1.jpg?v=1786519927"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 160000, sku: "IW-STR-0363" },
@@ -7499,7 +7499,7 @@ export const products: Product[] = [
       "Dimensions": "10ft x 8ft",
       "Best for": "Rugged mobile coffee shop; High-traffic pop-up cafe; Festival and market vending; Event and food booth; Ticket or info kiosk; All-weather food service",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/a87bd7e5-10ft-Custom-Container-Coffee-Shop.jpg?v=1786519927", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/d9b4b1ad-10ft-Custom-Container-Coffee-Shop1.jpg?v=1786519926", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/c6bc65ee-10ft-Custom-Container-Coffee-Shop2.jpg?v=1786519927", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/884f5bff-10ft-Custom-Container-Coffee-Shop3.jpg?v=1786519928", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/b347356c-10ft-Custom-Container-Coffee-Shop4.jpg?v=1786519926", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/55dc3e39-10ft-Custom-Container-Coffee-Shop-600x600-1.jpg?v=1786519926", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e4297323-10ft-Custom-Container-Coffee-Shop1-600x600-1.jpg?v=1786519927", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/c97d4b48-10ft-Custom-Container-Coffee-Shop2-600x600-1.jpg?v=1786519926", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/75d3acc1-10ft-Custom-Container-Coffee-Shop3-600x600-1.jpg?v=1786519926", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/05e97cfa-10ft-Custom-Container-Coffee-Shop4-600x600-1.jpg?v=1786519926"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/d9b4b1ad-10ft-Custom-Container-Coffee-Shop1.jpg?v=1786519926", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/c6bc65ee-10ft-Custom-Container-Coffee-Shop2.jpg?v=1786519927", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/884f5bff-10ft-Custom-Container-Coffee-Shop3.jpg?v=1786519928", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/b347356c-10ft-Custom-Container-Coffee-Shop4.jpg?v=1786519926", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/55dc3e39-10ft-Custom-Container-Coffee-Shop-600x600-1.jpg?v=1786519926", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e4297323-10ft-Custom-Container-Coffee-Shop1-600x600-1.jpg?v=1786519927", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/c97d4b48-10ft-Custom-Container-Coffee-Shop2-600x600-1.jpg?v=1786519926", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/75d3acc1-10ft-Custom-Container-Coffee-Shop3-600x600-1.jpg?v=1786519926", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/05e97cfa-10ft-Custom-Container-Coffee-Shop4-600x600-1.jpg?v=1786519926", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/a87bd7e5-10ft-Custom-Container-Coffee-Shop.jpg?v=1786519927"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 190000, sku: "IW-STR-0364" },
@@ -7520,7 +7520,7 @@ export const products: Product[] = [
       "Dimensions": "20ft x 8ft",
       "Best for": "Cold and frozen storage; Food and beverage cold chain; Frozen goods backup capacity; Event and seasonal refrigeration; Commercial inventory protection; On-demand cold storage",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/778e4d69-s-l500-16.jpg?v=1786519927", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/07abfc20-s-l500-17.jpg?v=1786519927", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/24e6df1b-s-l500-18.jpg?v=1786519927"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/07abfc20-s-l500-17.jpg?v=1786519927", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/24e6df1b-s-l500-18.jpg?v=1786519927", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/778e4d69-s-l500-16.jpg?v=1786519927"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 710000, sku: "IW-STR-0365" },
@@ -7541,7 +7541,7 @@ export const products: Product[] = [
       "Dimensions": "10ft x 8ft",
       "Best for": "Marine and offshore accommodation; Rugged jobsite crew quarters; Stacked multi-unit worker housing; Insulated all-weather shelter; Industrial site rest facilities",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/312d4535-10ft-Accommodation-Container.jpg?v=1786519927", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/ee67c1a7-10ft-Accommodation-Container5.jpg?v=1786519927", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/7a7908e9-10ft-Accommodation-Container4.jpg?v=1786519926", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/04f37bd5-10ft-Accommodation-Container3.jpg?v=1786519927", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/d45e7297-10ft-Accommodation-Container2.jpg?v=1786519927", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/4dc24bb9-10ft-Accommodation-Container1.jpg?v=1786519927", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/88a2b44c-10ft-Accommodation-Container-600x450-1.jpg?v=1786519927", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/cbdb8654-10ft-Accommodation-Container5-600x800-1.jpg?v=1786519926", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/8a969d26-10ft-Accommodation-Container4-600x450-1.jpg?v=1786519927", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/781d4dff-10ft-Accommodation-Container3-600x450-1.jpg?v=1786519926", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/f900097a-10ft-Accommodation-Container2-600x450-1.jpg?v=1786519926", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/a416015e-10ft-Accommodation-Container1-600x450-1.jpg?v=1786519926"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/ee67c1a7-10ft-Accommodation-Container5.jpg?v=1786519927", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/7a7908e9-10ft-Accommodation-Container4.jpg?v=1786519926", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/04f37bd5-10ft-Accommodation-Container3.jpg?v=1786519927", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/d45e7297-10ft-Accommodation-Container2.jpg?v=1786519927", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/4dc24bb9-10ft-Accommodation-Container1.jpg?v=1786519927", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/88a2b44c-10ft-Accommodation-Container-600x450-1.jpg?v=1786519927", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/cbdb8654-10ft-Accommodation-Container5-600x800-1.jpg?v=1786519926", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/8a969d26-10ft-Accommodation-Container4-600x450-1.jpg?v=1786519927", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/781d4dff-10ft-Accommodation-Container3-600x450-1.jpg?v=1786519926", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/f900097a-10ft-Accommodation-Container2-600x450-1.jpg?v=1786519926", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/a416015e-10ft-Accommodation-Container1-600x450-1.jpg?v=1786519926", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/312d4535-10ft-Accommodation-Container.jpg?v=1786519927"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 250000, sku: "IW-STR-0366" },
@@ -7562,7 +7562,7 @@ export const products: Product[] = [
       "Dimensions": "20ft x 8ft",
       "Best for": "Jobsite equipment lockup; Long-term materials storage; Contractor tool security; Yard and warehouse overflow; Commercial site storage",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/ba00bc40-s-l500-7.jpg?v=1786519926", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/05ec577e-s-l500-6.jpg?v=1786519927"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/05ec577e-s-l500-6.jpg?v=1786519927", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/ba00bc40-s-l500-7.jpg?v=1786519926"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 225000, sku: "IW-STR-0367" },
@@ -7583,7 +7583,7 @@ export const products: Product[] = [
       "Dimensions": "10ft x 8ft",
       "Best for": "Heavy-use festival service; Outdoor event hospitality; Stackable venue installations; Mobile bar operations; Weatherproof vendor stands",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/36df08f2-10ft-Bar-Container.jpg?v=1786519926", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/a51a4020-10ft-Bar-Container1.jpg?v=1786519926", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/f8fb02ae-10ft-Bar-Container2.jpg?v=1786519927", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/ca2475d4-10ft-Bar-Container3.jpg?v=1786519927", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/17ec4d8c-10ft-Bar-Container-600x450-1.jpg?v=1786519927", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/ed4019a7-10ft-Bar-Container1-600x450-1.jpg?v=1786519926", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/f4ccaba2-10ft-Bar-Container2-600x450-1.jpg?v=1786519927", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/6b4a876f-10ft-Bar-Container3-600x800-1.jpg?v=1786519927"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/a51a4020-10ft-Bar-Container1.jpg?v=1786519926", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/f8fb02ae-10ft-Bar-Container2.jpg?v=1786519927", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/ca2475d4-10ft-Bar-Container3.jpg?v=1786519927", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/17ec4d8c-10ft-Bar-Container-600x450-1.jpg?v=1786519927", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/ed4019a7-10ft-Bar-Container1-600x450-1.jpg?v=1786519926", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/f4ccaba2-10ft-Bar-Container2-600x450-1.jpg?v=1786519927", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/6b4a876f-10ft-Bar-Container3-600x800-1.jpg?v=1786519927", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/36df08f2-10ft-Bar-Container.jpg?v=1786519926"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 170000, sku: "IW-STR-0368" },
@@ -7604,7 +7604,7 @@ export const products: Product[] = [
       "Dimensions": "20ft x 8ft",
       "Best for": "High-volume side loading; Jobsite pallet access; Retail and event fit-outs; Bulky equipment storage; Organized parts inventory",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/90ed6a33-s-l500-14.jpg?v=1786519926", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/99eb8806-s-l500-15.jpg?v=1786519927"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/99eb8806-s-l500-15.jpg?v=1786519927", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/90ed6a33-s-l500-14.jpg?v=1786519926"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 335000, sku: "IW-STR-0369" },
@@ -7625,7 +7625,7 @@ export const products: Product[] = [
       "Dimensions": "10ft x 8ft",
       "Best for": "Hardened jobsite office; High-security site building; Remote industrial workspace; Vandal-resistant field office; Relocatable operations base",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/d468adbc-10ft-_C3_97-8ft-Shipping-Container-Office-_-Portable-Anti-Vandal-Building.jpg?v=1786519927", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/40e114b1-10ft-_C3_97-8ft-Shipping-Container-Office-_-Portable-Anti-Vandal-Building1.jpg?v=1786519927", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/3d17f9e3-10ft-_C3_97-8ft-Shipping-Container-Office-_-Portable-Anti-Vandal-Building2.jpg?v=1786519927", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/55fb914a-10ft-_C3_97-8ft-Shipping-Container-Office-_-Portable-Anti-Vandal-Building3.jpg?v=1786519927", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/af3d35f7-10ft-_C3_97-8ft-Shipping-Container-Office-_-Portable-Anti-Vandal-Building4.jpg?v=1786519927", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/f69f51b3-10ft-_C3_97-8ft-Shipping-Container-Office-_-Portable-Anti-Vandal-Building5.jpg?v=1786519927", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/f1b7990e-10ft-_C3_97-8ft-Shipping-Container-Office-_-Portable-Anti-Vandal-Building6.jpg?v=1786519927", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/749c9be1-10ft-_C3_97-8ft-Shipping-Container-Office-_-Portable-Anti-Vandal-Building7.jpg?v=1786519927", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/db71a168-10ft-_C3_97-8ft-Shipping-Container-Office-_-Portable-Anti-Vandal-Building9.jpg?v=1786519927", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/66707883-10ft-_C3_97-8ft-Shipping-Container-Office-_-Portable-Anti-Vandal-Building-600x600-1.jpg?v=1786519926", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/12d10afc-10ft-_C3_97-8ft-Shipping-Container-Office-_-Portable-Anti-Vandal-Building1-600x600-1.jpg?v=1786519927", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/2aeb133d-10ft-_C3_97-8ft-Shipping-Container-Office-_-Portable-Anti-Vandal-Building2-600x600-1.jpg?v=1786519926", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/db0aac9e-10ft-_C3_97-8ft-Shipping-Container-Office-_-Portable-Anti-Vandal-Building3-600x600-1.jpg?v=1786519926", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/620ac934-10ft-_C3_97-8ft-Shipping-Container-Office-_-Portable-Anti-Vandal-Building4-600x600-1.jpg?v=1786519926", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/1e5f95c0-10ft-_C3_97-8ft-Shipping-Container-Office-_-Portable-Anti-Vandal-Building5-600x600-1.jpg?v=1786519927", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/0135d591-10ft-_C3_97-8ft-Shipping-Container-Office-_-Portable-Anti-Vandal-Building6-600x600-1.jpg?v=1786519926", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/201b1e27-10ft-_C3_97-8ft-Shipping-Container-Office-_-Portable-Anti-Vandal-Building7-600x600-1.jpg?v=1786519926", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/39a82ca9-10ft-_C3_97-8ft-Shipping-Container-Office-_-Portable-Anti-Vandal-Building9-600x600-1.jpg?v=1786519926"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/40e114b1-10ft-_C3_97-8ft-Shipping-Container-Office-_-Portable-Anti-Vandal-Building1.jpg?v=1786519927", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/3d17f9e3-10ft-_C3_97-8ft-Shipping-Container-Office-_-Portable-Anti-Vandal-Building2.jpg?v=1786519927", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/55fb914a-10ft-_C3_97-8ft-Shipping-Container-Office-_-Portable-Anti-Vandal-Building3.jpg?v=1786519927", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/af3d35f7-10ft-_C3_97-8ft-Shipping-Container-Office-_-Portable-Anti-Vandal-Building4.jpg?v=1786519927", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/f69f51b3-10ft-_C3_97-8ft-Shipping-Container-Office-_-Portable-Anti-Vandal-Building5.jpg?v=1786519927", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/f1b7990e-10ft-_C3_97-8ft-Shipping-Container-Office-_-Portable-Anti-Vandal-Building6.jpg?v=1786519927", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/749c9be1-10ft-_C3_97-8ft-Shipping-Container-Office-_-Portable-Anti-Vandal-Building7.jpg?v=1786519927", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/db71a168-10ft-_C3_97-8ft-Shipping-Container-Office-_-Portable-Anti-Vandal-Building9.jpg?v=1786519927", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/66707883-10ft-_C3_97-8ft-Shipping-Container-Office-_-Portable-Anti-Vandal-Building-600x600-1.jpg?v=1786519926", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/12d10afc-10ft-_C3_97-8ft-Shipping-Container-Office-_-Portable-Anti-Vandal-Building1-600x600-1.jpg?v=1786519927", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/2aeb133d-10ft-_C3_97-8ft-Shipping-Container-Office-_-Portable-Anti-Vandal-Building2-600x600-1.jpg?v=1786519926", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/db0aac9e-10ft-_C3_97-8ft-Shipping-Container-Office-_-Portable-Anti-Vandal-Building3-600x600-1.jpg?v=1786519926", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/620ac934-10ft-_C3_97-8ft-Shipping-Container-Office-_-Portable-Anti-Vandal-Building4-600x600-1.jpg?v=1786519926", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/1e5f95c0-10ft-_C3_97-8ft-Shipping-Container-Office-_-Portable-Anti-Vandal-Building5-600x600-1.jpg?v=1786519927", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/0135d591-10ft-_C3_97-8ft-Shipping-Container-Office-_-Portable-Anti-Vandal-Building6-600x600-1.jpg?v=1786519926", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/201b1e27-10ft-_C3_97-8ft-Shipping-Container-Office-_-Portable-Anti-Vandal-Building7-600x600-1.jpg?v=1786519926", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/39a82ca9-10ft-_C3_97-8ft-Shipping-Container-Office-_-Portable-Anti-Vandal-Building9-600x600-1.jpg?v=1786519926", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/d468adbc-10ft-_C3_97-8ft-Shipping-Container-Office-_-Portable-Anti-Vandal-Building.jpg?v=1786519927"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 245000, sku: "IW-STR-0370" },
@@ -7646,7 +7646,7 @@ export const products: Product[] = [
       "Dimensions": "10ft x 8ft",
       "Best for": "Certified offshore crane lifts; Harsh-environment cargo storage; Platform and vessel deck use; Heavy offshore equipment transport; Stackable rig storage",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/b5f4a195-10ft-DNV-2.7-1-Offshore-Container5.jpg?v=1786519923", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/ef3ea3ab-10ft-DNV-2.7-1-Offshore-Container.jpg?v=1786519923", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/af4641e1-10ft-DNV-2.7-1-Offshore-Container4.jpg?v=1786519923", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/2a9830ee-10ft-DNV-2.7-1-Offshore-Container1.jpg?v=1786519923", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/ed616138-10ft-DNV-2.7-1-Offshore-Container2.jpg?v=1786519923", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/c00c71c0-10ft-DNV-2.7-1-Offshore-Container3.jpg?v=1786519923", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/031868fc-10ft-DNV-2.7-1-Offshore-Container5-600x338-1.jpg?v=1786519923", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/3e64f222-10ft-DNV-2.7-1-Offshore-Container-600x1068-1.jpg?v=1786519923", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/abe730ef-10ft-DNV-2.7-1-Offshore-Container4-600x338-1.jpg?v=1786519923", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/73b1b0bb-10ft-DNV-2.7-1-Offshore-Container1-600x1068-1.jpg?v=1786519923", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/519487c7-10ft-DNV-2.7-1-Offshore-Container2-600x338-1.jpg?v=1786519923", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/78f97f52-10ft-DNV-2.7-1-Offshore-Container3-600x1068-1.jpg?v=1786519923"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/ef3ea3ab-10ft-DNV-2.7-1-Offshore-Container.jpg?v=1786519923", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/af4641e1-10ft-DNV-2.7-1-Offshore-Container4.jpg?v=1786519923", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/2a9830ee-10ft-DNV-2.7-1-Offshore-Container1.jpg?v=1786519923", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/ed616138-10ft-DNV-2.7-1-Offshore-Container2.jpg?v=1786519923", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/c00c71c0-10ft-DNV-2.7-1-Offshore-Container3.jpg?v=1786519923", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/031868fc-10ft-DNV-2.7-1-Offshore-Container5-600x338-1.jpg?v=1786519923", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/3e64f222-10ft-DNV-2.7-1-Offshore-Container-600x1068-1.jpg?v=1786519923", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/abe730ef-10ft-DNV-2.7-1-Offshore-Container4-600x338-1.jpg?v=1786519923", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/73b1b0bb-10ft-DNV-2.7-1-Offshore-Container1-600x1068-1.jpg?v=1786519923", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/519487c7-10ft-DNV-2.7-1-Offshore-Container2-600x338-1.jpg?v=1786519923", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/78f97f52-10ft-DNV-2.7-1-Offshore-Container3-600x1068-1.jpg?v=1786519923", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/b5f4a195-10ft-DNV-2.7-1-Offshore-Container5.jpg?v=1786519923"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 165000, sku: "IW-STR-0371" },
@@ -7667,7 +7667,7 @@ export const products: Product[] = [
       "Dimensions": "10ft x 8ft",
       "Best for": "Heavy dense-cargo lifts; Offshore waste and cuttings; Certified crane operations; Stacked rig deck storage; Rugged bulk material transport",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/4b0b1533-10ft-DNV-2.7-1-Half-Height-Open-Top-Containers.jpg?v=1786519923", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/f184735d-10ft-DNV-2.7-1-Half-Height-Open-Top-Containers1.jpg?v=1786519923", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/a3f2a8dc-10ft-DNV-2.7-1-Half-Height-Open-Top-Containers2.jpg?v=1786519923", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/f56bc14e-10ft-DNV-2.7-1-Half-Height-Open-Top-Containers3.jpg?v=1786519927", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/f3d1975a-10ft-DNV-2.7-1-Half-Height-Open-Top-Containers4.jpg?v=1786519926", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/78d2448e-10ft-DNV-2.7-1-Half-Height-Open-Top-Containers5.jpg?v=1786519927", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/474d6020-10ft-DNV-2.7-1-Half-Height-Open-Top-Containers-600x450-1.jpg?v=1786519926", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/f30a8847-10ft-DNV-2.7-1-Half-Height-Open-Top-Containers1-600x450-1.jpg?v=1786519926", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/866fee08-10ft-DNV-2.7-1-Half-Height-Open-Top-Containers2-600x450-1.jpg?v=1786519927", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/38a309b0-10ft-DNV-2.7-1-Half-Height-Open-Top-Containers3-600x450-1.jpg?v=1786519928", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/20d7b4a1-10ft-DNV-2.7-1-Half-Height-Open-Top-Containers4-600x338-1.jpg?v=1786519927", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/379bafe2-10ft-DNV-2.7-1-Half-Height-Open-Top-Containers5-600x450-1.jpg?v=1786519926"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/f184735d-10ft-DNV-2.7-1-Half-Height-Open-Top-Containers1.jpg?v=1786519923", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/a3f2a8dc-10ft-DNV-2.7-1-Half-Height-Open-Top-Containers2.jpg?v=1786519923", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/f56bc14e-10ft-DNV-2.7-1-Half-Height-Open-Top-Containers3.jpg?v=1786519927", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/f3d1975a-10ft-DNV-2.7-1-Half-Height-Open-Top-Containers4.jpg?v=1786519926", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/78d2448e-10ft-DNV-2.7-1-Half-Height-Open-Top-Containers5.jpg?v=1786519927", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/474d6020-10ft-DNV-2.7-1-Half-Height-Open-Top-Containers-600x450-1.jpg?v=1786519926", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/f30a8847-10ft-DNV-2.7-1-Half-Height-Open-Top-Containers1-600x450-1.jpg?v=1786519926", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/866fee08-10ft-DNV-2.7-1-Half-Height-Open-Top-Containers2-600x450-1.jpg?v=1786519927", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/38a309b0-10ft-DNV-2.7-1-Half-Height-Open-Top-Containers3-600x450-1.jpg?v=1786519928", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/20d7b4a1-10ft-DNV-2.7-1-Half-Height-Open-Top-Containers4-600x338-1.jpg?v=1786519927", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/379bafe2-10ft-DNV-2.7-1-Half-Height-Open-Top-Containers5-600x450-1.jpg?v=1786519926", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/4b0b1533-10ft-DNV-2.7-1-Half-Height-Open-Top-Containers.jpg?v=1786519923"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 130000, sku: "IW-STR-0372" },
@@ -7688,7 +7688,7 @@ export const products: Product[] = [
       "Dimensions": "10ft x 8ft",
       "Best for": "Pass-through jobsite loading; Certified intermodal shipping; Long and awkward cargo; Secure equipment storage; Custom heavy-duty builds",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/c4d27102-10ft-Double-Door-Container.jpg?v=1786519923", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/d387486c-10ft-Double-Door-Container1.jpg?v=1786519923", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e773495e-10ft-Double-Door-Container2.jpg?v=1786519923", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/8d75521a-10ft-Double-Door-Container3.jpg?v=1786519923", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/29241767-10ft-Double-Door-Container4.jpg?v=1786519923", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/9dac077d-10ft-Double-Door-Container-600x600-1.jpg?v=1786519923", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/c5dc8928-10ft-Double-Door-Container1-600x600-1.jpg?v=1786519923", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/5067459a-10ft-Double-Door-Container2-600x600-1.jpg?v=1786519923", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/2e806dc2-10ft-Double-Door-Container3-600x450-1.jpg?v=1786519923", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/3f783da8-10ft-Double-Door-Container4-600x450-1.jpg?v=1786519924"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/d387486c-10ft-Double-Door-Container1.jpg?v=1786519923", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e773495e-10ft-Double-Door-Container2.jpg?v=1786519923", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/8d75521a-10ft-Double-Door-Container3.jpg?v=1786519923", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/29241767-10ft-Double-Door-Container4.jpg?v=1786519923", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/9dac077d-10ft-Double-Door-Container-600x600-1.jpg?v=1786519923", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/c5dc8928-10ft-Double-Door-Container1-600x600-1.jpg?v=1786519923", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/5067459a-10ft-Double-Door-Container2-600x600-1.jpg?v=1786519923", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/2e806dc2-10ft-Double-Door-Container3-600x450-1.jpg?v=1786519923", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/3f783da8-10ft-Double-Door-Container4-600x450-1.jpg?v=1786519924", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/c4d27102-10ft-Double-Door-Container.jpg?v=1786519923"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 135000, sku: "IW-STR-0373" },
@@ -7709,7 +7709,7 @@ export const products: Product[] = [
       "Dimensions": "10ft x 8ft",
       "Best for": "Heavy-duty tall storage; Rugged workshop conversions; Intermodal freight; Jobsite gear lockup; Stacked yard storage",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/4b271c44-10ft-High-Cube.jpg?v=1786519923", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/26eed745-10ft-High-Cube1.jpg?v=1786519923", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/fdcc2f0b-10ft-High-Cube2.jpg?v=1786519923", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/940c8a83-10ft-High-Cube-600x450-1.jpg?v=1786519924", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e89179bd-10ft-High-Cube1-600x450-1.jpg?v=1786519924", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/52301fc8-10ft-High-Cube2-600x450-1.jpg?v=1786519923"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/26eed745-10ft-High-Cube1.jpg?v=1786519923", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/fdcc2f0b-10ft-High-Cube2.jpg?v=1786519923", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/940c8a83-10ft-High-Cube-600x450-1.jpg?v=1786519924", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e89179bd-10ft-High-Cube1-600x450-1.jpg?v=1786519924", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/52301fc8-10ft-High-Cube2-600x450-1.jpg?v=1786519923", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/4b271c44-10ft-High-Cube.jpg?v=1786519923"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 165000, sku: "IW-STR-0374" },
@@ -7730,7 +7730,7 @@ export const products: Product[] = [
       "Dimensions": "10ft x 8ft",
       "Best for": "Deep-freeze bulk storage; Continuous cold-chain operations; Jobsite and remote refrigeration; Heavy-use food storage; Stacked cold storage banks",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/4351b1ce-10ft-Reefer-Container3.jpg?v=1786519923", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/c6dc922c-10ft-Reefer-Container4.jpg?v=1786519923", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/6093c5e8-10ft-Reefer-Container1.jpg?v=1786519923", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/d09ed615-10ft-Reefer-Container2.jpg?v=1786519923", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/3209749b-10ft-Reefer-Container.jpg?v=1786519923", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/737bb2a2-10ft-Reefer-Containers5.jpg?v=1786519923", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/0bdb2033-10ft-Reefer-Containers6.jpg?v=1786519923", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e3f9db03-10ft-Reefer-Containers7.jpg?v=1786519923", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e10af846-10ft-Reefer-Container3-600x338-1.jpg?v=1786519922", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/614bd01b-10ft-Reefer-Container4-600x338-1.jpg?v=1786519922", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/6ef17090-10ft-Reefer-Container1-600x338-1.jpg?v=1786519923", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/404d8193-10ft-Reefer-Container2-600x338-1.jpg?v=1786519923", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/f3733fec-10ft-Reefer-Container-600x338-1.jpg?v=1786519922", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e503a6de-10ft-Reefer-Containers5-600x400-1.jpg?v=1786519923", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/65f3efe4-10ft-Reefer-Containers6-600x400-1.jpg?v=1786519923", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e9d9416d-10ft-Reefer-Containers7-600x400-1.jpg?v=1786519923"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/c6dc922c-10ft-Reefer-Container4.jpg?v=1786519923", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/6093c5e8-10ft-Reefer-Container1.jpg?v=1786519923", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/d09ed615-10ft-Reefer-Container2.jpg?v=1786519923", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/3209749b-10ft-Reefer-Container.jpg?v=1786519923", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/737bb2a2-10ft-Reefer-Containers5.jpg?v=1786519923", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/0bdb2033-10ft-Reefer-Containers6.jpg?v=1786519923", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e3f9db03-10ft-Reefer-Containers7.jpg?v=1786519923", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e10af846-10ft-Reefer-Container3-600x338-1.jpg?v=1786519922", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/614bd01b-10ft-Reefer-Container4-600x338-1.jpg?v=1786519922", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/6ef17090-10ft-Reefer-Container1-600x338-1.jpg?v=1786519923", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/404d8193-10ft-Reefer-Container2-600x338-1.jpg?v=1786519923", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/f3733fec-10ft-Reefer-Container-600x338-1.jpg?v=1786519922", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e503a6de-10ft-Reefer-Containers5-600x400-1.jpg?v=1786519923", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/65f3efe4-10ft-Reefer-Containers6-600x400-1.jpg?v=1786519923", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e9d9416d-10ft-Reefer-Containers7-600x400-1.jpg?v=1786519923", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/4351b1ce-10ft-Reefer-Container3.jpg?v=1786519923"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 235000, sku: "IW-STR-0375" },
@@ -7751,7 +7751,7 @@ export const products: Product[] = [
       "Dimensions": "10ft x 8ft",
       "Best for": "Weatherproof security post; Site gatehouse or lodge; All-season monitoring cabin; Compact field office; Reception or control point",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/549e9abd-10ft-Observation-_-Full-Glass-Unit3.jpg?v=1786519924", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/3a686ef6-10ft-Observation-_-Full-Glass-Unit.jpg?v=1786519923", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/192c0b0f-10ft-Observation-_-Full-Glass-Unit2.jpg?v=1786519924", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/89c7cb95-10ft-Observation-_-Full-Glass-Unit1.jpg?v=1786519924", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/c65b58ba-10ft-Observation-_-Full-Glass-Unit3-600x450-1.jpg?v=1786519923", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/c8ee8730-10ft-Observation-_-Full-Glass-Unit-600x450-1.jpg?v=1786519923", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/a9371860-10ft-Observation-_-Full-Glass-Unit2-600x800-1.jpg?v=1786519923", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/d32e586d-10ft-Observation-_-Full-Glass-Unit1-600x450-1.jpg?v=1786519923"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/3a686ef6-10ft-Observation-_-Full-Glass-Unit.jpg?v=1786519923", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/192c0b0f-10ft-Observation-_-Full-Glass-Unit2.jpg?v=1786519924", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/89c7cb95-10ft-Observation-_-Full-Glass-Unit1.jpg?v=1786519924", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/c65b58ba-10ft-Observation-_-Full-Glass-Unit3-600x450-1.jpg?v=1786519923", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/c8ee8730-10ft-Observation-_-Full-Glass-Unit-600x450-1.jpg?v=1786519923", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/a9371860-10ft-Observation-_-Full-Glass-Unit2-600x800-1.jpg?v=1786519923", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/d32e586d-10ft-Observation-_-Full-Glass-Unit1-600x450-1.jpg?v=1786519923", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/549e9abd-10ft-Observation-_-Full-Glass-Unit3.jpg?v=1786519924"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 245000, sku: "IW-STR-0376" },
@@ -7772,7 +7772,7 @@ export const products: Product[] = [
       "Dimensions": "10ft x 8ft",
       "Best for": "Mobile workshop setup; Secure jobsite storage; Retail or food kiosk; Quick-access gear lockup; Onsite equipment protection",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/228308e9-10ft-Storage-Container-With-Roll-Up-Door.jpg?v=1786519923", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/58cc18c6-10ft-Storage-Container-With-Roll-Up-Door1.jpg?v=1786519923", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/969da6a6-10ft-Storage-Container-With-Roll-Up-Door2.jpg?v=1786519924", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/ca4352ba-10ft-Storage-Container-With-Roll-Up-Door-600x600-1.jpg?v=1786519923", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/8b473d43-10ft-Storage-Container-With-Roll-Up-Door1-600x600-1.jpg?v=1786519923", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/d519bae9-10ft-Storage-Container-With-Roll-Up-Door2-600x600-1.jpg?v=1786519923"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/58cc18c6-10ft-Storage-Container-With-Roll-Up-Door1.jpg?v=1786519923", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/969da6a6-10ft-Storage-Container-With-Roll-Up-Door2.jpg?v=1786519924", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/ca4352ba-10ft-Storage-Container-With-Roll-Up-Door-600x600-1.jpg?v=1786519923", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/8b473d43-10ft-Storage-Container-With-Roll-Up-Door1-600x600-1.jpg?v=1786519923", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/d519bae9-10ft-Storage-Container-With-Roll-Up-Door2-600x600-1.jpg?v=1786519923", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/228308e9-10ft-Storage-Container-With-Roll-Up-Door.jpg?v=1786519923"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 105000, sku: "IW-STR-0377" },
@@ -7793,7 +7793,7 @@ export const products: Product[] = [
       "Dimensions": "10ft x 8ft",
       "Best for": "Hardened site office; Mobile business space; Secure guard hut; Field clinic or lab; Rugged storage and work unit",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/2209f8a4-10ft-X-8ft-Custom-Shipping-Container-Office1.jpg?v=1786519923", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/86e7fd40-10ft-X-8ft-Custom-Shipping-Container-Office.jpg?v=1786519924", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/246b6c33-10ft-X-8ft-Custom-Shipping-Container-Office2.jpg?v=1786519923", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/878bc236-10ft-X-8ft-Custom-Shipping-Container-Office3.jpg?v=1786519923", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/912f57ca-10Ft-ModiBox-Office.jpg?v=1786519924", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/3535acf5-10Ft-ModiBox-Office2.jpg?v=1786519923", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/5e39406c-10Ft-ModiBox-Office3.jpg?v=1786519923", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/63852789-10Ft-ModiBox-Office1.jpg?v=1786519923", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/83631adf-10ft-X-8ft-Custom-Shipping-Container-Office1-600x408-1.jpg?v=1786519923", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/40b8faa3-10ft-X-8ft-Custom-Shipping-Container-Office-600x403-1.jpg?v=1786519923", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/3703a185-10ft-X-8ft-Custom-Shipping-Container-Office2-600x410-1.jpg?v=1786519923", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/16f80697-10ft-X-8ft-Custom-Shipping-Container-Office3-600x408-1.jpg?v=1786519924", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/fc6aaaf5-10Ft-ModiBox-Office-600x452-1.jpg?v=1786519923", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/2f11cb0c-10Ft-ModiBox-Office2-600x400-1.jpg?v=1786519923", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/d10ede54-10Ft-ModiBox-Office3-600x410-1.jpg?v=1786519923", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/0afe9c6f-10Ft-ModiBox-Office1-600x426-1.jpg?v=1786519923"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/86e7fd40-10ft-X-8ft-Custom-Shipping-Container-Office.jpg?v=1786519924", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/246b6c33-10ft-X-8ft-Custom-Shipping-Container-Office2.jpg?v=1786519923", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/878bc236-10ft-X-8ft-Custom-Shipping-Container-Office3.jpg?v=1786519923", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/912f57ca-10Ft-ModiBox-Office.jpg?v=1786519924", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/3535acf5-10Ft-ModiBox-Office2.jpg?v=1786519923", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/5e39406c-10Ft-ModiBox-Office3.jpg?v=1786519923", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/63852789-10Ft-ModiBox-Office1.jpg?v=1786519923", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/83631adf-10ft-X-8ft-Custom-Shipping-Container-Office1-600x408-1.jpg?v=1786519923", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/40b8faa3-10ft-X-8ft-Custom-Shipping-Container-Office-600x403-1.jpg?v=1786519923", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/3703a185-10ft-X-8ft-Custom-Shipping-Container-Office2-600x410-1.jpg?v=1786519923", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/16f80697-10ft-X-8ft-Custom-Shipping-Container-Office3-600x408-1.jpg?v=1786519924", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/fc6aaaf5-10Ft-ModiBox-Office-600x452-1.jpg?v=1786519923", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/2f11cb0c-10Ft-ModiBox-Office2-600x400-1.jpg?v=1786519923", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/d10ede54-10Ft-ModiBox-Office3-600x410-1.jpg?v=1786519923", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/0afe9c6f-10Ft-ModiBox-Office1-600x426-1.jpg?v=1786519923", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/2209f8a4-10ft-X-8ft-Custom-Shipping-Container-Office1.jpg?v=1786519923"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 230000, sku: "IW-STR-0378" },
@@ -7813,7 +7813,7 @@ export const products: Product[] = [
       "Condition": "Used – Like New, Very Clean",
       "Best for": "Remote workshop or lab; Off-grid living quarters; Rugged site storage; Mobile field office; Camping and expedition base",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/da2e290d-NEW-8ft-Small-Cubic-Shipping-Container.webp?v=1786519923", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/481d8e1c-NEW-8ft-Small-Cubic-Shipping-Container2.webp?v=1786519922", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/ce961363-NEW-8ft-Small-Cubic-Shipping-Container4.webp?v=1786519922", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/954702c7-NEW-8ft-Small-Cubic-Shipping-Container5.webp?v=1786519923", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e39f0317-NEW-8ft-Small-Cubic-Shipping-Container6.webp?v=1786519923", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/d9f26e29-NEW-8ft-Small-Cubic-Shipping-Container7.webp?v=1786519922", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/53990e5b-NEW-8ft-Small-Cubic-Shipping-Container8.webp?v=1786519923", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e4ea3a90-NEW-8ft-Small-Cubic-Shipping-Container9.webp?v=1786519924", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/bc8eaa4f-NEW-8ft-Small-Cubic-Shipping-Container10.webp?v=1786519924", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/47de5121-NEW-8ft-Small-Cubic-Shipping-Container-600x600-1.webp?v=1786519922", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/43f982e3-NEW-8ft-Small-Cubic-Shipping-Container2-600x600-1.webp?v=1786519923", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/c4d1ca74-NEW-8ft-Small-Cubic-Shipping-Container4-600x450-1.webp?v=1786519923", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/590d7662-NEW-8ft-Small-Cubic-Shipping-Container5-600x450-1.webp?v=1786519924", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/eeddd62c-NEW-8ft-Small-Cubic-Shipping-Container6-600x450-1.webp?v=1786519922", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/6d083a50-NEW-8ft-Small-Cubic-Shipping-Container7-600x600-1.webp?v=1786519923", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/f6981fc3-NEW-8ft-Small-Cubic-Shipping-Container8-600x600-1.webp?v=1786519922", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/3f20f4af-NEW-8ft-Small-Cubic-Shipping-Container9-600x600-1.webp?v=1786519923", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/738e361d-NEW-8ft-Small-Cubic-Shipping-Container10-600x600-1.webp?v=1786519923"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/481d8e1c-NEW-8ft-Small-Cubic-Shipping-Container2.webp?v=1786519922", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/ce961363-NEW-8ft-Small-Cubic-Shipping-Container4.webp?v=1786519922", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/954702c7-NEW-8ft-Small-Cubic-Shipping-Container5.webp?v=1786519923", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e39f0317-NEW-8ft-Small-Cubic-Shipping-Container6.webp?v=1786519923", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/d9f26e29-NEW-8ft-Small-Cubic-Shipping-Container7.webp?v=1786519922", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/53990e5b-NEW-8ft-Small-Cubic-Shipping-Container8.webp?v=1786519923", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e4ea3a90-NEW-8ft-Small-Cubic-Shipping-Container9.webp?v=1786519924", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/bc8eaa4f-NEW-8ft-Small-Cubic-Shipping-Container10.webp?v=1786519924", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/47de5121-NEW-8ft-Small-Cubic-Shipping-Container-600x600-1.webp?v=1786519922", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/43f982e3-NEW-8ft-Small-Cubic-Shipping-Container2-600x600-1.webp?v=1786519923", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/c4d1ca74-NEW-8ft-Small-Cubic-Shipping-Container4-600x450-1.webp?v=1786519923", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/590d7662-NEW-8ft-Small-Cubic-Shipping-Container5-600x450-1.webp?v=1786519924", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/eeddd62c-NEW-8ft-Small-Cubic-Shipping-Container6-600x450-1.webp?v=1786519922", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/6d083a50-NEW-8ft-Small-Cubic-Shipping-Container7-600x600-1.webp?v=1786519923", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/f6981fc3-NEW-8ft-Small-Cubic-Shipping-Container8-600x600-1.webp?v=1786519922", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/3f20f4af-NEW-8ft-Small-Cubic-Shipping-Container9-600x600-1.webp?v=1786519923", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/738e361d-NEW-8ft-Small-Cubic-Shipping-Container10-600x600-1.webp?v=1786519923", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/da2e290d-NEW-8ft-Small-Cubic-Shipping-Container.webp?v=1786519923"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 90000, sku: "IW-STR-0379" },
@@ -7834,7 +7834,7 @@ export const products: Product[] = [
       "Dimensions": "10ft x 8ft",
       "Best for": "Climate-controlled field office; Hot-climate crew space; Secure site guardhouse; Rugged retail unit; Modified living quarters",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/bb2aed9b-White-10_E2_80_B2-container-modification-with-AC-1.jpg?v=1786519918", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/823b9477-White-10_E2_80_B2-container-modification-with-AC3.jpg?v=1786519919", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/aab83249-White-10_E2_80_B2-container-modification-with-AC5.jpg?v=1786519920", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/de064dd7-White-10_E2_80_B2-container-modification-with-AC2.jpg?v=1786519919", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/1eb7a958-White-10_E2_80_B2-container-modification-with-AC4.jpg?v=1786519919", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/c483888a-White-10_E2_80_B2-container-modification-with-AC-1-600x450-1.jpg?v=1786519924", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/b5b999cb-White-10_E2_80_B2-container-modification-with-AC3-600x600-1.jpg?v=1786519923", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/0dbbcf9b-White-10_E2_80_B2-container-modification-with-AC5-600x600-1.jpg?v=1786519923", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/73c38457-White-10_E2_80_B2-container-modification-with-AC2-600x600-1.jpg?v=1786519923", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/1bc9e3cc-White-10_E2_80_B2-container-modification-with-AC4-600x600-1.jpg?v=1786519923"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/823b9477-White-10_E2_80_B2-container-modification-with-AC3.jpg?v=1786519919", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/aab83249-White-10_E2_80_B2-container-modification-with-AC5.jpg?v=1786519920", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/de064dd7-White-10_E2_80_B2-container-modification-with-AC2.jpg?v=1786519919", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/1eb7a958-White-10_E2_80_B2-container-modification-with-AC4.jpg?v=1786519919", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/c483888a-White-10_E2_80_B2-container-modification-with-AC-1-600x450-1.jpg?v=1786519924", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/b5b999cb-White-10_E2_80_B2-container-modification-with-AC3-600x600-1.jpg?v=1786519923", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/0dbbcf9b-White-10_E2_80_B2-container-modification-with-AC5-600x600-1.jpg?v=1786519923", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/73c38457-White-10_E2_80_B2-container-modification-with-AC2-600x600-1.jpg?v=1786519923", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/1bc9e3cc-White-10_E2_80_B2-container-modification-with-AC4-600x600-1.jpg?v=1786519923", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/bb2aed9b-White-10_E2_80_B2-container-modification-with-AC-1.jpg?v=1786519918"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 190000, sku: "IW-STR-0380" },
@@ -7855,7 +7855,7 @@ export const products: Product[] = [
       "Dimensions": "20ft x 8ft",
       "Best for": "Heavy drum storage; Chemical and fuel containment; Spill-rated jobsite storage; Hazardous material lockup; Full-access liquid store",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/21a297c3-633-20ft-open-sided-bunded-doors-fully-open-960x640-2-600x400-1.jpg?v=1786519919", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/309e4765-628-8ft-open-mesh-floor-1-1-600x450-1.png?v=1786519919"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/309e4765-628-8ft-open-mesh-floor-1-1-600x450-1.png?v=1786519919", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/21a297c3-633-20ft-open-sided-bunded-doors-fully-open-960x640-2-600x400-1.jpg?v=1786519919"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 770000, sku: "IW-STR-0381" },
@@ -7897,7 +7897,7 @@ export const products: Product[] = [
       "Dimensions": "20ft x 8ft",
       "Best for": "Pass-through equipment loading; High-throughput jobsite storage; Long cargo handling; Rugged farm and yard storage; Secure tool lockup",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/29c43ca2-8-20ft-Tunnel-Container-final-960x640-2-600x400-1.jpg?v=1786519919", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/970cbeb2-8-20ft-Tunnel-Container-front-doors-open-final-960x640-1-600x400-1.jpg?v=1786519919", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/1e3ae984-8-20ft-Tunnel-Container-front1-final-960x640-2-600x400-1.jpg?v=1786519919"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/970cbeb2-8-20ft-Tunnel-Container-front-doors-open-final-960x640-1-600x400-1.jpg?v=1786519919", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/1e3ae984-8-20ft-Tunnel-Container-front1-final-960x640-2-600x400-1.jpg?v=1786519919", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/29c43ca2-8-20ft-Tunnel-Container-final-960x640-2-600x400-1.jpg?v=1786519919"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 250000, sku: "IW-STR-0383" },
@@ -7960,7 +7960,7 @@ export const products: Product[] = [
       "Dimensions": "20ft x 8ft",
       "Best for": "Crane top-loading; Overheight machinery; Bulk material handling; Heavy equipment transport; Secure covered storage",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/8c194fe2-349-20ft-used-open-top-external-960x640-2-600x400-1.jpg?v=1786519918", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/427fcf06-349-20ft-used-open-top-external-angle-960x640-3-600x400-1.jpg?v=1786519919"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/427fcf06-349-20ft-used-open-top-external-angle-960x640-3-600x400-1.jpg?v=1786519919", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/8c194fe2-349-20ft-used-open-top-external-960x640-2-600x400-1.jpg?v=1786519918"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 170000, sku: "IW-STR-0386" },
@@ -7981,7 +7981,7 @@ export const products: Product[] = [
       "Dimensions": "30ft x 8ft",
       "Best for": "Rugged bulk storage; Custom-length jobsite use; Heavy equipment lockup; Industrial yard storage; Long material handling",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/4ba00693-614-SAM_0065-final-960x640-1-600x400-1.jpg?v=1786519919", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e4762433-614-30ft-container-final-960x640-1-600x400-1.jpg?v=1786519918"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e4762433-614-30ft-container-final-960x640-1-600x400-1.jpg?v=1786519918", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/4ba00693-614-SAM_0065-final-960x640-1-600x400-1.jpg?v=1786519919"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 410000, sku: "IW-STR-0387" },
@@ -8002,7 +8002,7 @@ export const products: Product[] = [
       "Dimensions": "9.8ft x 13.8ft",
       "Best for": "Rugged modular office; Linked multi-bay complex; Durable site accommodation; Expandable operations base; Relocatable workspace",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/9247bdca-972-Linked-Flatpacks-Interior-960x640-1-600x400-1.jpg?v=1786519919", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/07ecfd5b-973AEC1-960x640-1-600x400-1.jpg?v=1786519919", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/d63179ba-975-Linked-FlatPack-Containers-Doors-Closed-960x640-1-600x400-1.jpg?v=1786519919"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/07ecfd5b-973AEC1-960x640-1-600x400-1.jpg?v=1786519919", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/d63179ba-975-Linked-FlatPack-Containers-Doors-Closed-960x640-1-600x400-1.jpg?v=1786519919", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/9247bdca-972-Linked-Flatpacks-Interior-960x640-1-600x400-1.jpg?v=1786519919"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 165000, sku: "IW-STR-0388" },
@@ -8044,7 +8044,7 @@ export const products: Product[] = [
       "Dimensions": "40ft x 8ft",
       "Best for": "High-volume side loading; Racked and palletized storage; Tall equipment storage; Jobsite bulk access; Warehouse and yard staging",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/5aac0045-714-40ft-High-Cube-FSA-Doors-Open-960x640-2-600x400-1.jpg?v=1786519918", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e5c1a7ec-714-FSA-High-Cube-960x640-2-600x400-1.jpg?v=1786519918", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/5c9fd547-714-40ft-High-Cube-FSA-End-Doors-Open-960x640-2-600x400-1.jpg?v=1786519919"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e5c1a7ec-714-FSA-High-Cube-960x640-2-600x400-1.jpg?v=1786519918", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/5c9fd547-714-40ft-High-Cube-FSA-End-Doors-Open-960x640-2-600x400-1.jpg?v=1786519919", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/5aac0045-714-40ft-High-Cube-FSA-Doors-Open-960x640-2-600x400-1.jpg?v=1786519918"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 960000, sku: "IW-STR-0390" },
@@ -8065,7 +8065,7 @@ export const products: Product[] = [
       "Dimensions": "8ft x 8ft",
       "Best for": "Heavy drum storage; Chemical and fuel containment; Compact hazmat lockup; Industrial site storage; Spill-rated material store",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/45d6aea5-131-8ft-raised-bunded-store-angle-doors-open-960x640-1-600x400-1.jpg?v=1786519935", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/73143dbc-131-8ft-raised-bunded-store-960x640-1-600x400-1-1.jpg?v=1786519935"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/73143dbc-131-8ft-raised-bunded-store-960x640-1-600x400-1-1.jpg?v=1786519935", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/45d6aea5-131-8ft-raised-bunded-store-angle-doors-open-960x640-1-600x400-1.jpg?v=1786519935"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 410000, sku: "IW-STR-0391" },
@@ -8086,7 +8086,7 @@ export const products: Product[] = [
       "Dimensions": "9.8ft x 13.8ft",
       "Best for": "Durable site office; Linked modular complex; Rugged accommodation; Fast-deploy workspace; Relocatable operations space",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/df818ba9-971-LI4-960x640-1-600x400-1.jpg?v=1786519918", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/06609993-972-Linked-Flatpacks-Interior-960x640-2-600x400-1.jpg?v=1786519918", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/3b924a3d-973AEC1-960x640-2-600x400-1.jpg?v=1786519919"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/06609993-972-Linked-Flatpacks-Interior-960x640-2-600x400-1.jpg?v=1786519918", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/3b924a3d-973AEC1-960x640-2-600x400-1.jpg?v=1786519919", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/df818ba9-971-LI4-960x640-1-600x400-1.jpg?v=1786519918"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 180000, sku: "IW-STR-0392" },
@@ -8170,7 +8170,7 @@ export const products: Product[] = [
       "Dimensions": "13.1ft x 13.8ft",
       "Best for": "Rugged modular office; Multi-bay linked building; Industrial workspace; Durable staff facility; Expandable operations base",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/80d9aaac-975-Linked-FlatPack-Containers-1-960x640-1-600x400-1-1.jpg?v=1786519934", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e3194be6-973AEC1-960x640-3-600x400-1-1.jpg?v=1786519934", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/dcb9ea2f-975-Linked-FlatPack-Containers-960x640-1-600x400-1-1.jpg?v=1786519934", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/5db62fc7-975-Linked-Flatpacks-Side-by-Si-960x640-1-600x400-1-1.jpg?v=1786519934"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e3194be6-973AEC1-960x640-3-600x400-1-1.jpg?v=1786519934", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/dcb9ea2f-975-Linked-FlatPack-Containers-960x640-1-600x400-1-1.jpg?v=1786519934", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/5db62fc7-975-Linked-Flatpacks-Side-by-Si-960x640-1-600x400-1-1.jpg?v=1786519934", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/80d9aaac-975-Linked-FlatPack-Containers-1-960x640-1-600x400-1-1.jpg?v=1786519934"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 205000, sku: "IW-STR-0396" },
@@ -8191,7 +8191,7 @@ export const products: Product[] = [
       "Dimensions": "40ft x 8ft",
       "Best for": "Bulk drum storage; Fuel and oil containment; High-volume hazmat storage; Industrial spill control; Rugged materials lockup",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e95c8593-137-40ft-raised-bunded-store-external-960x640-1-600x400-1.jpg?v=1786519936", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/d72caf40-137-40ft-raised-bunded-internal-600x450-1-1.png?v=1786519935", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/2ba09607-137-40ft-raised-bunded-close-up-960x640-1-600x400-1-1.jpg?v=1786519935"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/d72caf40-137-40ft-raised-bunded-internal-600x450-1-1.png?v=1786519935", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/2ba09607-137-40ft-raised-bunded-close-up-960x640-1-600x400-1-1.jpg?v=1786519935", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e95c8593-137-40ft-raised-bunded-store-external-960x640-1-600x400-1.jpg?v=1786519936"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 720000, sku: "IW-STR-0397" },
@@ -8275,7 +8275,7 @@ export const products: Product[] = [
       "Dimensions": "40ft x 8ft",
       "Best for": "Bulk cargo transport; High-volume site storage; Heavy equipment lockup; Industrial yard storage; Warehouse overflow",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/c64611bc-40ft-used-2.jpg?v=1786519934", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/fe0f72ee-40ft-used-4.jpg?v=1786519934", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/b4170e60-40ft-used-5.jpg?v=1786519936", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/cf0833f6-40ft-used-3.jpg?v=1786519935", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/cf3c24a1-40ft-used-1.jpg?v=1786519935"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/fe0f72ee-40ft-used-4.jpg?v=1786519934", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/b4170e60-40ft-used-5.jpg?v=1786519936", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/cf0833f6-40ft-used-3.jpg?v=1786519935", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/cf3c24a1-40ft-used-1.jpg?v=1786519935", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/c64611bc-40ft-used-2.jpg?v=1786519934"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 115000, sku: "IW-STR-0401" },
@@ -8296,7 +8296,7 @@ export const products: Product[] = [
       "Dimensions": "6ft x 6ft",
       "Best for": "Hardened security post; Site gatehouse; Entry checkpoint; Industrial yard monitoring; Event and facility staffing",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/1eb6a376-1005-6x6-S_hut-960x640-1.jpg?v=1786519931", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/f3a53353-1005-6x6-S_hut-inside-resized-960x640-1-600x400-1.jpg?v=1786519930"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/f3a53353-1005-6x6-S_hut-inside-resized-960x640-1-600x400-1.jpg?v=1786519930", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/1eb6a376-1005-6x6-S_hut-960x640-1.jpg?v=1786519931"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 270000, sku: "IW-STR-0402" },
@@ -8317,7 +8317,7 @@ export const products: Product[] = [
       "Dimensions": "9.8ft x 13.8ft",
       "Best for": "Durable site office; Linked modular complex; Rugged workspace; Fast-deploy facility; Relocatable operations space",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/808b1eef-971-Linked-FlatPack-Containers-1-960x640-1-600x400-1.jpg?v=1786519935", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/dda9ca9e-971-LI4-960x640-1-600x400-1-1.jpg?v=1786519935", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/6f8de260-972-Linked-Flatpacks-Interior-960x640-2-600x400-1-1.jpg?v=1786519934", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/595241a9-973AEC1-960x640-2-600x400-1-1.jpg?v=1786519934"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/dda9ca9e-971-LI4-960x640-1-600x400-1-1.jpg?v=1786519935", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/6f8de260-972-Linked-Flatpacks-Interior-960x640-2-600x400-1-1.jpg?v=1786519934", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/595241a9-973AEC1-960x640-2-600x400-1-1.jpg?v=1786519934", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/808b1eef-971-Linked-FlatPack-Containers-1-960x640-1-600x400-1.jpg?v=1786519935"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 180000, sku: "IW-STR-0403" },
@@ -8338,7 +8338,7 @@ export const products: Product[] = [
       "Dimensions": "9.8ft x 13.8ft",
       "Best for": "Rugged modular office; Multi-bay linked building; Durable workspace; Industrial facility space; Expandable operations base",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e76ec601-975-linked-flatpack-store-4m-960x640-1-600x400-1.jpg?v=1786519935", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/7311ea9c-972-Linked-Flatpacks-Interior-960x640-1-600x400-1-1.jpg?v=1786519935", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/14eb5d17-973AEC1-960x640-1-600x400-1-1.jpg?v=1786519934", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/3e1c7d3a-975-Linked-FlatPack-Containers-Doors-Closed-960x640-1-600x400-1-1.jpg?v=1786519934"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/7311ea9c-972-Linked-Flatpacks-Interior-960x640-1-600x400-1-1.jpg?v=1786519935", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/14eb5d17-973AEC1-960x640-1-600x400-1-1.jpg?v=1786519934", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/3e1c7d3a-975-Linked-FlatPack-Containers-Doors-Closed-960x640-1-600x400-1-1.jpg?v=1786519934", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e76ec601-975-linked-flatpack-store-4m-960x640-1-600x400-1.jpg?v=1786519935"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 165000, sku: "IW-STR-0404" },
@@ -8359,7 +8359,7 @@ export const products: Product[] = [
       "Dimensions": "30ft x 8ft",
       "Best for": "Heavy equipment protection; Long-term jobsite storage; Secure materials lockup; Industrial yard storage; Tight-footprint installations",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/b3514a4b-614-SAM_0064-final-1-960x640-1-600x400-1.jpg?v=1786519935", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/ca665dc8-614-SAM_0065-final-960x640-1-600x400-1-1.jpg?v=1786519934", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e9c7afae-614-30ft-container-final-960x640-1-600x400-1-1.jpg?v=1786519936"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/ca665dc8-614-SAM_0065-final-960x640-1-600x400-1-1.jpg?v=1786519934", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e9c7afae-614-30ft-container-final-960x640-1-600x400-1-1.jpg?v=1786519936", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/b3514a4b-614-SAM_0064-final-1-960x640-1-600x400-1.jpg?v=1786519935"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 410000, sku: "IW-STR-0405" },
@@ -8401,7 +8401,7 @@ export const products: Product[] = [
       "Dimensions": "20ft x 8ft",
       "Best for": "Crane-loaded heavy materials; Out-of-gauge cargo storage; Industrial project cargo; Tall equipment protection; Specialty freight handling",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/1d22aed7-shutterstock_341887904-960x640-2-600x400-1-1.jpg?v=1786519935", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/91d59d15-349-20ft-used-open-top-external-960x640-2-600x400-1-1.jpg?v=1786519935", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/d89f015a-349-20ft-used-open-top-external-angle-960x640-3-600x400-1-1.jpg?v=1786519935"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/91d59d15-349-20ft-used-open-top-external-960x640-2-600x400-1-1.jpg?v=1786519935", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/d89f015a-349-20ft-used-open-top-external-angle-960x640-3-600x400-1-1.jpg?v=1786519935", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/1d22aed7-shutterstock_341887904-960x640-2-600x400-1-1.jpg?v=1786519935"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 170000, sku: "IW-STR-0407" },
@@ -8422,7 +8422,7 @@ export const products: Product[] = [
       "Dimensions": "20ft x 8ft",
       "Best for": "Hazardous liquid containment; Fuel and drum storage; Industrial site storage; Regulated materials lockup; Heavy-duty outdoor storage",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/63c87a58-135-20ft-raised-bunded-store-960x640-1-600x400-1.jpg?v=1786519935", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/cc8c65b4-135-20ft-raised-bunded-end-960x640-1-600x400-1-1.jpg?v=1786519935"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/cc8c65b4-135-20ft-raised-bunded-end-960x640-1-600x400-1-1.jpg?v=1786519935", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/63c87a58-135-20ft-raised-bunded-store-960x640-1-600x400-1.jpg?v=1786519935"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 455000, sku: "IW-STR-0408" },
@@ -8443,7 +8443,7 @@ export const products: Product[] = [
       "Dimensions": "20ft x 8ft",
       "Best for": "Drive-through equipment loading; Long materials storage; Heavy jobsite storage; Secure two-sided access; Industrial yard storage",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/1d544e20-8-20ft-Tunnel-Container-doors-open-final-960x640-3-600x400-1.jpg?v=1786519935", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/624bc493-8-20ft-Tunnel-Container-final-960x640-2-600x400-1-1.jpg?v=1786519936", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/cdfc804b-8-20ft-Tunnel-Container-front-doors-open-final-960x640-1-600x400-1-1.jpg?v=1786519934", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/5a55bebb-8-20ft-Tunnel-Container-front1-final-960x640-2-600x400-1-1.jpg?v=1786519936"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/624bc493-8-20ft-Tunnel-Container-final-960x640-2-600x400-1-1.jpg?v=1786519936", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/cdfc804b-8-20ft-Tunnel-Container-front-doors-open-final-960x640-1-600x400-1-1.jpg?v=1786519934", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/5a55bebb-8-20ft-Tunnel-Container-front1-final-960x640-2-600x400-1-1.jpg?v=1786519936", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/1d544e20-8-20ft-Tunnel-Container-doors-open-final-960x640-3-600x400-1.jpg?v=1786519935"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 250000, sku: "IW-STR-0409" },
@@ -8485,7 +8485,7 @@ export const products: Product[] = [
       "Dimensions": "20ft x 8ft",
       "Best for": "IBC tote storage; Stacked industrial storage; Tall equipment protection; Heavy materials storage; Secure high-volume storage",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e59cefbf-713-20ft-high-cube-ibc-doors-open-angle-960x640-2-600x400-1.jpg?v=1786519935", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/9767e8dd-713-20ft-high-cube-doors-closed-960x640-3-600x400-1-1.jpg?v=1786519934", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/b764f3e6-713-20ft-high-cube-IBC-960x640-3-600x400-1-1.jpg?v=1786519935", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/07df9b61-713-20ft-high-cube-doors-open-ibc-side-960x640-4-600x400-1-1.jpg?v=1786519935"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/9767e8dd-713-20ft-high-cube-doors-closed-960x640-3-600x400-1-1.jpg?v=1786519934", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/b764f3e6-713-20ft-high-cube-IBC-960x640-3-600x400-1-1.jpg?v=1786519935", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/07df9b61-713-20ft-high-cube-doors-open-ibc-side-960x640-4-600x400-1-1.jpg?v=1786519935", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e59cefbf-713-20ft-high-cube-ibc-doors-open-angle-960x640-2-600x400-1.jpg?v=1786519935"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 350000, sku: "IW-STR-0411" },
@@ -8506,7 +8506,7 @@ export const products: Product[] = [
       "Dimensions": "20ft x 8ft",
       "Best for": "Heavy equipment protection; Long-term jobsite storage; Secure materials lockup; Industrial yard storage; Durable on-site storage",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/62357c59-620-sale-20ft-std-one-trip-ral5013-960x640-1-600x400-1.jpg?v=1786519934", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/1013a0b7-620-sale-20ft-std-one-trip-ral5013-open-960x640-1-600x400-1-1.jpg?v=1786519936", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/8d087a47-620-sale-20ft-std-one-trip-ral5013-front-960x640-1-600x400-1-1.jpg?v=1786519934", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/14701870-620-sale-20ft-std-one-trip-ral5013-front-open-960x640-1-600x400-1-1.jpg?v=1786519935"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/1013a0b7-620-sale-20ft-std-one-trip-ral5013-open-960x640-1-600x400-1-1.jpg?v=1786519936", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/8d087a47-620-sale-20ft-std-one-trip-ral5013-front-960x640-1-600x400-1-1.jpg?v=1786519934", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/14701870-620-sale-20ft-std-one-trip-ral5013-front-open-960x640-1-600x400-1-1.jpg?v=1786519935", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/62357c59-620-sale-20ft-std-one-trip-ral5013-960x640-1-600x400-1.jpg?v=1786519934"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 185000, sku: "IW-STR-0412" },
@@ -8527,7 +8527,7 @@ export const products: Product[] = [
       "Dimensions": "10ft x 8ft",
       "Best for": "Hazardous liquid containment; Fuel and drum storage; Compact industrial storage; Regulated materials lockup; Tight-footprint containment",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/8183168d-133-10ft-x-8ft-raised-bunded-store-doors-open-angle-960x640-1-600x400-1.jpg?v=1786519934", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/c7bbb376-133-10f-x-8ft-raised-bunded-doors-closed-angle-960x640-1-600x400-1-1.jpg?v=1786519934", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/2bafa425-133-10ft-x-8ft-raised-bunded-end-doors-closed-960x640-1-600x400-1-1.jpg?v=1786519935", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/adcedae2-133-10ft-x-8ft-raised-bunded-end-doors-open-960x640-1-600x400-1-1.jpg?v=1786519935"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/c7bbb376-133-10f-x-8ft-raised-bunded-doors-closed-angle-960x640-1-600x400-1-1.jpg?v=1786519934", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/2bafa425-133-10ft-x-8ft-raised-bunded-end-doors-closed-960x640-1-600x400-1-1.jpg?v=1786519935", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/adcedae2-133-10ft-x-8ft-raised-bunded-end-doors-open-960x640-1-600x400-1-1.jpg?v=1786519935", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/8183168d-133-10ft-x-8ft-raised-bunded-store-doors-open-angle-960x640-1-600x400-1.jpg?v=1786519934"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 520000, sku: "IW-STR-0413" },
@@ -8548,7 +8548,7 @@ export const products: Product[] = [
       "Dimensions": "20ft x 8ft",
       "Best for": "Full-length side loading; Heavy pallet storage; Jobsite tool organization; Fast equipment access; Industrial storage setups",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e7a5c194-10-Portable-Space-Day2-2.5.18-20ft-FSA-Side-Open-final-960x640-2-600x400-1.jpg?v=1786519935", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/922535cc-10-Portable-Space-Day2-2.5.18-20ft-FSA-Front-final-960x640-2-600x400-1-1.jpg?v=1786519934", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/bde3a600-10-Portable-Space-Day2-2.5.18-20ft-FSA-Front-Open-All-final-960x640-2-600x400-1-1.jpg?v=1786519935", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/f36ac12d-10-Portable-Space-Day2-2.5.18-20ft-FSA-Front-Open-final-960x640-2-600x400-1-1.jpg?v=1786519935"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/922535cc-10-Portable-Space-Day2-2.5.18-20ft-FSA-Front-final-960x640-2-600x400-1-1.jpg?v=1786519934", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/bde3a600-10-Portable-Space-Day2-2.5.18-20ft-FSA-Front-Open-All-final-960x640-2-600x400-1-1.jpg?v=1786519935", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/f36ac12d-10-Portable-Space-Day2-2.5.18-20ft-FSA-Front-Open-final-960x640-2-600x400-1-1.jpg?v=1786519935", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e7a5c194-10-Portable-Space-Day2-2.5.18-20ft-FSA-Side-Open-final-960x640-2-600x400-1.jpg?v=1786519935"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 330000, sku: "IW-STR-0414" },
@@ -8569,7 +8569,7 @@ export const products: Product[] = [
       "Dimensions": "20ft x 8ft",
       "Best for": "Hazardous materials containment; Drum and fuel storage; Heavy equipment protection; Industrial site storage; Secure regulated storage",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e8f86d1b-127-20ft-flat-floor-bunded-960x640-1-600x400-1.jpg?v=1786519935", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/313d146b-127-20ft-flat-floor-bunded-close-up-960x640-1-600x400-1-1.jpg?v=1786519935"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/313d146b-127-20ft-flat-floor-bunded-close-up-960x640-1-600x400-1-1.jpg?v=1786519935", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e8f86d1b-127-20ft-flat-floor-bunded-960x640-1-600x400-1.jpg?v=1786519935"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 565000, sku: "IW-STR-0415" },
@@ -8590,7 +8590,7 @@ export const products: Product[] = [
       "Dimensions": "20ft x 8ft",
       "Best for": "Heavy equipment protection; Long-term jobsite storage; Secure materials lockup; Container conversions; Industrial yard storage",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/c36f9eb3-1008-SALE-20FT-STD-ONE-TRIP-RAL-9003-960x640-1-600x400-1.jpg?v=1786519936", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/bdc3493f-1008-SALE-20FT-STD-ONE-TRIP-RAL-9003-open-960x640-1-600x400-1-1.jpg?v=1786519935", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/3917f6d3-1008-SALE-20FT-STD-ONE-TRIP-RAL-9003-front-960x640-1-600x400-1-1.jpg?v=1786519935", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/7c3ebcee-1008-SALE-20FT-STD-ONE-TRIP-RAL-9003-front-open-960x640-1-600x400-1-1.jpg?v=1786519935"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/bdc3493f-1008-SALE-20FT-STD-ONE-TRIP-RAL-9003-open-960x640-1-600x400-1-1.jpg?v=1786519935", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/3917f6d3-1008-SALE-20FT-STD-ONE-TRIP-RAL-9003-front-960x640-1-600x400-1-1.jpg?v=1786519935", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/7c3ebcee-1008-SALE-20FT-STD-ONE-TRIP-RAL-9003-front-open-960x640-1-600x400-1-1.jpg?v=1786519935", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/c36f9eb3-1008-SALE-20FT-STD-ONE-TRIP-RAL-9003-960x640-1-600x400-1.jpg?v=1786519936"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 190000, sku: "IW-STR-0416" },
@@ -8611,7 +8611,7 @@ export const products: Product[] = [
       "Dimensions": "10ft x 8ft",
       "Best for": "Hazardous liquid containment; Elevated drum storage; Compact industrial storage; Fuel storage; Spill-controlled containment",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/0ce85697-628-8ft-open-mesh-floor-3-600x450-1-1.png?v=1786519936", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/4d068bd7-628-8ft-Open-Mesh-Floor-Bunded-960x640-2-600x400-1-1.jpg?v=1786519934"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/4d068bd7-628-8ft-Open-Mesh-Floor-Bunded-960x640-2-600x400-1-1.jpg?v=1786519934", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/0ce85697-628-8ft-open-mesh-floor-3-600x450-1-1.png?v=1786519936"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 675000, sku: "IW-STR-0417" },
@@ -8632,7 +8632,7 @@ export const products: Product[] = [
       "Dimensions": "20ft x 8ft",
       "Best for": "Heavy side-load containment; Drum and fuel storage; Fast industrial access; Hazardous materials storage; Compliant jobsite storage",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/f1dc42de-633-20ft-open-sided-bunded-mesh-floor-960x640-3-600x400-1.jpg?v=1786519935", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/cae3d40d-633-20ft-open-sided-bunded-doors-fully-open-960x640-2-600x400-1-1.jpg?v=1786519935", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/0a542eb3-628-8ft-open-mesh-floor-1-1-600x450-1-1.png?v=1786519935"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/cae3d40d-633-20ft-open-sided-bunded-doors-fully-open-960x640-2-600x400-1-1.jpg?v=1786519935", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/0a542eb3-628-8ft-open-mesh-floor-1-1-600x450-1-1.png?v=1786519935", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/f1dc42de-633-20ft-open-sided-bunded-mesh-floor-960x640-3-600x400-1.jpg?v=1786519935"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 770000, sku: "IW-STR-0418" },
@@ -8653,7 +8653,7 @@ export const products: Product[] = [
       "Dimensions": "20ft x 8ft",
       "Best for": "Heavy-duty site office; Secure operations storage; Industrial facility projects; On-site crew workspace; Combined office and lockup",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/0bfcccee-32x10-Steel-Cabin-Inside-960x640-1-300x300-1-1.jpg?v=1786519935", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/4ddf6496-95-32x10-Steel-Cabin-Out-1-960x640-1-300x300-1.jpg?v=1786519935", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/f2addfca-880-6x4-S_hut-1-480x320-2-300x300-1.jpg?v=1786519935", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/91741d92-33-20ft-mobile-steel-office-960x640-1-300x300-1.jpg?v=1786519935"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/4ddf6496-95-32x10-Steel-Cabin-Out-1-960x640-1-300x300-1.jpg?v=1786519935", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/f2addfca-880-6x4-S_hut-1-480x320-2-300x300-1.jpg?v=1786519935", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/91741d92-33-20ft-mobile-steel-office-960x640-1-300x300-1.jpg?v=1786519935", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/0bfcccee-32x10-Steel-Cabin-Inside-960x640-1-300x300-1-1.jpg?v=1786519935"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 445000, sku: "IW-STR-0419" },
@@ -8695,7 +8695,7 @@ export const products: Product[] = [
       "Dimensions": "10ft x 8ft",
       "Best for": "Compact heavy-duty storage; Equipment protection; Tight-footprint jobsites; Secure materials lockup; Yard storage",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/cfa20c84-337-10ft-Cut-Down-Used-Container-End-Doors-960x640-1.jpg?v=1786519934", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/bc33ac7d-337-10ft-Cut-Down-Used-Container-Side-Profile-960x640-1.jpg?v=1786519934", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/b0143755-337-10ft-Cut-Down-Used-Doors-Open-960x640-1.jpg?v=1786519935", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e935aed2-337-10ft-Cut-Down-Used-End-Doors-Open-960x640-1.jpg?v=1786519935", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/14ee4ea8-337-10ft-Cut-Down-Used-Container-960x640-1.jpg?v=1786519935"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/bc33ac7d-337-10ft-Cut-Down-Used-Container-Side-Profile-960x640-1.jpg?v=1786519934", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/b0143755-337-10ft-Cut-Down-Used-Doors-Open-960x640-1.jpg?v=1786519935", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e935aed2-337-10ft-Cut-Down-Used-End-Doors-Open-960x640-1.jpg?v=1786519935", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/14ee4ea8-337-10ft-Cut-Down-Used-Container-960x640-1.jpg?v=1786519935", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/cfa20c84-337-10ft-Cut-Down-Used-Container-End-Doors-960x640-1.jpg?v=1786519934"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 115000, sku: "IW-STR-0421" },
@@ -8716,7 +8716,7 @@ export const products: Product[] = [
       "Dimensions": "13.1ft x 13.8ft",
       "Best for": "Expandable heavy-duty storage; Industrial facility projects; Secure operations support; Durable site workspace; Flat-pack site delivery",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/a983fae7-971-Linked-FlatPack-Containers-1-960x640-1-1-600x400-1.jpg?v=1786519931", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/a0b3d49e-973AEC1-960x640-2-1-600x400-1-1.jpg?v=1786519931", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/29c0bcd3-971-LI4-960x640-1-1-600x400-1-1.jpg?v=1786519931"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/a0b3d49e-973AEC1-960x640-2-1-600x400-1-1.jpg?v=1786519931", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/29c0bcd3-971-LI4-960x640-1-1-600x400-1-1.jpg?v=1786519931", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/a983fae7-971-Linked-FlatPack-Containers-1-960x640-1-1-600x400-1.jpg?v=1786519931"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 140000, sku: "IW-STR-0422" },
@@ -8737,7 +8737,7 @@ export const products: Product[] = [
       "Dimensions": "19.7ft x 6.9ft",
       "Best for": "Long materials storage; Industrial facility projects; Secure operations support; Durable site workspace; Flat-pack site delivery",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/a1e63917-972-Linked-Flatpacks-Door-Open-960x640-1-600x400-1.jpg?v=1786519930", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/a89550e8-972-Linked-Flatpacks-End-View-960x640-1-600x400-1-1.jpg?v=1786519930", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/fc495ea0-972-Linked-Flatpacks-Internal-End-960x640-1-600x400-1-1.jpg?v=1786519931", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/72e3d9e8-972-Linked-Flatpacks-Linking-Kit-960x640-1-600x400-1-1.jpg?v=1786519930"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/a89550e8-972-Linked-Flatpacks-End-View-960x640-1-600x400-1-1.jpg?v=1786519930", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/fc495ea0-972-Linked-Flatpacks-Internal-End-960x640-1-600x400-1-1.jpg?v=1786519931", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/72e3d9e8-972-Linked-Flatpacks-Linking-Kit-960x640-1-600x400-1-1.jpg?v=1786519930", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/a1e63917-972-Linked-Flatpacks-Door-Open-960x640-1-600x400-1.jpg?v=1786519930"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 170000, sku: "IW-STR-0423" },
@@ -8778,7 +8778,7 @@ export const products: Product[] = [
       "Dimensions": "19.7ft x 6.9ft",
       "Best for": "Long materials storage; Corrosion-resistant site storage; Industrial facility projects; Secure operations support; Flat-pack site delivery",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/db250abc-6m-end-linked-flat-pack-store-galv-960x640-1-600x400-1.jpg?v=1786519931", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/8dab891a-976-Linked-Flatpack-Exterior-v3-960x640-1-600x400-1-1.jpg?v=1786519930", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/71a33a15-976-Linked-Flatpacks-Internal-End-960x640-1-600x400-1-1.jpg?v=1786519931", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/bc0d92b7-976-Linked-Flatpacks-Linking-Kit-960x640-1-600x400-1-1.jpg?v=1786519930"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/8dab891a-976-Linked-Flatpack-Exterior-v3-960x640-1-600x400-1-1.jpg?v=1786519930", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/71a33a15-976-Linked-Flatpacks-Internal-End-960x640-1-600x400-1-1.jpg?v=1786519931", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/bc0d92b7-976-Linked-Flatpacks-Linking-Kit-960x640-1-600x400-1-1.jpg?v=1786519930", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/db250abc-6m-end-linked-flat-pack-store-galv-960x640-1-600x400-1.jpg?v=1786519931"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 160000, sku: "IW-STR-0425" },
@@ -8799,7 +8799,7 @@ export const products: Product[] = [
       "Dimensions": "26.2ft x 6.9ft",
       "Best for": "Extended materials storage; Industrial facility projects; Secure operations support; Durable site workspace; Flat-pack site delivery",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/56947802-972-Linked-Flatpacks-Exterior-960x640-2-600x400-1-1.jpg?v=1786519931", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/aa9bae1a-972-Linked-Flatpacks-Door-Open-960x640-2-600x400-1.jpg?v=1786519932", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e1bb6531-972-Linked-Flatpacks-Interior-960x640-3-600x400-1-1.jpg?v=1786519930", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/b4a63bb3-972-Linked-Flatpacks-Internal-End-960x640-1-600x400-1-1.jpg?v=1786519931"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/aa9bae1a-972-Linked-Flatpacks-Door-Open-960x640-2-600x400-1.jpg?v=1786519932", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e1bb6531-972-Linked-Flatpacks-Interior-960x640-3-600x400-1-1.jpg?v=1786519930", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/b4a63bb3-972-Linked-Flatpacks-Internal-End-960x640-1-600x400-1-1.jpg?v=1786519931", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/56947802-972-Linked-Flatpacks-Exterior-960x640-2-600x400-1-1.jpg?v=1786519931"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 240000, sku: "IW-STR-0426" },
@@ -8840,7 +8840,7 @@ export const products: Product[] = [
       "Dimensions": "20ft x 8ft",
       "Best for": "Tall equipment storage; Heavy materials storage; Industrial high-volume storage; Secure jobsite storage; Yard and depot storage",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/683051fc-TRS-cutdown-20-HC-modified-1.jpg?v=1786519931", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/a815ef53-Fabricated-20ft-Highcube-1.jpg?v=1786519931", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/9dea9365-new-20ft-hc-lowbridged.jpg?v=1786519931", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/24bc9e59-TRS-used-fabricated-20-HC-1.jpg?v=1786519931"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/a815ef53-Fabricated-20ft-Highcube-1.jpg?v=1786519931", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/9dea9365-new-20ft-hc-lowbridged.jpg?v=1786519931", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/24bc9e59-TRS-used-fabricated-20-HC-1.jpg?v=1786519931", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/683051fc-TRS-cutdown-20-HC-modified-1.jpg?v=1786519931"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 230000, sku: "IW-STR-0428" },
@@ -8861,7 +8861,7 @@ export const products: Product[] = [
       "Dimensions": "20ft x 8ft",
       "Best for": "Heavy cargo storage; Weathertight equipment protection; Industrial storage; Secure materials lockup; Yard and jobsite storage",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/ba8a75ce-TRS-new-20ft-3.jpg?v=1786519930", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/557e561d-TRS-new-20ft-2.jpg?v=1786519930", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/eab571a5-TRS-Grade-B.jpg?v=1786519930", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/69de4efd-TRS-Grade-A-interior-1.jpg?v=1786519931", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/40bedd5c-TRS-Grade-C.jpg?v=1786519931", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/69ba9177-TRS-Grade-D-wwt.jpg?v=1786519930"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/557e561d-TRS-new-20ft-2.jpg?v=1786519930", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/eab571a5-TRS-Grade-B.jpg?v=1786519930", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/69de4efd-TRS-Grade-A-interior-1.jpg?v=1786519931", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/40bedd5c-TRS-Grade-C.jpg?v=1786519931", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/69ba9177-TRS-Grade-D-wwt.jpg?v=1786519930", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/ba8a75ce-TRS-new-20ft-3.jpg?v=1786519930"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 230000, sku: "IW-STR-0429" },
@@ -8882,7 +8882,7 @@ export const products: Product[] = [
       "Dimensions": "20ft x 8ft",
       "Best for": "Drive-through equipment loading; Long materials storage; Heavy jobsite storage; Secure two-sided access; Industrial yard storage",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/c014337c-New-20-HC-DD-1.jpg?v=1786519930", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/73107206-20-new-DD.jpg?v=1786519931", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/7fef5cca-TRS-20-DD-Interior.jpg?v=1786519930", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/efdb0b49-New-DD-beige.jpg?v=1786519931", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e681afb1-TRS-Converted-DoubleDoor-1.jpg?v=1786519930", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/b030f390-TRS-fab-doors-opposite-swings-1.jpg?v=1786519930"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/73107206-20-new-DD.jpg?v=1786519931", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/7fef5cca-TRS-20-DD-Interior.jpg?v=1786519930", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/efdb0b49-New-DD-beige.jpg?v=1786519931", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e681afb1-TRS-Converted-DoubleDoor-1.jpg?v=1786519930", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/b030f390-TRS-fab-doors-opposite-swings-1.jpg?v=1786519930", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/c014337c-New-20-HC-DD-1.jpg?v=1786519930"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 230000, sku: "IW-STR-0430" },
@@ -8903,7 +8903,7 @@ export const products: Product[] = [
       "Dimensions": "20ft x 8ft",
       "Best for": "Heavy machinery transport; Industrial equipment hauling; Oversized project cargo; Space-saving fleet stacking; Out-of-gauge freight handling",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/6c355a73-TRS-20-Collapsible-flatrack.jpg?v=1786519932", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/66d8492b-Newer-vintage-racks.jpg?v=1786519930", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/9f9875b9-TRS-20-Fixed-end-flatrack.jpg?v=1786519932", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/146dfb64-TRS-stacked-20-racks.jpg?v=1786519931"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/66d8492b-Newer-vintage-racks.jpg?v=1786519930", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/9f9875b9-TRS-20-Fixed-end-flatrack.jpg?v=1786519932", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/146dfb64-TRS-stacked-20-racks.jpg?v=1786519931", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/6c355a73-TRS-20-Collapsible-flatrack.jpg?v=1786519932"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 35000, sku: "IW-STR-0431" },
@@ -8923,7 +8923,7 @@ export const products: Product[] = [
       "Condition": "Used – Like New, Very Clean",
       "Best for": "Dual-unit jobsite storage; Compact heavy-duty storage; Equipment protection; Multi-site deployment; Secure materials lockup",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/fddc1fd8-5__06175.jpg?v=1786519931", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e9a7a566-TRS-new-10ft-DuoCon-Interior.jpg?v=1786519931", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/691fa937-TRS-new-20ft-DuoCon.jpg?v=1786519931", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/6ab24d0d-4__19892.jpg?v=1786519931"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e9a7a566-TRS-new-10ft-DuoCon-Interior.jpg?v=1786519931", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/691fa937-TRS-new-20ft-DuoCon.jpg?v=1786519931", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/6ab24d0d-4__19892.jpg?v=1786519931", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/fddc1fd8-5__06175.jpg?v=1786519931"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 435000, sku: "IW-STR-0432" },
@@ -8944,7 +8944,7 @@ export const products: Product[] = [
       "Dimensions": "10ft x 8ft",
       "Best for": "Compact site office; On-site workshop; Industrial facility projects; Mobile crew workspace; Durable operations support",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/818323be-TRS-Office-Model-4-1.jpg?v=1786519932", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/2f8b5a0d-TRS-10ft-Office-model-2-interior-1.jpg?v=1786519931", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/7de4782f-10-Tool-Room-1.jpg?v=1786519932", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/4f4c8a05-TRS-10ft-Office-model-3-1.jpg?v=1786519932"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/2f8b5a0d-TRS-10ft-Office-model-2-interior-1.jpg?v=1786519931", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/7de4782f-10-Tool-Room-1.jpg?v=1786519932", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/4f4c8a05-TRS-10ft-Office-model-3-1.jpg?v=1786519932", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/818323be-TRS-Office-Model-4-1.jpg?v=1786519932"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 445000, sku: "IW-STR-0433" },
@@ -8965,7 +8965,7 @@ export const products: Product[] = [
       "Dimensions": "20ft x 8ft",
       "Best for": "Crane-loaded heavy materials; Out-of-gauge cargo storage; Weather-covered top loading; Industrial project cargo; Tall equipment protection",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/87a4f896-20-Used-opentop-1.jpg?v=1786519930", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/cd534894-20-opentop-interior-1.jpg?v=1786519930", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/979b3b0f-20-opentops-for-export.jpg?v=1786519931", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/93583094-New-20ft-canvas-opentop.jpg?v=1786519930"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/cd534894-20-opentop-interior-1.jpg?v=1786519930", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/979b3b0f-20-opentops-for-export.jpg?v=1786519931", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/93583094-New-20ft-canvas-opentop.jpg?v=1786519930", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/87a4f896-20-Used-opentop-1.jpg?v=1786519930"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 230000, sku: "IW-STR-0434" },
@@ -8986,7 +8986,7 @@ export const products: Product[] = [
       "Dimensions": "10ft x 8ft",
       "Best for": "Compact heavy-duty storage; Equipment protection; Tight-footprint jobsites; Secure materials lockup; Yard storage",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/1c611e41-10-used-vented.jpg?v=1786519931", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/128e0105-TRS-10ft-Fabricated.jpg?v=1786519930"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/128e0105-TRS-10ft-Fabricated.jpg?v=1786519930", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/1c611e41-10-used-vented.jpg?v=1786519931"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 135000, sku: "IW-STR-0435" },
@@ -9027,7 +9027,7 @@ export const products: Product[] = [
       "Dimensions": "45ft x 8ft",
       "Best for": "Large-scale equipment storage; Bulk materials storage; Industrial high-volume storage; Secure jobsite storage; Yard and depot storage",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/eb287ffd-45ft-New-Swing-Doors-1.jpg?v=1786519930", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/dbe9fb37-45ft-Used-interior-1-600x450-1.jpg?v=1786519931"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/dbe9fb37-45ft-Used-interior-1-600x450-1.jpg?v=1786519931", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/eb287ffd-45ft-New-Swing-Doors-1.jpg?v=1786519930"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 290000, sku: "IW-STR-0437" },
@@ -9048,7 +9048,7 @@ export const products: Product[] = [
       "Dimensions": "45ft x 8ft",
       "Best for": "Large-scale equipment storage; Bulk materials storage; Industrial storage; Secure jobsite storage; Yard and depot storage",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/1558e3ca-45ft-shipping-container-1.jpg?v=1786519931", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/63a0ec68-45ft-shipping-container-2-600x400-1.jpg?v=1786519931", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/75b429ae-45ft-shipping-container-3-600x400-1.jpg?v=1786519931", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/272b45e3-45ft-shipping-container-4-600x400-1.jpg?v=1786519930"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/63a0ec68-45ft-shipping-container-2-600x400-1.jpg?v=1786519931", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/75b429ae-45ft-shipping-container-3-600x400-1.jpg?v=1786519931", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/272b45e3-45ft-shipping-container-4-600x400-1.jpg?v=1786519930", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/1558e3ca-45ft-shipping-container-1.jpg?v=1786519931"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 370000, sku: "IW-STR-0438" },
@@ -9069,7 +9069,7 @@ export const products: Product[] = [
       "Dimensions": "45ft x 8ft",
       "Best for": "Large-scale equipment storage; Bulk materials storage; Industrial high-volume storage; Secure jobsite storage; Yard and depot storage",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/df2f75b1-s-l500-9-3.jpg?v=1786519931", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/65079262-s-l500-1-4.jpg?v=1786519931", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/8c928ddd-s-l500-27.jpg?v=1786519931", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/dfd78ec1-s-l500-2-4.jpg?v=1786519931"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/65079262-s-l500-1-4.jpg?v=1786519931", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/8c928ddd-s-l500-27.jpg?v=1786519931", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/dfd78ec1-s-l500-2-4.jpg?v=1786519931", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/df2f75b1-s-l500-9-3.jpg?v=1786519931"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 175000, sku: "IW-STR-0439" },
@@ -9090,7 +9090,7 @@ export const products: Product[] = [
       "Dimensions": "45ft x 8ft",
       "Best for": "Large-scale tall storage; Bulk equipment storage; Industrial high-volume storage; Secure jobsite storage; Yard and depot storage",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/380b2650-40-hc-dry-container-2.jpg?v=1786519930", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/730551eb-40-hc-dry-container-3-600x375-1.jpg?v=1786519931", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/dec5b812-40-hc-dry-container-4-600x375-1.jpg?v=1786519932"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/730551eb-40-hc-dry-container-3-600x375-1.jpg?v=1786519931", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/dec5b812-40-hc-dry-container-4-600x375-1.jpg?v=1786519932", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/380b2650-40-hc-dry-container-2.jpg?v=1786519930"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 495000, sku: "IW-STR-0440" },
@@ -9111,7 +9111,7 @@ export const products: Product[] = [
       "Dimensions": "45ft x 8ft",
       "Best for": "Large-scale equipment storage; Bulk materials storage; Industrial storage; Secure jobsite storage; Yard and depot storage",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/5cebd686-40rf-container.jpg?v=1786519931", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/99240962-40rf-reefer-container-1-600x329-1.jpg?v=1786519930"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/99240962-40rf-reefer-container-1-600x329-1.jpg?v=1786519930", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/5cebd686-40rf-container.jpg?v=1786519931"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 430000, sku: "IW-STR-0441" },
@@ -9132,7 +9132,7 @@ export const products: Product[] = [
       "Dimensions": "45ft x 8ft",
       "Best for": "Large-scale tall storage; Bulk equipment storage; Industrial high-volume storage; Secure jobsite storage; Yard and depot storage",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/f46cdc6e-45-Ft-Hc-Container-For-Sale-Used-Blue4_jpg.webp?v=1786519932", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/3e8ed49f-45-Ft-Hc-Container-For-Sale-Used-Blue2_jpg.webp?v=1786519930", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/c520d634-45-Ft-Hc-Container-For-Sale-Used-Blue1_jpg.webp?v=1786519932", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/79acf7ff-45-Ft-Hc-Container-For-Sale-Used-Blue3_jpg.webp?v=1786519930"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/3e8ed49f-45-Ft-Hc-Container-For-Sale-Used-Blue2_jpg.webp?v=1786519930", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/c520d634-45-Ft-Hc-Container-For-Sale-Used-Blue1_jpg.webp?v=1786519932", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/79acf7ff-45-Ft-Hc-Container-For-Sale-Used-Blue3_jpg.webp?v=1786519930", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/f46cdc6e-45-Ft-Hc-Container-For-Sale-Used-Blue4_jpg.webp?v=1786519932"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 255000, sku: "IW-STR-0442" },
@@ -9152,7 +9152,7 @@ export const products: Product[] = [
       "Condition": "Used – Like New, Very Clean",
       "Best for": "Heavy-duty site drying room; Crew welfare facilities; Industrial facility projects; Wet-weather gear drying; Durable staff welfare space",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/9fcdc895-91-32ft-Drying-Room-1-960x640-1.jpg?v=1786519939", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/d315cff3-1006-32ft-External-007-960x640-1.jpg?v=1786519939", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e0fa5f0d-1006-Special-Feature-Door-Closers-resized-960x640-1.jpg?v=1786519939"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/d315cff3-1006-32ft-External-007-960x640-1.jpg?v=1786519939", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e0fa5f0d-1006-Special-Feature-Door-Closers-resized-960x640-1.jpg?v=1786519939", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/9fcdc895-91-32ft-Drying-Room-1-960x640-1.jpg?v=1786519939"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 820000, sku: "IW-STR-0443" },
@@ -9192,7 +9192,7 @@ export const products: Product[] = [
       "Condition": "Used – Like New, Very Clean",
       "Best for": "Heavy-use crew canteen; Full kitchen and catering setup; Long-term welfare on major projects; Remote camp dining facility; Industrial and construction sites; Multi-shift staff break space",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/d41a092f-1010-Ecolink-Canteen-Cabin-960x640-1.jpg?v=1786519940", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/722ae9a1-1006-32ft-External-007-960x640-2.jpg?v=1786519938", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/7512c43d-1010-Ecolink-Canteen-Cabin-showing-kitchen-operation-960x640-1.jpg?v=1786519939", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/51bf614c-1010-Kitchen-in-a-32ft-ECOlink-cabin-960x640-1.jpg?v=1786519939"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/722ae9a1-1006-32ft-External-007-960x640-2.jpg?v=1786519938", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/7512c43d-1010-Ecolink-Canteen-Cabin-showing-kitchen-operation-960x640-1.jpg?v=1786519939", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/51bf614c-1010-Kitchen-in-a-32ft-ECOlink-cabin-960x640-1.jpg?v=1786519939", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/d41a092f-1010-Ecolink-Canteen-Cabin-960x640-1.jpg?v=1786519940"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 1135000, sku: "IW-STR-0445" },
@@ -9213,7 +9213,7 @@ export const products: Product[] = [
       "Dimensions": "16ft x 9ft",
       "Best for": "High-traffic jobsite restrooms; Heavy-use crew sanitation; Industrial and construction welfare; Remote site toilet block; Long-term facility restrooms; Relocatable sanitation across projects",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/4aedbed4-WhatsApp-Image-2020-03-27-at-08.34.16.jpg?v=1786519939", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/db10b276-WhatsApp-Image-2020-03-27-at-08.34.15.jpg?v=1786519939", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/845cd95d-WhatsApp-Image-2020-03-27-at-08.34.14.jpg?v=1786519940"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/db10b276-WhatsApp-Image-2020-03-27-at-08.34.15.jpg?v=1786519939", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/845cd95d-WhatsApp-Image-2020-03-27-at-08.34.14.jpg?v=1786519940", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/4aedbed4-WhatsApp-Image-2020-03-27-at-08.34.16.jpg?v=1786519939"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 645000, sku: "IW-STR-0446" },
@@ -9233,7 +9233,7 @@ export const products: Product[] = [
       "Condition": "Used – Like New, Very Clean",
       "Best for": "Effluent storage for site welfare; Heavy-use sanitation support; Long-term construction waste holding; Remote and off-grid facilities; Industrial site liquid storage; Relocatable waste capture between projects",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/d210f816-682-Portable-Space-16x9-tankJPEG-Quality-100-960x640-1.jpg?v=1786519938", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/0e582321-682-waste-tank-for-site-toilets-960x640-1.jpg?v=1786519938", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e9303edd-682-waste-tank-for-site-toilets-9-960x640-1.jpg?v=1786519939", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/920b4d7a-682-waste-tank-for-site-toilets-6-960x640-1.jpg?v=1786519939", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e8d02040-682-waste-tank-for-site-toilets-5-960x640-1.jpg?v=1786519939"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/0e582321-682-waste-tank-for-site-toilets-960x640-1.jpg?v=1786519938", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e9303edd-682-waste-tank-for-site-toilets-9-960x640-1.jpg?v=1786519939", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/920b4d7a-682-waste-tank-for-site-toilets-6-960x640-1.jpg?v=1786519939", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e8d02040-682-waste-tank-for-site-toilets-5-960x640-1.jpg?v=1786519939", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/d210f816-682-Portable-Space-16x9-tankJPEG-Quality-100-960x640-1.jpg?v=1786519938"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 215000, sku: "IW-STR-0447" },
@@ -9275,7 +9275,7 @@ export const products: Product[] = [
       "Dimensions": "24ft x 9ft",
       "Best for": "Secure heavy-equipment storage; Stackable jobsite storage; Long-term materials protection; Industrial and construction yards; Tool and inventory lockup; Weatherproof outdoor storage",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/436db8b4-117-24x9-Store-Closed-960x640-1.jpg?v=1786519938", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/c3b6ba0a-117-24x9-Store-Open-960x640-1.jpg?v=1786519938", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/80a4fa89-117-24x9-Store-front-Open-960x640-1.jpg?v=1786519940"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/c3b6ba0a-117-24x9-Store-Open-960x640-1.jpg?v=1786519938", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/80a4fa89-117-24x9-Store-front-Open-960x640-1.jpg?v=1786519940", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/436db8b4-117-24x9-Store-Closed-960x640-1.jpg?v=1786519938"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 335000, sku: "IW-STR-0449" },
@@ -9317,7 +9317,7 @@ export const products: Product[] = [
       "Dimensions": "24ft x 9ft",
       "Best for": "Secure office on exposed sites; Unattended jobsite workspace; High-risk site admin; Industrial and construction offices; Remote project management space; Relocatable secure office",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/270a9bb4-24x9_-960x640-1.jpg?v=1786519938", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/4337e1ce-24x9_Portable_Cabin_Meeting_Room-960x640-1.jpg?v=1786519939", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/4725fa39-24x9_Office-960x640-1.jpg?v=1786519939", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/4a5244e5-24x9_Meeting-Room-960x640-1.jpg?v=1786519940"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/4337e1ce-24x9_Portable_Cabin_Meeting_Room-960x640-1.jpg?v=1786519939", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/4725fa39-24x9_Office-960x640-1.jpg?v=1786519939", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/4a5244e5-24x9_Meeting-Room-960x640-1.jpg?v=1786519940", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/270a9bb4-24x9_-960x640-1.jpg?v=1786519938"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 575000, sku: "IW-STR-0451" },
@@ -9338,7 +9338,7 @@ export const products: Product[] = [
       "Dimensions": "24ft x 9ft",
       "Best for": "Secure heavy-use canteen; Break room on exposed sites; Crew welfare on open jobsites; Industrial and construction welfare; Remote camp dining; Relocatable secure canteen",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/233ea985-24x9_Canteen_PSL-960x640-1.jpg?v=1786519939", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/3d21fd69-WhatsApp-Image-2020-03-26-at-07.14.47.jpg?v=1786519938"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/3d21fd69-WhatsApp-Image-2020-03-26-at-07.14.47.jpg?v=1786519938", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/233ea985-24x9_Canteen_PSL-960x640-1.jpg?v=1786519939"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 560000, sku: "IW-STR-0452" },
@@ -9359,7 +9359,7 @@ export const products: Product[] = [
       "Dimensions": "12ft x 9ft",
       "Best for": "Compact jobsite restrooms; Heavy-use crew sanitation; Industrial and construction welfare; Remote site toilet block; Long-term facility restrooms; Relocatable sanitation",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/6a9b20a9-920-12x9-21-int-960x640-1.jpg?v=1786519938", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/c97b4991-705-24x10-Standard-Jack-Leg-door-open-960x640-1-300x300-1-1.jpg?v=1786519939", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/cb931be5-702-12x10-Standard-Jack-Leg-door-closed-960x640-1-300x300-1.jpg?v=1786519938", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/f5abaddd-706-20x10-Jackleg-Office-open-960x640-1-300x300-1.jpg?v=1786519939", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/91d1537a-703-10x10-Standard-Jack-Leg-door-closed-960x640-1-300x300-1.jpg?v=1786519938"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/c97b4991-705-24x10-Standard-Jack-Leg-door-open-960x640-1-300x300-1-1.jpg?v=1786519939", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/cb931be5-702-12x10-Standard-Jack-Leg-door-closed-960x640-1-300x300-1.jpg?v=1786519938", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/f5abaddd-706-20x10-Jackleg-Office-open-960x640-1-300x300-1.jpg?v=1786519939", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/91d1537a-703-10x10-Standard-Jack-Leg-door-closed-960x640-1-300x300-1.jpg?v=1786519938", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/6a9b20a9-920-12x9-21-int-960x640-1.jpg?v=1786519938"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 570000, sku: "IW-STR-0453" },
@@ -9380,7 +9380,7 @@ export const products: Product[] = [
       "Dimensions": "20ft x 8ft",
       "Best for": "Secure equipment storage; Stackable jobsite storage; Long-term materials protection; Industrial and construction yards; Tool and inventory lockup; Weatherproof outdoor storage",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/41439c96-69-20x8-OS-front-closed-960x640-1.jpg?v=1786519939", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e9a9dc56-69-20x8-OS-Closed-960x640-1.jpg?v=1786519938", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/fac770e0-117-24x9-Store-front-Open-960x640-1.jpg?v=1786519938"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e9a9dc56-69-20x8-OS-Closed-960x640-1.jpg?v=1786519938", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/fac770e0-117-24x9-Store-front-Open-960x640-1.jpg?v=1786519938", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/41439c96-69-20x8-OS-front-closed-960x640-1.jpg?v=1786519939"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 280000, sku: "IW-STR-0454" },
@@ -9422,7 +9422,7 @@ export const products: Product[] = [
       "Dimensions": "20ft x 8ft",
       "Best for": "Canteen and secure storage; Heavy-use crew break space; Kit and welfare in one unit; Industrial and construction sites; Remote camp dining and storage; Relocatable site facilities",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/f994c027-WhatsApp-Image-2020-03-25-at-08.40.59.jpg?v=1786519938", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/f5aeaa49-69-20x8-OS-front-open-960x640-1.jpg?v=1786519939", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/0115098a-69-20x8-OS-front-closed-960x640-1.jpg?v=1786519938", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/c110ae15-69-20x8-OS-Closed-960x640-1.jpg?v=1786519938"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/f5aeaa49-69-20x8-OS-front-open-960x640-1.jpg?v=1786519939", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/0115098a-69-20x8-OS-front-closed-960x640-1.jpg?v=1786519938", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/c110ae15-69-20x8-OS-Closed-960x640-1.jpg?v=1786519938", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/f994c027-WhatsApp-Image-2020-03-25-at-08.40.59.jpg?v=1786519938"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 520000, sku: "IW-STR-0456" },
@@ -9506,7 +9506,7 @@ export const products: Product[] = [
       "Dimensions": "20ft x 7ft",
       "Best for": "Mobile heavy-use canteen; Roving crew welfare; Utility and roadworks crews; Remote and shifting jobsites; Industrial and construction sites; Rapid-deploy break space",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/5d28948e-33-20ft-mobile-steel-office-960x640-1-1.jpg?v=1786519938", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/84906bd4-33-20ftx8ft_Steel_Mobile_Anti-Vandal_Office-960x640-1.jpg?v=1786519939", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/9cef198e-33-20ftx8ft_Steel_Mobile_Anti-Vandal_Office2-960x640-1-1.jpg?v=1786519938"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/84906bd4-33-20ftx8ft_Steel_Mobile_Anti-Vandal_Office-960x640-1.jpg?v=1786519939", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/9cef198e-33-20ftx8ft_Steel_Mobile_Anti-Vandal_Office2-960x640-1-1.jpg?v=1786519938", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/5d28948e-33-20ft-mobile-steel-office-960x640-1-1.jpg?v=1786519938"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 1230000, sku: "IW-STR-0460" },
@@ -9527,7 +9527,7 @@ export const products: Product[] = [
       "Dimensions": "20ft x 10ft",
       "Best for": "Wide site office; Project management HQ; Meetings and planning space; Uneven or sloping ground; Industrial and construction sites; Relocatable jackleg office",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/a96eb9d8-706-20x10-Jackleg-Office-open-960x640-1.jpg?v=1786519938", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/0e6baca1-706-20x10-Jackleg-Office-end-960x640-1.jpg?v=1786519938", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/b02a2e11-20x10-Jackleg-Office-inside-1-960x640-1.jpg?v=1786519938", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/f43d547e-706-20x10-Jackleg-detail-960x640-1.jpg?v=1786519939"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/0e6baca1-706-20x10-Jackleg-Office-end-960x640-1.jpg?v=1786519938", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/b02a2e11-20x10-Jackleg-Office-inside-1-960x640-1.jpg?v=1786519938", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/f43d547e-706-20x10-Jackleg-detail-960x640-1.jpg?v=1786519939", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/a96eb9d8-706-20x10-Jackleg-Office-open-960x640-1.jpg?v=1786519938"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 545000, sku: "IW-STR-0461" },
@@ -9547,7 +9547,7 @@ export const products: Product[] = [
       "Condition": "Used – Like New, Very Clean",
       "Best for": "Effluent storage for site welfare; Heavy-use sanitation support; Long-term construction waste holding; Remote and off-grid facilities; Industrial site liquid storage; Relocatable waste capture",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/2c456ec3-682-Portable-Space-16x9-tankJPEG-Quality-100-960x640-1-100x100-1.jpg?v=1786519938", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/b0e77580-682-waste-tank-for-site-toilets-6-960x640-1-100x100-1.jpg?v=1786519938", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/2fd74f1e-682-waste-tank-for-site-toilets-4-960x640-1-100x100-1.jpg?v=1786519939", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/a9b4e259-682-waste-tank-for-site-toilets-2-960x640-1-100x100-1.jpg?v=1786519939"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/b0e77580-682-waste-tank-for-site-toilets-6-960x640-1-100x100-1.jpg?v=1786519938", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/2fd74f1e-682-waste-tank-for-site-toilets-4-960x640-1-100x100-1.jpg?v=1786519939", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/a9b4e259-682-waste-tank-for-site-toilets-2-960x640-1-100x100-1.jpg?v=1786519939", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/2c456ec3-682-Portable-Space-16x9-tankJPEG-Quality-100-960x640-1-100x100-1.jpg?v=1786519938"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 165000, sku: "IW-STR-0462" },
@@ -9568,7 +9568,7 @@ export const products: Product[] = [
       "Dimensions": "7.5ft x 7.5ft",
       "Best for": "Compact security office; Gatehouse and entry control; Rapid-deploy workspace; Space-constrained jobsites; Industrial and construction sites; Relocatable flat-pack office",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/a54b016a-143-2m-Pack-Cabin-front-open-960x640-1.jpg?v=1786519939", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/865e05d1-143-Portables-Day2-2.5.18-2m-Pack-Cabin-detail3-960x640-1.jpg?v=1786519939", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/6e7a45d6-143-2m-Pack-Cabin-Copy-960x640-1.jpg?v=1786519939", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/d972f2a0-143-2m-Pack-Cabin-detail4-960x640-1.jpg?v=1786519939", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/0dabbde5-143-2m-Pack-Cabin-front-960x640-1.jpg?v=1786519939"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/865e05d1-143-Portables-Day2-2.5.18-2m-Pack-Cabin-detail3-960x640-1.jpg?v=1786519939", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/6e7a45d6-143-2m-Pack-Cabin-Copy-960x640-1.jpg?v=1786519939", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/d972f2a0-143-2m-Pack-Cabin-detail4-960x640-1.jpg?v=1786519939", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/0dabbde5-143-2m-Pack-Cabin-front-960x640-1.jpg?v=1786519939", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/a54b016a-143-2m-Pack-Cabin-front-open-960x640-1.jpg?v=1786519939"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 170000, sku: "IW-STR-0463" },
@@ -9673,7 +9673,7 @@ export const products: Product[] = [
       "Dimensions": "16ft x 10ft",
       "Best for": "Wide site office; Project management HQ; Meetings and planning space; Uneven or sloping ground; Industrial and construction sites; Relocatable jackleg office",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/263a0588-704-16x10-Standard-Jack-Leg-door-open-960x640-1.jpg?v=1786519939", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/4c4edb15-16x10-Standard-Jack-Leg-inside-960x640-1.jpg?v=1786519939"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/4c4edb15-16x10-Standard-Jack-Leg-inside-960x640-1.jpg?v=1786519939", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/263a0588-704-16x10-Standard-Jack-Leg-door-open-960x640-1.jpg?v=1786519939"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 470000, sku: "IW-STR-0468" },
@@ -9778,7 +9778,7 @@ export const products: Product[] = [
       "Dimensions": "12ft x 10ft",
       "Best for": "Weatherproof wide cabin; Office or welfare space; Uneven or exposed ground; Industrial and construction sites; Corrosion-prone environments; Relocatable jackleg cabin",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/46c9afc2-702-12x10-Standard-Jack-Leg-door-closed-960x640-1.jpg?v=1786519938", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/b67b1e77-702-12x10-Standard-Jack-Leg-door-open-960x640-1.jpg?v=1786519939", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/9d566553-12x10-Standard-Jack-Leg-Inside-1-960x640-1.jpg?v=1786519938"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/b67b1e77-702-12x10-Standard-Jack-Leg-door-open-960x640-1.jpg?v=1786519939", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/9d566553-12x10-Standard-Jack-Leg-Inside-1-960x640-1.jpg?v=1786519938", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/46c9afc2-702-12x10-Standard-Jack-Leg-door-closed-960x640-1.jpg?v=1786519938"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 385000, sku: "IW-STR-0473" },
@@ -9841,7 +9841,7 @@ export const products: Product[] = [
       "Dimensions": "20ft x 8ft",
       "Best for": "Heavy-duty side loading; Forklift-accessed storage; Retail and event conversions; Pallet and equipment storage; Industrial and construction sites; High-throughput storage",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/afd3241d-1001-Used-open-container-open-final-960x640-2-600x400-1.jpg?v=1786519938", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/caecf612-1001-Used-open-container-final-960x640-2-600x400-1-1.jpg?v=1786519938", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/ba913149-1001-Used-open-container-front-view-open-final-960x640-2-600x400-1-1.jpg?v=1786519938", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/b1ac74b5-1001-Used-open-container-sides-open-final-960x640-2-600x400-1-1.jpg?v=1786519939"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/caecf612-1001-Used-open-container-final-960x640-2-600x400-1-1.jpg?v=1786519938", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/ba913149-1001-Used-open-container-front-view-open-final-960x640-2-600x400-1-1.jpg?v=1786519938", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/b1ac74b5-1001-Used-open-container-sides-open-final-960x640-2-600x400-1-1.jpg?v=1786519939", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/afd3241d-1001-Used-open-container-open-final-960x640-2-600x400-1.jpg?v=1786519938"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 280000, sku: "IW-STR-0476" },
@@ -9862,7 +9862,7 @@ export const products: Product[] = [
       "Dimensions": "10ft x 10ft",
       "Best for": "Compact site office; Small welfare space; Uneven or sloping ground; Industrial and construction sites; Point-of-need workspace; Relocatable jackleg cabin",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e8d2517f-703-10x10-Standard-Jack-Leg-door-closed-960x640-1.jpg?v=1786519940", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/446cd868-10x10-Standard-Jack-Leg-inside1-960x640-1.jpg?v=1786519938", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e3848799-703-10x10-Standard-Jack-Leg-door-open-960x640-1.jpg?v=1786519939"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/446cd868-10x10-Standard-Jack-Leg-inside1-960x640-1.jpg?v=1786519938", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e3848799-703-10x10-Standard-Jack-Leg-door-open-960x640-1.jpg?v=1786519939", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e8d2517f-703-10x10-Standard-Jack-Leg-door-closed-960x640-1.jpg?v=1786519940"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 335000, sku: "IW-STR-0477" },
@@ -9883,7 +9883,7 @@ export const products: Product[] = [
       "Dimensions": "8ft x 5ft",
       "Best for": "Mains-fed jobsite toilets; Compact crew sanitation; Industrial and construction welfare; Property and grounds restrooms; Long-term facility toilets; Relocatable sanitation",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/5e0a706e-004-Double-Toilet-ral6007-back-960x640-1.jpg?v=1786519939", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/c1ee5de8-004-Double-Toilet-ral6007-detail8-960x640-1.jpg?v=1786519939", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/cae3fa28-004-Double-Toilet-ral6007-detail7-960x640-1.jpg?v=1786519939", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/3467f75b-004-Double-Toilet-ral6007-detail3-960x640-1.jpg?v=1786519939"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/c1ee5de8-004-Double-Toilet-ral6007-detail8-960x640-1.jpg?v=1786519939", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/cae3fa28-004-Double-Toilet-ral6007-detail7-960x640-1.jpg?v=1786519939", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/3467f75b-004-Double-Toilet-ral6007-detail3-960x640-1.jpg?v=1786519939", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/5e0a706e-004-Double-Toilet-ral6007-back-960x640-1.jpg?v=1786519939"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 210000, sku: "IW-STR-0478" },
@@ -9904,7 +9904,7 @@ export const products: Product[] = [
       "Dimensions": "8ft x 5ft",
       "Best for": "Mains-fed jobsite toilets; Compact crew sanitation; Industrial and construction welfare; Property and grounds restrooms; Long-term facility toilets; Relocatable sanitation",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/8b2fada1-005-Double-Toilet-ral6005-back-960x640-1.jpg?v=1786519939", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e16078b7-005-Double-Toilet-ral6005-detail1-960x640-1.jpg?v=1786519938", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/1966ac83-005-Double-Toilet-ral6005-detail2-960x640-1.jpg?v=1786519939", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/0a1afb4e-005-Double-Toilet-ral6005-detail4-960x640-1.jpg?v=1786519938"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e16078b7-005-Double-Toilet-ral6005-detail1-960x640-1.jpg?v=1786519938", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/1966ac83-005-Double-Toilet-ral6005-detail2-960x640-1.jpg?v=1786519939", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/0a1afb4e-005-Double-Toilet-ral6005-detail4-960x640-1.jpg?v=1786519938", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/8b2fada1-005-Double-Toilet-ral6005-back-960x640-1.jpg?v=1786519939"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 210000, sku: "IW-STR-0479" },
@@ -9924,7 +9924,7 @@ export const products: Product[] = [
       "Condition": "Used – Like New, Very Clean",
       "Best for": "Container cafe or restaurant; High-traffic event catering; Pop-up food venue; Retail and lot hospitality; Mobile commercial kitchen shell; Relocatable food business",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e798fb88-1200-cafe-container_7447-960x640-1-600x400-1.jpg?v=1786519938", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/08ab7a82-1200-cafe-container-conversion-interior_7429-rs-960x640-1-600x400-1-1.jpg?v=1786519938", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/4cb62e7f-1200-cafe-container-conversion_7454-960x640-1-600x400-1-1.jpg?v=1786519938", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/5a3cfc73-1200-cafe-container-conversion-interior_7426-rs-960x640-1-600x400-1-1.jpg?v=1786519938"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/08ab7a82-1200-cafe-container-conversion-interior_7429-rs-960x640-1-600x400-1-1.jpg?v=1786519938", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/4cb62e7f-1200-cafe-container-conversion_7454-960x640-1-600x400-1-1.jpg?v=1786519938", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/5a3cfc73-1200-cafe-container-conversion-interior_7426-rs-960x640-1-600x400-1-1.jpg?v=1786519938", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e798fb88-1200-cafe-container_7447-960x640-1-600x400-1.jpg?v=1786519938"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 585000, sku: "IW-STR-0480" },
@@ -9945,7 +9945,7 @@ export const products: Product[] = [
       "Dimensions": "9.8ft x 6.9ft",
       "Best for": "Compact secure storage; Tool and equipment lockup; Rapid-deploy site storage; Industrial and construction yards; Space-constrained sites; Relocatable flat-pack store",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/f7a3b0d6-251-3M-Green-Store-960x640-1-600x400-1-1.jpg?v=1786519938", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/84828cf9-251-3M-Green-Store-Pack-960x640-1-600x400-1-1.jpg?v=1786519938", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/6e793e06-251-3M-Green-Store-front-960x640-1-600x400-1-1.jpg?v=1786519939"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/84828cf9-251-3M-Green-Store-Pack-960x640-1-600x400-1-1.jpg?v=1786519938", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/6e793e06-251-3M-Green-Store-front-960x640-1-600x400-1-1.jpg?v=1786519939", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/f7a3b0d6-251-3M-Green-Store-960x640-1-600x400-1-1.jpg?v=1786519938"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 85000, sku: "IW-STR-0481" },
@@ -9966,7 +9966,7 @@ export const products: Product[] = [
       "Dimensions": "20ft x 8ft",
       "Best for": "Secure heavy-equipment storage; Weathertight materials protection; Long-term jobsite storage; Industrial and construction yards; Inventory and tool lockup; Shipping and freight use",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/a9a8517e-375-20ft-Container-Grade-A-End-Angle-960x640-2-600x400-1.jpg?v=1786519938", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/296a02de-375-20ft-Container-Grade-A-960x640-2-600x400-1-1.jpg?v=1786519939", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/44779d25-375-20ft-Container-Grade-A-End-View-960x640-2-600x400-1-1.jpg?v=1786519938", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/12a1f4a1-375-Grade-A-20ft-Angle-960x640-2-600x400-1-1.jpg?v=1786519939"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/296a02de-375-20ft-Container-Grade-A-960x640-2-600x400-1-1.jpg?v=1786519939", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/44779d25-375-20ft-Container-Grade-A-End-View-960x640-2-600x400-1-1.jpg?v=1786519938", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/12a1f4a1-375-Grade-A-20ft-Angle-960x640-2-600x400-1-1.jpg?v=1786519939", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/a9a8517e-375-20ft-Container-Grade-A-End-Angle-960x640-2-600x400-1.jpg?v=1786519938"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 165000, sku: "IW-STR-0482" },
@@ -9986,7 +9986,7 @@ export const products: Product[] = [
       "Condition": "Used – Like New, Very Clean",
       "Best for": "Security guard hut; Site gatehouse and control; Access-point booth; Ticket or sales kiosk; Industrial and construction sites; Rapid-deploy booth",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/1cc350bb-258-Flat-Pack-Canopy-RAL5013-1-960x640-1-600x400-1-1.jpg?v=1786519935", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/dd89541a-258-Flat-Pack-Canopy-RAL5013-7-960x640-1-600x400-1-1.jpg?v=1786519936", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/6b730d12-258-Flat-Pack-Canopy-RAL5013-10-960x640-1-600x400-1-1.jpg?v=1786519936"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/dd89541a-258-Flat-Pack-Canopy-RAL5013-7-960x640-1-600x400-1-1.jpg?v=1786519936", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/6b730d12-258-Flat-Pack-Canopy-RAL5013-10-960x640-1-600x400-1-1.jpg?v=1786519936", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/1cc350bb-258-Flat-Pack-Canopy-RAL5013-1-960x640-1-600x400-1-1.jpg?v=1786519935"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 125000, sku: "IW-STR-0483" },
@@ -10066,7 +10066,7 @@ export const products: Product[] = [
       "Condition": "Used – Like New, Very Clean",
       "Best for": "Continuous commercial cold storage; Industrial food processing; Frozen inventory holding; Cold chain backup capacity; Seasonal high-volume storage",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/8e1151b5-Refrigerated-containers-600x396-1.png?v=1786519935", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/c523dac1-refrigerated-40ft-shipping-container-600x745-1-1.jpg?v=1786519934"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/c523dac1-refrigerated-40ft-shipping-container-600x745-1-1.jpg?v=1786519934", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/8e1151b5-Refrigerated-containers-600x396-1.png?v=1786519935"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 700000, sku: "IW-STR-0487" },
@@ -10086,7 +10086,7 @@ export const products: Product[] = [
       "Condition": "Used – Like New, Very Clean",
       "Best for": "Jobsite tool security; Compact equipment storage; Contractor gear lockup; Tight-access placements; Weatherproof material storage",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/9ce7ec05-636-Portable-Space-Day2-2.5.18-8ft-Onetrip-final-960x640-1-600x400-1.jpg?v=1786519935", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e83867ed-636-Portable-Space-Day2-2.5.18-8ft-Onetrip-Front-Open-final-960x640-1-600x400-1-1.jpg?v=1786519935", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/9607a7df-636-Portable-Space-Day2-2.5.18-8ft-Onetrip-Front-final-960x640-1-600x400-1-1.jpg?v=1786519935"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e83867ed-636-Portable-Space-Day2-2.5.18-8ft-Onetrip-Front-Open-final-960x640-1-600x400-1-1.jpg?v=1786519935", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/9607a7df-636-Portable-Space-Day2-2.5.18-8ft-Onetrip-Front-final-960x640-1-600x400-1-1.jpg?v=1786519935", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/9ce7ec05-636-Portable-Space-Day2-2.5.18-8ft-Onetrip-final-960x640-1-600x400-1.jpg?v=1786519935"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 130000, sku: "IW-STR-0488" },
@@ -10107,7 +10107,7 @@ export const products: Product[] = [
       "Dimensions": "10ft x 8ft",
       "Best for": "Bunded drum storage; Chemical containment; Fuel and oil holding; Environmental compliance storage; Industrial site liquid storage",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/ac96be75-125-07102008526-final-960x640-1-600x400-1-1.jpg?v=1786519934", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/aa38d2ef-125-07102008530-final-960x640-1-600x400-1-1.jpg?v=1786519935", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e3da1b74-125-07102008527-final-960x640-1-600x400-1-2.jpg?v=1786519935", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/90a7556c-125-07102008528-final-960x640-1.jpg?v=1786519935"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/aa38d2ef-125-07102008530-final-960x640-1-600x400-1-1.jpg?v=1786519935", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e3da1b74-125-07102008527-final-960x640-1-600x400-1-2.jpg?v=1786519935", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/90a7556c-125-07102008528-final-960x640-1.jpg?v=1786519935", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/ac96be75-125-07102008526-final-960x640-1-600x400-1-1.jpg?v=1786519934"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 540000, sku: "IW-STR-0489" },
@@ -10128,7 +10128,7 @@ export const products: Product[] = [
       "Dimensions": "10ft x 8ft",
       "Best for": "Jobsite tool lockup; Compact equipment storage; Contractor material security; Tight-access placements; Weatherproof storage",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/ebe7eacf-337-10ft-Cut-Down-Used-Container-960x640-2.jpg?v=1786519935", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/76c672f9-337-10ft-Cut-Down-Used-Doors-Open-960x640-2-600x400-1-1.jpg?v=1786519935", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/3ef2c1f2-337-10ft-Cut-Down-Used-Container-End-Doors-960x640-2-600x400-1-1.jpg?v=1786519934"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/76c672f9-337-10ft-Cut-Down-Used-Doors-Open-960x640-2-600x400-1-1.jpg?v=1786519935", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/3ef2c1f2-337-10ft-Cut-Down-Used-Container-End-Doors-960x640-2-600x400-1-1.jpg?v=1786519934", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/ebe7eacf-337-10ft-Cut-Down-Used-Container-960x640-2.jpg?v=1786519935"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 175000, sku: "IW-STR-0490" },
@@ -10148,7 +10148,7 @@ export const products: Product[] = [
       "Condition": "Used – Like New, Very Clean",
       "Best for": "Load-rated container shelving; Heavy parts storage; Jobsite container organization; Tool and material staging; Depot inventory layout",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/ca357c40-1065-2-Tier-Racking-End-Container-960x640-1-600x400-1.jpg?v=1786519934", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/16bbfd91-1065-2-Tier-Racking-End-of-40ft-Container-960x640-1-600x400-1-1.jpg?v=1786519934"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/16bbfd91-1065-2-Tier-Racking-End-of-40ft-Container-960x640-1-600x400-1-1.jpg?v=1786519934", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/ca357c40-1065-2-Tier-Racking-End-Container-960x640-1-600x400-1.jpg?v=1786519934"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 25000, sku: "IW-STR-0491" },
@@ -10168,7 +10168,7 @@ export const products: Product[] = [
       "Condition": "Used – Like New, Very Clean",
       "Best for": "Load-rated single-bay shelving; Heavy tool storage; Jobsite container organization; Material staging; Depot storage layout",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/343418e0-1050-2-Tier-Racking-for-10ft-960x640-1-600x400-1.jpg?v=1786519934", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/d1391495-1050-2-Tier-Racking-Single-Bay-960x640-1-600x400-1-1.jpg?v=1786519934", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/3cdffd6a-1050-2-Tier-Racking-for-10ft-Both-Sides-960x640-1-600x400-1-1.jpg?v=1786519934"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/d1391495-1050-2-Tier-Racking-Single-Bay-960x640-1-600x400-1-1.jpg?v=1786519934", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/3cdffd6a-1050-2-Tier-Racking-for-10ft-Both-Sides-960x640-1-600x400-1-1.jpg?v=1786519934", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/343418e0-1050-2-Tier-Racking-for-10ft-960x640-1-600x400-1.jpg?v=1786519934"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 25000, sku: "IW-STR-0492" },
@@ -10188,7 +10188,7 @@ export const products: Product[] = [
       "Condition": "Used – Like New, Very Clean",
       "Best for": "Heavy-duty covered bays; Equipment protection; Industrial workspace cover; Jobsite shelter; Yard operations",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/f12f83f8-shipping-container-shelters-002.jpg?v=1786519947", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/f9884779-shipping-container-shelters-010-1.webp?v=1786519946", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/edb97753-shipping-container-shelters-006-1.webp?v=1786519947", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/532411a7-shipping-container-shelters-012-1.webp?v=1786519946", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/f47d1631-shipping-container-shelters-001-1.webp?v=1786519946", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/3328dcf4-shipping-container-shelters-003.webp?v=1786519946"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/f9884779-shipping-container-shelters-010-1.webp?v=1786519946", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/edb97753-shipping-container-shelters-006-1.webp?v=1786519947", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/532411a7-shipping-container-shelters-012-1.webp?v=1786519946", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/f47d1631-shipping-container-shelters-001-1.webp?v=1786519946", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/3328dcf4-shipping-container-shelters-003.webp?v=1786519946", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/f12f83f8-shipping-container-shelters-002.jpg?v=1786519947"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 145000, sku: "IW-STR-0493" },
@@ -10209,7 +10209,7 @@ export const products: Product[] = [
       "Dimensions": "40ft x 8ft",
       "Best for": "High-cube bulk storage; Pass-through loading of long loads; Heavy equipment storage; Jobsite material lockup; Industrial and depot use",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/94e36804-Double-Door-Container-40ft-2.jpg?v=1786519943", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/954ce22e-Double-Door-Container-40ft-1.jpg?v=1786519944", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/f1e28f8f-Double-Door-Container-40ft-2-1.jpg?v=1786519944", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/3423ba25-Double-Door-Container-40ft-3.jpg?v=1786519943", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/939b5956-Double-Door-Container-40ft-5.jpg?v=1786519943", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/4aa48012-Double-Door-Container-40ft.jpg?v=1786519943", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/2d19d17f-Double-Door-Container-40ft-4.jpg?v=1786519944"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/954ce22e-Double-Door-Container-40ft-1.jpg?v=1786519944", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/f1e28f8f-Double-Door-Container-40ft-2-1.jpg?v=1786519944", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/3423ba25-Double-Door-Container-40ft-3.jpg?v=1786519943", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/939b5956-Double-Door-Container-40ft-5.jpg?v=1786519943", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/4aa48012-Double-Door-Container-40ft.jpg?v=1786519943", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/2d19d17f-Double-Door-Container-40ft-4.jpg?v=1786519944", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/94e36804-Double-Door-Container-40ft-2.jpg?v=1786519943"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 280000, sku: "IW-STR-0494" },
@@ -10229,7 +10229,7 @@ export const products: Product[] = [
       "Condition": "Used – Like New, Very Clean",
       "Best for": "Rugged multi-container builds; Joining containers end to end; Weather-tight structure assembly; Expanded jobsite workspace; Industrial storage layouts",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/2af915bb-hqdefault-2.webp?v=1786519946", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/dbfaf0c8-port-joining-kits-38.jpg?v=1786519946", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/bba12728-port-joining-kits-37.webp?v=1786519946", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/2a7c9a12-port-shipping-joining-kits-0011.webp?v=1786519947", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/ae9ef8e2-port-joining-kits-36-1.jpg?v=1786519946", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/0339c428-port-joining-kits-36.jpg?v=1786519946", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/0302040d-port-shipping-joining-kits-002.webp?v=1786519946", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/addefeb4-port-shipping-joining-kits-003.webp?v=1786519946", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e8358acb-port-joining-kits-31.webp?v=1786519946", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/3ab3d004-port-joining-kits-32.jpg?v=1786519946", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/23c9f8e6-port-joining-kits-34.webp?v=1786519946", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/1349ed95-port-joining-kits-35.webp?v=1786519946"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/dbfaf0c8-port-joining-kits-38.jpg?v=1786519946", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/bba12728-port-joining-kits-37.webp?v=1786519946", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/2a7c9a12-port-shipping-joining-kits-0011.webp?v=1786519947", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/ae9ef8e2-port-joining-kits-36-1.jpg?v=1786519946", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/0339c428-port-joining-kits-36.jpg?v=1786519946", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/0302040d-port-shipping-joining-kits-002.webp?v=1786519946", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/addefeb4-port-shipping-joining-kits-003.webp?v=1786519946", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e8358acb-port-joining-kits-31.webp?v=1786519946", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/3ab3d004-port-joining-kits-32.jpg?v=1786519946", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/23c9f8e6-port-joining-kits-34.webp?v=1786519946", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/1349ed95-port-joining-kits-35.webp?v=1786519946", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/2af915bb-hqdefault-2.webp?v=1786519946"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 170000, sku: "IW-STR-0495" },
@@ -10290,7 +10290,7 @@ export const products: Product[] = [
       "Condition": "Used – Like New, Very Clean",
       "Best for": "Load-rated three-tier shelving; Heavy tool and parts storage; Jobsite container organization; Material staging; Depot storage layout",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/18bb1986-1053-3-Tier-Racking-for-10ft-960x640-1-600x400-1.jpg?v=1786519942", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/0cca6e6a-1050-2-Tier-Racking-for-10ft-Both-Sides-960x640-2-600x400-1-1.jpg?v=1786519942"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/0cca6e6a-1050-2-Tier-Racking-for-10ft-Both-Sides-960x640-2-600x400-1-1.jpg?v=1786519942", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/18bb1986-1053-3-Tier-Racking-for-10ft-960x640-1-600x400-1.jpg?v=1786519942"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 35000, sku: "IW-STR-0498" },
@@ -10310,7 +10310,7 @@ export const products: Product[] = [
       "Condition": "Used – Like New, Very Clean",
       "Best for": "Crane-loaded heavy cargo; Oversized material storage; Industrial project use; Top-access specialty loads; Construction site staging",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/04bd8c1f-20-HC-Open-Top-Container-6.jpg?v=1786519943", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/dec4d75a-20-HC-Open-Top-Container-1.jpg?v=1786519944", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/8684265b-20-HC-Open-Top-Container-2.jpg?v=1786519943", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/b4fde36c-20-HC-Open-Top-Container-3.jpg?v=1786519943", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/99d44ec3-20-HC-Open-Top-Container-4.jpg?v=1786519942", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e0067f61-20-HC-Open-Top-Container-5.jpg?v=1786519943"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/dec4d75a-20-HC-Open-Top-Container-1.jpg?v=1786519944", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/8684265b-20-HC-Open-Top-Container-2.jpg?v=1786519943", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/b4fde36c-20-HC-Open-Top-Container-3.jpg?v=1786519943", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/99d44ec3-20-HC-Open-Top-Container-4.jpg?v=1786519942", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e0067f61-20-HC-Open-Top-Container-5.jpg?v=1786519943", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/04bd8c1f-20-HC-Open-Top-Container-6.jpg?v=1786519943"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 210000, sku: "IW-STR-0499" },
@@ -10351,7 +10351,7 @@ export const products: Product[] = [
       "Dimensions": "20ft x 8ft",
       "Best for": "IBC tote storage; Bulk liquid container lockup; High-cube industrial storage; Jobsite material security; Yard and depot use",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/8b6e01da-1-1-600x357-1.jpg?v=1786519942", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/edfc54e5-1-1.jpg?v=1786519943", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/99844976-3-1-300x300-1.jpg?v=1786519942", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/b2456feb-3-1-600x357-1.jpg?v=1786519943", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/de086a4b-FB_IMG_1633620604130.jpg?v=1786519942", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/87d6e3d3-FB_IMG_1634848776717.jpg?v=1786519943"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/edfc54e5-1-1.jpg?v=1786519943", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/99844976-3-1-300x300-1.jpg?v=1786519942", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/b2456feb-3-1-600x357-1.jpg?v=1786519943", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/de086a4b-FB_IMG_1633620604130.jpg?v=1786519942", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/87d6e3d3-FB_IMG_1634848776717.jpg?v=1786519943", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/8b6e01da-1-1-600x357-1.jpg?v=1786519942"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 200000, sku: "IW-STR-0501" },
@@ -10372,7 +10372,7 @@ export const products: Product[] = [
       "Dimensions": "21.3ft x 15.1ft",
       "Best for": "Durable site office; Heavy-use workspace; Construction and facility projects; On-site operations base; Temporary staff accommodation",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/fa1b1915-WhatsApp-Image-2023-01-30-at-10.48.47-PM.jpg?v=1786519942", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/f0c1ba21-987-side-link-flatpack-office-inside1.jpg?v=1786519944", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/cebde1c8-WhatsApp-Image-2023-01-30-at-10.50.50-PM.jpg?v=1786519944"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/f0c1ba21-987-side-link-flatpack-office-inside1.jpg?v=1786519944", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/cebde1c8-WhatsApp-Image-2023-01-30-at-10.50.50-PM.jpg?v=1786519944", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/fa1b1915-WhatsApp-Image-2023-01-30-at-10.48.47-PM.jpg?v=1786519942"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 1210000, sku: "IW-STR-0502" },
@@ -10393,7 +10393,7 @@ export const products: Product[] = [
       "Dimensions": "40ft x 8ft",
       "Best for": "Continuous deep-freeze storage; Industrial frozen processing; Ultra-low temperature holding; Cold chain backup; High-volume freezer capacity",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/a3a882e0-fe95417d45ec60c3e3d1ad9f4ebc2f91.40ft-super-freezer-container_1.webp?v=1786519943", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/c8081d32-40ft-super-freezer-container_2.webp?v=1786519943", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/618be736-40ft-super-freezer-container_1-1-600x337-1.webp?v=1786519942", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/ce3f4065-40ft-super-freezer-container_0-600x337-1.webp?v=1786519943"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/c8081d32-40ft-super-freezer-container_2.webp?v=1786519943", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/618be736-40ft-super-freezer-container_1-1-600x337-1.webp?v=1786519942", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/ce3f4065-40ft-super-freezer-container_0-600x337-1.webp?v=1786519943", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/a3a882e0-fe95417d45ec60c3e3d1ad9f4ebc2f91.40ft-super-freezer-container_1.webp?v=1786519943"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 705000, sku: "IW-STR-0503" },
@@ -10414,7 +10414,7 @@ export const products: Product[] = [
       "Dimensions": "20ft x 8ft",
       "Best for": "Industrial blast freezing; Rapid product chilling; Frozen inventory holding; Cold chain backup; High-volume commercial cold storage",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/8885a377-2c850f6a445a5e21f8ddfd764f818ba8.20ft-blast-freezer-container_0-1-1.webp?v=1786519942", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/6b3d229e-fe95417d45ec60c3e3d1ad9f4ebc2f91.20ft-blast-freezer-container_0-1-1.webp?v=1786519944", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/07bf8eee-2c850f6a445a5e21f8ddfd764f818ba8.20ft-blast-freezer-container_2-2-1.webp?v=1786519942", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/14464dea-2c850f6a445a5e21f8ddfd764f818ba8.20ft-blast-freezer-container_2-2-300x300-1-1.webp?v=1786519943"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/6b3d229e-fe95417d45ec60c3e3d1ad9f4ebc2f91.20ft-blast-freezer-container_0-1-1.webp?v=1786519944", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/07bf8eee-2c850f6a445a5e21f8ddfd764f818ba8.20ft-blast-freezer-container_2-2-1.webp?v=1786519942", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/14464dea-2c850f6a445a5e21f8ddfd764f818ba8.20ft-blast-freezer-container_2-2-300x300-1-1.webp?v=1786519943", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/8885a377-2c850f6a445a5e21f8ddfd764f818ba8.20ft-blast-freezer-container_0-1-1.webp?v=1786519942"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 460000, sku: "IW-STR-0504" },
@@ -10435,7 +10435,7 @@ export const products: Product[] = [
       "Dimensions": "24ft x 10ft",
       "Best for": "Durable site office; Crew welfare space; Construction and facility projects; On-site operations base; Temporary workforce accommodation",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/6bb6f615-705-24x10-Standard-Jack-Leg-door-open-960x640-1.jpg?v=1786519943", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/c56ad724-24x10-Standard-Jack-Leg-inside1-960x640-1.jpg?v=1786519942", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/fb27ad5a-24x10-Standard-Jack-Leg-inside3-960x640-2.jpg?v=1786519942", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/941c8248-24x10-Standard-Jack-Leg-inside2-960x640-1.jpg?v=1786519943"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/c56ad724-24x10-Standard-Jack-Leg-inside1-960x640-1.jpg?v=1786519942", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/fb27ad5a-24x10-Standard-Jack-Leg-inside3-960x640-2.jpg?v=1786519942", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/941c8248-24x10-Standard-Jack-Leg-inside2-960x640-1.jpg?v=1786519943", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/6bb6f615-705-24x10-Standard-Jack-Leg-door-open-960x640-1.jpg?v=1786519943"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 590000, sku: "IW-STR-0505" },
@@ -10456,7 +10456,7 @@ export const products: Product[] = [
       "Dimensions": "20ft x 7ft",
       "Best for": "High-security site office; Anti-vandal workspace; Exposed-site operations base; Construction and facility projects; Secure equipment room",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/f997bb6d-33-20ft-mobile-steel-office-960x640-1-1-1.jpg?v=1786519943", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/a8e5f1d1-33-20ftx8ft_Steel_Mobile_Anti-Vandal_Office2-960x640-1-1-1.jpg?v=1786519942", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/5e8cf3d3-33-20ftx8ft_Steel_Mobile_Anti-Vandal_Office-960x640-1-1.jpg?v=1786519943"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/a8e5f1d1-33-20ftx8ft_Steel_Mobile_Anti-Vandal_Office2-960x640-1-1-1.jpg?v=1786519942", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/5e8cf3d3-33-20ftx8ft_Steel_Mobile_Anti-Vandal_Office-960x640-1-1.jpg?v=1786519943", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/f997bb6d-33-20ft-mobile-steel-office-960x640-1-1-1.jpg?v=1786519943"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 1210000, sku: "IW-STR-0506" },
@@ -10496,7 +10496,7 @@ export const products: Product[] = [
       "Condition": "Used – Like New, Very Clean",
       "Best for": "Double toilet waste holding; High-traffic site sanitation; Facility utility support; Commercial site operations; Service area planning",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/c50f8762-650-Double-Waste-Tank-960x640-1.jpg?v=1786519944", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/471132b1-WhatsApp-Image-2020-03-27-at-07.48.491.jpg?v=1786519942", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/3d96406f-WhatsApp-Image-2020-03-27-at-07.48.49.jpg?v=1786519942", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/da0ba6e5-650-Double-mains-and-Tank-Set_up-960x640-1.jpg?v=1786519942"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/471132b1-WhatsApp-Image-2020-03-27-at-07.48.491.jpg?v=1786519942", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/3d96406f-WhatsApp-Image-2020-03-27-at-07.48.49.jpg?v=1786519942", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/da0ba6e5-650-Double-mains-and-Tank-Set_up-960x640-1.jpg?v=1786519942", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/c50f8762-650-Double-Waste-Tank-960x640-1.jpg?v=1786519944"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 135000, sku: "IW-STR-0508" },
@@ -10536,7 +10536,7 @@ export const products: Product[] = [
       "Condition": "Used – Like New, Very Clean",
       "Best for": "High-traffic access control; Secure perimeter entry; Industrial site gates; Restricted zone management; Event and venue security",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/51b3e68b-881-Turnstyle-Front-open-2-1-960x640-1-1.jpg?v=1786519942", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/47d13e02-881-Turnstyle-Int-960x640-1.jpg?v=1786519944", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/adfa57c4-881-Turnstile-Closed-1-960x640-1.jpg?v=1786519942", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/62ce1fee-881-Turnstile-Open-960x640-1.jpg?v=1786519942"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/47d13e02-881-Turnstyle-Int-960x640-1.jpg?v=1786519944", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/adfa57c4-881-Turnstile-Closed-1-960x640-1.jpg?v=1786519942", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/62ce1fee-881-Turnstile-Open-960x640-1.jpg?v=1786519942", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/51b3e68b-881-Turnstyle-Front-open-2-1-960x640-1-1.jpg?v=1786519942"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 790000, sku: "IW-STR-0510" },
@@ -10578,7 +10578,7 @@ export const products: Product[] = [
       "Dimensions": "9.8ft x 6.9ft",
       "Best for": "Compact secure lockup; Tight-access placements; Jobsite tool and gear storage; Equipment protection; Yard and facility storage",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/da2185cd-251-3M-Green-Store-960x640-2.jpg?v=1786519943", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/980d8aa4-251-3M-Green-Store-Pack-960x640-2.jpg?v=1786519943", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/b1363b7a-251-3M-Green-Store-Front_Open-960x640-2.jpg?v=1786519942", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/91bf7181-251-3M-Green-Store-front-960x640-2.jpg?v=1786519942"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/980d8aa4-251-3M-Green-Store-Pack-960x640-2.jpg?v=1786519943", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/b1363b7a-251-3M-Green-Store-Front_Open-960x640-2.jpg?v=1786519942", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/91bf7181-251-3M-Green-Store-front-960x640-2.jpg?v=1786519942", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/da2185cd-251-3M-Green-Store-960x640-2.jpg?v=1786519943"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 85000, sku: "IW-STR-0512" },
@@ -10619,7 +10619,7 @@ export const products: Product[] = [
       "Dimensions": "10.8ft x 7.5ft",
       "Best for": "Rugged compact office; Jobsite guard cabin; Redeployable workspace; Remote site post; Tight-access installs; Field supervisor base",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/635eec9d-647-3M-Green-Store-office-pack-collapsed-960x640-1.jpg?v=1786519942", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/9cd5b648-647-Portables-Day2-2.5.184.3M-Pack-Office-960x640-1.jpg?v=1786519943", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/35ca509f-647-Portables-Day2-2.5.184.3M-Pack-Office-detail-960x640-1.jpg?v=1786519944", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e6b524a1-647-Portables-Day2-2.5.184.3M-Pack-Office-open-960x640-1.jpg?v=1786519943"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/9cd5b648-647-Portables-Day2-2.5.184.3M-Pack-Office-960x640-1.jpg?v=1786519943", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/35ca509f-647-Portables-Day2-2.5.184.3M-Pack-Office-detail-960x640-1.jpg?v=1786519944", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e6b524a1-647-Portables-Day2-2.5.184.3M-Pack-Office-open-960x640-1.jpg?v=1786519943", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/635eec9d-647-3M-Green-Store-office-pack-collapsed-960x640-1.jpg?v=1786519942"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 200000, sku: "IW-STR-0514" },
@@ -10659,7 +10659,7 @@ export const products: Product[] = [
       "Condition": "Used – Like New, Very Clean",
       "Best for": "Industrial gate access; High-traffic entry control; Rugged site security; Yard pedestrian control; Perimeter access point; Durable headcount control",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/6302b3ad-882-Turnstile-6-1-960x640-1-1.jpg?v=1786519944", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/bd85e034-882-Turnstile-3-960x640-1.jpg?v=1786519944", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/99117393-882-Turnstile-Cabin-960x640-1-1.jpg?v=1786519943"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/bd85e034-882-Turnstile-3-960x640-1.jpg?v=1786519944", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/99117393-882-Turnstile-Cabin-960x640-1-1.jpg?v=1786519943", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/6302b3ad-882-Turnstile-6-1-960x640-1-1.jpg?v=1786519944"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 920000, sku: "IW-STR-0516" },
@@ -10679,7 +10679,7 @@ export const products: Product[] = [
       "Condition": "Used – Like New, Very Clean",
       "Best for": "Hardened site office; Vandal-resistant storage; Secure crew welfare; High-risk site building; Rugged multi-bay workspace; Redeployable secure unit",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/3a4102b2-1021-SALE-ANTI-VANDAL-MODULAR-BUILDING-960x640-1.jpg?v=1786519943", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/ce204ced-1021-Fifth-Unit-In-Position-960x640-1.jpg?v=1786519942", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/3992037b-1021-Internal-View-A-960x640-1.jpg?v=1786519943", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/2b6a7201-1021-Second-Unit-Lift-960x640-1.jpg?v=1786519942", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/6edc9948-1021-Seventh-Unit-In-Position-960x640-1.jpg?v=1786519944"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/ce204ced-1021-Fifth-Unit-In-Position-960x640-1.jpg?v=1786519942", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/3992037b-1021-Internal-View-A-960x640-1.jpg?v=1786519943", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/2b6a7201-1021-Second-Unit-Lift-960x640-1.jpg?v=1786519942", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/6edc9948-1021-Seventh-Unit-In-Position-960x640-1.jpg?v=1786519944", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/3a4102b2-1021-SALE-ANTI-VANDAL-MODULAR-BUILDING-960x640-1.jpg?v=1786519943"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 4160000, sku: "IW-STR-0517" },
@@ -10699,7 +10699,7 @@ export const products: Product[] = [
       "Condition": "Used – Like New, Very Clean",
       "Best for": "Heavy-duty site office; Rugged crew welfare; Durable storage bay; Long-term facility support; Multi-crew workspace; Redeployable building",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/4ad56786-006-Portables-Site-images-5-960x640-1.jpg?v=1786519943", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/b5750619-006-modular-building-kitchen-960x640-1.jpg?v=1786519943", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/8525161a-006-modular-building-meeting-room-960x640-1.jpg?v=1786519943", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/4790c37a-006-modular-building-offices-960x640-1.jpg?v=1786519943", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/f2891ac3-006-modular-office-building-960x640-1.jpg?v=1786519943"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/b5750619-006-modular-building-kitchen-960x640-1.jpg?v=1786519943", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/8525161a-006-modular-building-meeting-room-960x640-1.jpg?v=1786519943", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/4790c37a-006-modular-building-offices-960x640-1.jpg?v=1786519943", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/f2891ac3-006-modular-office-building-960x640-1.jpg?v=1786519943", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/4ad56786-006-Portables-Site-images-5-960x640-1.jpg?v=1786519943"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 5600000, sku: "IW-STR-0518" },
@@ -10720,7 +10720,7 @@ export const products: Product[] = [
       "Dimensions": "8ft x 5ft",
       "Best for": "Heavy-duty site welfare; Rugged crew shower/toilet; Remote workforce facilities; Long-duration project welfare; Industrial site sanitation; Redeployable welfare unit",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e0d9fce3-712-Contanx-Shower-Toilet-door-back-960x640-1.jpg?v=1786519942", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/43d6384e-712-Contanx-Shower-Toilet-Shower1-960x640-1.jpg?v=1786519942"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/43d6384e-712-Contanx-Shower-Toilet-Shower1-960x640-1.jpg?v=1786519942", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e0d9fce3-712-Contanx-Shower-Toilet-door-back-960x640-1.jpg?v=1786519942"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 305000, sku: "IW-STR-0519" },
@@ -10761,7 +10761,7 @@ export const products: Product[] = [
       "Condition": "Used – Like New, Very Clean",
       "Best for": "Heavy-duty crew welfare; Large-crew sanitation; Industrial site facilities; Long-duration welfare; High-traffic restroom; Redeployable welfare cabin",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/72e53259-1007-Interior-view-of-61-site-toilet-960x640-1-100x100-1.jpg?v=1786519943", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/4df844de-1007-61-toliet-block-male-end-open-960x640-1-100x100-1-1.jpg?v=1786519942", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/f8d8c662-1007-61-toliet-block-female-end-closed-960x640-1-100x100-1-1.jpg?v=1786519943", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/907a64b1-705-24x10-Standard-Jack-Leg-door-open-960x640-1-300x300-1-1.jpg?v=1786519942", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/9f65678f-249-3M-Galv-Pack-Store-960x640-1-300x300-1-1.jpg?v=1786519942"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/4df844de-1007-61-toliet-block-male-end-open-960x640-1-100x100-1-1.jpg?v=1786519942", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/f8d8c662-1007-61-toliet-block-female-end-closed-960x640-1-100x100-1-1.jpg?v=1786519943", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/907a64b1-705-24x10-Standard-Jack-Leg-door-open-960x640-1-300x300-1-1.jpg?v=1786519942", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/9f65678f-249-3M-Galv-Pack-Store-960x640-1-300x300-1-1.jpg?v=1786519942", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/72e53259-1007-Interior-view-of-61-site-toilet-960x640-1-100x100-1.jpg?v=1786519943"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 1000000, sku: "IW-STR-0521" },
@@ -10824,7 +10824,7 @@ export const products: Product[] = [
       "Dimensions": "20ft x 9ft",
       "Best for": "Heavy-duty crew welfare; Crew sanitation; Industrial site facilities; Long-duration welfare; Multi-user restroom; Redeployable welfare cabin",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/bc675d8b-41-Toilet-Internal-2-960x640-1.jpg?v=1786519942", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/6910fc83-41-Toilet-Internal-1-960x640-1.jpg?v=1786519942"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/6910fc83-41-Toilet-Internal-1-960x640-1.jpg?v=1786519942", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/bc675d8b-41-Toilet-Internal-2-960x640-1.jpg?v=1786519942"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 790000, sku: "IW-STR-0524" },
@@ -10845,7 +10845,7 @@ export const products: Product[] = [
       "Dimensions": "14.1ft x 7.5ft",
       "Best for": "Rugged compact office; Jobsite admin cabin; Redeployable workspace; Remote site office; Tight-access installs; Field supervisor base",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/ccabef0e-147-flat-pack-4m-office-cabin-2018-1-960x640-1.jpg?v=1786519943", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/321347a9-147-flat-pack-4m-office-cabin-two-windows-2018-1-960x640-1.jpg?v=1786519944"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/321347a9-147-flat-pack-4m-office-cabin-two-windows-2018-1-960x640-1.jpg?v=1786519944", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/ccabef0e-147-flat-pack-4m-office-cabin-2018-1-960x640-1.jpg?v=1786519943"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 250000, sku: "IW-STR-0525" },
@@ -10866,7 +10866,7 @@ export const products: Product[] = [
       "Dimensions": "32ft x 10ft",
       "Best for": "Rugged office/canteen; Crew dining space; Jobsite admin base; Combined welfare/workspace; Long-term site cabin; Redeployable crew hub",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/af132fe1-32x10-Steel-Cabin-Inside-960x640-1.jpg?v=1786519943", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/20184940-WhatsApp-Image-2020-03-26-at-07.14.48.jpg?v=1786519943"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/20184940-WhatsApp-Image-2020-03-26-at-07.14.48.jpg?v=1786519943", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/af132fe1-32x10-Steel-Cabin-Inside-960x640-1.jpg?v=1786519943"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 810000, sku: "IW-STR-0526" },
@@ -10949,7 +10949,7 @@ export const products: Product[] = [
       "Condition": "Used – Like New, Very Clean",
       "Best for": "Rugged meeting room; Team briefing space; Site coordination hub; Training sessions; Linkable cabin expansion; Long-term project use",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/22d796bc-1006-32ft-External-007-960x640-1.jpg?v=1786519942", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/6e6e26ee-1006-Special-Feature-Door-Closers-resized-960x640-1.jpg?v=1786519943", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/7db8d1e8-1006-ECOlink-office-cabin-interior-960x640-1.jpg?v=1786519943", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/2a00ba15-1006-Planning-meeting-in-an-ECOlink-office-cabin-960x640-1.jpg?v=1786519943", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/35ac95cc-1006-Boardroom-table-in-ECOlink-cabin-960x640-1.jpg?v=1786519942"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/6e6e26ee-1006-Special-Feature-Door-Closers-resized-960x640-1.jpg?v=1786519943", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/7db8d1e8-1006-ECOlink-office-cabin-interior-960x640-1.jpg?v=1786519943", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/2a00ba15-1006-Planning-meeting-in-an-ECOlink-office-cabin-960x640-1.jpg?v=1786519943", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/35ac95cc-1006-Boardroom-table-in-ECOlink-cabin-960x640-1.jpg?v=1786519942", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/22d796bc-1006-32ft-External-007-960x640-1.jpg?v=1786519942"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 965000, sku: "IW-STR-0530" },
@@ -11052,7 +11052,7 @@ export const products: Product[] = [
       "Condition": "Used – Like New, Very Clean",
       "Best for": "Durable compact home; Guest or rental suite; Remote office or studio; Off-grid accommodation; Site living quarters; Modular building projects",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/99f653d3-boxabl-casita.jpg?v=1786519948", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/132fd82b-boxabl-casita-1024x768-1.jpg?v=1786519946"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/132fd82b-boxabl-casita-1024x768-1.jpg?v=1786519946", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/99f653d3-boxabl-casita.jpg?v=1786519948"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 2880000, sku: "IW-STR-0535" },
@@ -11214,7 +11214,7 @@ export const products: Product[] = [
       "Condition": "Used – Like New, Very Clean",
       "Best for": "High-volume bulk storage; Industrial process holding; Agricultural storage; Facility reserve supply; Large-capacity liquid storage; Site fluid management",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/2c5ee6b8-30000-gallons.jpg?v=1786519947", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/9ccc8efb-30000-gallons-1024x768-1.jpg?v=1786519947"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/9ccc8efb-30000-gallons-1024x768-1.jpg?v=1786519947", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/2c5ee6b8-30000-gallons.jpg?v=1786519947"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 3755000, sku: "IW-STR-0543" },
@@ -11334,7 +11334,7 @@ export const products: Product[] = [
       "Condition": "Used – Like New, Very Clean",
       "Best for": "Durable backyard pool builds; Vacation rental and resort amenities; Outdoor entertaining centerpieces; Compact-yard pool installations; Commercial hospitality pools; Long-term outdoor feature",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/8c4de13e-WhatsApp-Image-2024-01-04-at-18.07.59_ce8998d4.jpg?v=1786519962", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/dab22156-g1.webp?v=1786519963", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/356292fd-g2.webp?v=1786519962", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/5404211c-g3.webp?v=1786519964"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/dab22156-g1.webp?v=1786519963", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/356292fd-g2.webp?v=1786519962", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/5404211c-g3.webp?v=1786519964", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/8c4de13e-WhatsApp-Image-2024-01-04-at-18.07.59_ce8998d4.jpg?v=1786519962"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 880000, sku: "IW-STR-0549" },
@@ -11376,7 +11376,7 @@ export const products: Product[] = [
       "Dimensions": "40ft x 8ft",
       "Best for": "Heavy-duty jobsite storage; Tall equipment protection; Secure inventory overflow; Bulk material storage; Long-term outdoor asset security; Commercial and residential storage",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/7af8c4b2-7-Portable-Space-40FT-HC-final-960x640-1-600x400-1.jpg?v=1786519962", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/1594de61-7-Portable-Space-40FT-HC-Front-open-final-960x640-1-600x400-1-1.jpg?v=1786519963", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/920c601c-7-Portable-Space-40FT-HC-doors-open2-final-960x640-1-600x400-1-1.jpg?v=1786519963", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/36a0a892-7-Portable-Space-40FT-HC-door-open1-final-960x640-1.jpg?v=1786519962"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/1594de61-7-Portable-Space-40FT-HC-Front-open-final-960x640-1-600x400-1-1.jpg?v=1786519963", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/920c601c-7-Portable-Space-40FT-HC-doors-open2-final-960x640-1-600x400-1-1.jpg?v=1786519963", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/36a0a892-7-Portable-Space-40FT-HC-door-open1-final-960x640-1.jpg?v=1786519962", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/7af8c4b2-7-Portable-Space-40FT-HC-final-960x640-1-600x400-1.jpg?v=1786519962"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 345000, sku: "IW-STR-0551" },
@@ -11397,7 +11397,7 @@ export const products: Product[] = [
       "Dimensions": "10ft x 8ft",
       "Best for": "Jobsite cold storage; Frozen inventory backup; Event and seasonal refrigeration; Commercial cold overflow; Remote-site temperature control; Compact refrigerated deployment",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/9f266efe-10-Reefer-Container-Used-3.jpg?v=1786519964", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/56fa7979-10-Reefer-Container-Used-4.jpg?v=1786519962", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/a45584b6-10-Reefer-Container-Used-5.jpg?v=1786519962", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/39638dd3-10-Reefer-Container-Used-6.jpg?v=1786519963", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/52d349d9-10-Reefer-Container-Used-7.jpg?v=1786519962", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/ce870f48-10-Reefer-Container-Used-8.jpg?v=1786519962", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/04dc05cf-10-Reefer-Container-Used-9.jpg?v=1786519962", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/a1407da4-10-Reefer-Container-Used.jpg?v=1786519962"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/56fa7979-10-Reefer-Container-Used-4.jpg?v=1786519962", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/a45584b6-10-Reefer-Container-Used-5.jpg?v=1786519962", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/39638dd3-10-Reefer-Container-Used-6.jpg?v=1786519963", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/52d349d9-10-Reefer-Container-Used-7.jpg?v=1786519962", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/ce870f48-10-Reefer-Container-Used-8.jpg?v=1786519962", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/04dc05cf-10-Reefer-Container-Used-9.jpg?v=1786519962", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/a1407da4-10-Reefer-Container-Used.jpg?v=1786519962", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/9f266efe-10-Reefer-Container-Used-3.jpg?v=1786519964"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 215000, sku: "IW-STR-0552" },
@@ -11418,7 +11418,7 @@ export const products: Product[] = [
       "Dimensions": "40ft x 8ft",
       "Best for": "Heavy-duty ultra-low freezing; Off-grid frozen storage; Large-scale cold inventory; Remote-site freezing operations; Event and seasonal deep-freeze; Commercial frozen logistics",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/76268271-40ft-deep-freezer-with-generator_0-1.webp?v=1786519962", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/4721f32a-fe95417d45ec60c3e3d1ad9f4ebc2f91.40ft-deep-freezer-with-generator_0-1.webp?v=1786519963"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/4721f32a-fe95417d45ec60c3e3d1ad9f4ebc2f91.40ft-deep-freezer-with-generator_0-1.webp?v=1786519963", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/76268271-40ft-deep-freezer-with-generator_0-1.webp?v=1786519962"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 765000, sku: "IW-STR-0553" },
@@ -11459,7 +11459,7 @@ export const products: Product[] = [
       "Dimensions": "13.1ft x 6.9ft",
       "Best for": "Rugged on-site secure storage; Construction jobsite use; Weather-resistant equipment storage; Yard and facility storage; Fast-deploy flat-pack setup; Temporary workspace support",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/55f11791-257-4M-Green-Store-Pack-960x640-1-100x100-1.jpg?v=1786519963", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/aca93cbf-257-4M-Green-Store-Front-960x640-1-100x100-1-1.jpg?v=1786519963", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/5d96aa00-257-4M-Green-Store-Front_Open-960x640-1-100x100-1-1.jpg?v=1786519963", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/72d32e39-257-4M-Green-Store-960x640-1-100x100-1-1.jpg?v=1786519963"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/aca93cbf-257-4M-Green-Store-Front-960x640-1-100x100-1-1.jpg?v=1786519963", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/5d96aa00-257-4M-Green-Store-Front_Open-960x640-1-100x100-1-1.jpg?v=1786519963", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/72d32e39-257-4M-Green-Store-960x640-1-100x100-1-1.jpg?v=1786519963", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/55f11791-257-4M-Green-Store-Pack-960x640-1-100x100-1.jpg?v=1786519963"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 115000, sku: "IW-STR-0555" },
@@ -11480,7 +11480,7 @@ export const products: Product[] = [
       "Dimensions": "20ft x 8ft",
       "Best for": "Rugged site office; On-site canteen and break room; Construction jobsite workspace; Relocatable staff space; Facility and yard use; Long-term temporary building",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/1333f36b-Portable_Spaces_Office-with-Sink-960x640-1.jpg?v=1786519959", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/0dbb9961-Portable_Spaces_Split_offic_canteen-960x640-1.jpg?v=1786519959", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/b98bf5f2-Portable_Spaces_05.06.1833851-960x640-1.jpg?v=1786519962"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/0dbb9961-Portable_Spaces_Split_offic_canteen-960x640-1.jpg?v=1786519959", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/b98bf5f2-Portable_Spaces_05.06.1833851-960x640-1.jpg?v=1786519962", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/1333f36b-Portable_Spaces_Office-with-Sink-960x640-1.jpg?v=1786519959"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 535000, sku: "IW-STR-0556" },
@@ -11521,7 +11521,7 @@ export const products: Product[] = [
       "Dimensions": "10ft x 8ft",
       "Best for": "Compact secure storage; Tool and equipment protection; Jobsite inventory storage; Residential and commercial use; Tight-space storage; Long-term outdoor security",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/aed0c349-11-10ft-dark-blue-final-960x640-1-600x400-1.jpg?v=1786519959", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/7be2777a-11-10ft-dark-blue-open-final-960x640-1-600x400-1-1.jpg?v=1786519958", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/3a558aa4-11-10ft-dark-blue-front-final-960x640-1-600x400-1-1.jpg?v=1786519959"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/7be2777a-11-10ft-dark-blue-open-final-960x640-1-600x400-1-1.jpg?v=1786519958", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/3a558aa4-11-10ft-dark-blue-front-final-960x640-1-600x400-1-1.jpg?v=1786519959", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/aed0c349-11-10ft-dark-blue-final-960x640-1-600x400-1.jpg?v=1786519959"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 125000, sku: "IW-STR-0558" },
@@ -11562,7 +11562,7 @@ export const products: Product[] = [
       "Dimensions": "13.1ft x 6.9ft",
       "Best for": "Rugged corrosion-resistant storage; Construction jobsite use; Weather-exposed equipment storage; Yard and facility storage; Fast-deploy flat-pack setup; Long-term secure storage",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/bc546cd4-Portable-Space-Day2-2.5.18-3m-Cemical_Store-960x640-1-600x400-1-1.jpg?v=1786519959", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/f172f9be-255-4M-Galv_Store_Pack_Front_Open-960x640-1-600x400-1-1.jpg?v=1786519959", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/cf0d999d-255-4M-Galv_Store_Pack_Front-960x640-1-600x400-1-1.jpg?v=1786519959", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/cb8fe1d9-255-4M-Galv_Store_Pack2-960x640-1-600x400-1-1.jpg?v=1786519959", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/8c8ad9ae-255-4M-Galv_Store_Pack-960x640-1-600x400-1-1.jpg?v=1786519960"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/f172f9be-255-4M-Galv_Store_Pack_Front_Open-960x640-1-600x400-1-1.jpg?v=1786519959", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/cf0d999d-255-4M-Galv_Store_Pack_Front-960x640-1-600x400-1-1.jpg?v=1786519959", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/cb8fe1d9-255-4M-Galv_Store_Pack2-960x640-1-600x400-1-1.jpg?v=1786519959", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/8c8ad9ae-255-4M-Galv_Store_Pack-960x640-1-600x400-1-1.jpg?v=1786519960", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/bc546cd4-Portable-Space-Day2-2.5.18-3m-Cemical_Store-960x640-1-600x400-1-1.jpg?v=1786519959"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 90000, sku: "IW-STR-0560" },
@@ -11583,7 +11583,7 @@ export const products: Product[] = [
       "Dimensions": "20ft x 8ft",
       "Best for": "Heavy-duty jobsite storage; Secure inventory overflow; Equipment and tool protection; Bulk material storage; Long-term outdoor security; Commercial and residential storage",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/a483d9e5-s-l1600-8.jpg?v=1786519959", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/01a9873d-s-l1600-7-600x450-1.jpg?v=1786519959", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/1606e91e-s-l1600-5-600x450-1.jpg?v=1786519959", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/9479b48b-s-l1600-4-600x450-1.jpg?v=1786519958", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/1ea7ed88-s-l1600-6-600x450-1.jpg?v=1786519958"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/01a9873d-s-l1600-7-600x450-1.jpg?v=1786519959", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/1606e91e-s-l1600-5-600x450-1.jpg?v=1786519959", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/9479b48b-s-l1600-4-600x450-1.jpg?v=1786519958", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/1ea7ed88-s-l1600-6-600x450-1.jpg?v=1786519958", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/a483d9e5-s-l1600-8.jpg?v=1786519959"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 225000, sku: "IW-STR-0561" },
@@ -11604,7 +11604,7 @@ export const products: Product[] = [
       "Dimensions": "40ft x 8ft",
       "Best for": "Full-length side loading; Retail and event container builds; Pallet and tool access; Jobsite and commercial storage; High-clearance storage; Durable outdoor security",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/37c86883-714-40ft-FSA-High-Cube-Doors-Open-960x640-2-600x400-1.jpg?v=1786519959", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/3efabf4d-714-40ft-High-Cube-FSA-Doors-Open-960x640-2-600x400-1-1.jpg?v=1786519959", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/00a0ba05-714-FSA-High-Cube-960x640-2-600x400-1-1.jpg?v=1786519959", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/dc05f77c-714-40ft-High-Cube-FSA-End-Doors-Open-960x640-2-600x400-1-1.jpg?v=1786519958"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/3efabf4d-714-40ft-High-Cube-FSA-Doors-Open-960x640-2-600x400-1-1.jpg?v=1786519959", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/00a0ba05-714-FSA-High-Cube-960x640-2-600x400-1-1.jpg?v=1786519959", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/dc05f77c-714-40ft-High-Cube-FSA-End-Doors-Open-960x640-2-600x400-1-1.jpg?v=1786519958", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/37c86883-714-40ft-FSA-High-Cube-Doors-Open-960x640-2-600x400-1.jpg?v=1786519959"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 960000, sku: "IW-STR-0562" },
@@ -11646,7 +11646,7 @@ export const products: Product[] = [
       "Dimensions": "20ft x 8ft",
       "Best for": "Weather-sealed jobsite storage; Secure inventory overflow; Equipment and tool protection; Bulk material storage; Long-term outdoor security; Commercial and residential storage",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/77ae12d1-353-20ft-Used-Container-960x640-1-600x400-1.jpg?v=1786519960", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/4dd9d476-353-20ft-Used-Container-Doors-Open-960x640-1-600x400-1-1.jpg?v=1786519958", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/70e6d0b2-353-Used-20ft-Container-960x640-1-600x400-1-1.jpg?v=1786519959"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/4dd9d476-353-20ft-Used-Container-Doors-Open-960x640-1-600x400-1-1.jpg?v=1786519958", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/70e6d0b2-353-Used-20ft-Container-960x640-1-600x400-1-1.jpg?v=1786519959", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/77ae12d1-353-20ft-Used-Container-960x640-1-600x400-1.jpg?v=1786519960"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 115000, sku: "IW-STR-0564" },
@@ -11688,7 +11688,7 @@ export const products: Product[] = [
       "Dimensions": "10ft x 8ft",
       "Best for": "Compact secure storage; Tool and equipment protection; Jobsite inventory storage; Residential and commercial use; Tight-space storage; Long-term outdoor security",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/1e41f909-1000-10ft-white-one-trip-final-960x640-1-600x400-1.jpg?v=1786519959", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/1c319537-1000-10ft-white-one-trip-front-final-960x640-1-600x400-1-1.jpg?v=1786519959", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/099afc85-1000-10ft-white-one-trip-doors-open-final-960x640-1-600x400-1-1.jpg?v=1786519959", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/90b2262a-1000-10ft-white-one-trip-front-doors-open-final-960x640-1-600x400-1-1.jpg?v=1786519958"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/1c319537-1000-10ft-white-one-trip-front-final-960x640-1-600x400-1-1.jpg?v=1786519959", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/099afc85-1000-10ft-white-one-trip-doors-open-final-960x640-1-600x400-1-1.jpg?v=1786519959", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/90b2262a-1000-10ft-white-one-trip-front-doors-open-final-960x640-1-600x400-1-1.jpg?v=1786519958", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/1e41f909-1000-10ft-white-one-trip-final-960x640-1-600x400-1.jpg?v=1786519959"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 170000, sku: "IW-STR-0566" },
@@ -11709,7 +11709,7 @@ export const products: Product[] = [
       "Dimensions": "9.8ft x 6.9ft",
       "Best for": "Rugged compact storage; Construction jobsite use; Weather-exposed equipment storage; Yard and facility storage; Fast-deploy flat-pack setup; Long-term secure storage",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/c36f083b-249-3M-Galv-Pack-Store-960x640-1-600x400-1.jpg?v=1786519959", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/70b879ae-249-3M-Galv_Store_Pack_Front-960x640-1-600x400-1-1.jpg?v=1786519959", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/3ee50213-249-3M-Galv_Store-detail-Copy-960x640-1-600x400-1-1.jpg?v=1786519959", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/5bb2c924-Portable-Space-Day2-2.5.18-3M-Galv_Store-Flat-Shelved-960x640-1-600x400-1-1.jpg?v=1786519959"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/70b879ae-249-3M-Galv_Store_Pack_Front-960x640-1-600x400-1-1.jpg?v=1786519959", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/3ee50213-249-3M-Galv_Store-detail-Copy-960x640-1-600x400-1-1.jpg?v=1786519959", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/5bb2c924-Portable-Space-Day2-2.5.18-3M-Galv_Store-Flat-Shelved-960x640-1-600x400-1-1.jpg?v=1786519959", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/c36f083b-249-3M-Galv-Pack-Store-960x640-1-600x400-1.jpg?v=1786519959"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 75000, sku: "IW-STR-0567" },
@@ -11729,7 +11729,7 @@ export const products: Product[] = [
       "Condition": "Used – Like New, Very Clean",
       "Best for": "Secure gas cylinder containment; Controlled hazardous material storage; Jobsite safety storage; Yard and facility use; Restricted-access storage; Durable outdoor security",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/24ce70d2-shipping-containers-gas-storage-01.jpg?v=1786519960", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/38e81c10-shipping-containers-gas-storage-bg-1.webp?v=1786519960", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/badad2e5-shipping-containers-gas-storage-03-1.webp?v=1786519960", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/958e4a21-shipping-containers-gas-storage-04-1.jpg?v=1786519959", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/0693eb1c-shipping-containers-gas-storage-05-1.webp?v=1786519960", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/57b1b2f8-shipping-containers-gas-storage-06.jpg?v=1786519959", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/aa401cf3-shipping-containers-gas-storage-02.webp?v=1786519958", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/6edcd391-shipping-containers-gas-storage-08.webp?v=1786519958", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/867f9d21-shipping-containers-gas-storage-07.webp?v=1786519958"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/38e81c10-shipping-containers-gas-storage-bg-1.webp?v=1786519960", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/badad2e5-shipping-containers-gas-storage-03-1.webp?v=1786519960", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/958e4a21-shipping-containers-gas-storage-04-1.jpg?v=1786519959", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/0693eb1c-shipping-containers-gas-storage-05-1.webp?v=1786519960", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/57b1b2f8-shipping-containers-gas-storage-06.jpg?v=1786519959", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/aa401cf3-shipping-containers-gas-storage-02.webp?v=1786519958", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/6edcd391-shipping-containers-gas-storage-08.webp?v=1786519958", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/867f9d21-shipping-containers-gas-storage-07.webp?v=1786519958", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/24ce70d2-shipping-containers-gas-storage-01.jpg?v=1786519960"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 190000, sku: "IW-STR-0568" },
@@ -11750,7 +11750,7 @@ export const products: Product[] = [
       "Dimensions": "20ft x 8ft",
       "Best for": "Heavy-duty jobsite storage; Secure inventory overflow; Equipment and tool protection; Bulk material storage; Long-term outdoor security; Commercial and residential storage",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/7aa26fe8-TRS-8ft-high-1.jpg?v=1786519960", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/2d561911-TRS-8-Hi-double-pockets.jpg?v=1786519959", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/a9ef751e-TRS-8-Hi-Corner-Castings.jpg?v=1786519958", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/32fbce1e-trs-army-box.jpg?v=1786519960"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/2d561911-TRS-8-Hi-double-pockets.jpg?v=1786519959", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/a9ef751e-TRS-8-Hi-Corner-Castings.jpg?v=1786519958", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/32fbce1e-trs-army-box.jpg?v=1786519960", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/7aa26fe8-TRS-8ft-high-1.jpg?v=1786519960"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 230000, sku: "IW-STR-0569" },
@@ -11771,7 +11771,7 @@ export const products: Product[] = [
       "Dimensions": "20ft x 8ft",
       "Best for": "Side-access secure storage; Lock-box protected inventory; Jobsite and yard storage; Flexible full-length loading; Tool and equipment security; Durable outdoor storage",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/636ec9bb-s-l500-8.jpg?v=1786519959", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/ef3ebb4e-s-l500-10.jpg?v=1786519959", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/24d740a4-s-l500-9.jpg?v=1786519959"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/ef3ebb4e-s-l500-10.jpg?v=1786519959", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/24d740a4-s-l500-9.jpg?v=1786519959", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/636ec9bb-s-l500-8.jpg?v=1786519959"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 195000, sku: "IW-STR-0570" },
@@ -11792,7 +11792,7 @@ export const products: Product[] = [
       "Dimensions": "40ft x 8ft",
       "Best for": "Rugged climate-controlled storage; On-site conditioned office; Equipment and server rooms; Temperature-sensitive inventory; Insulated jobsite workspace; Industrial and commercial use",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/c9b53cef-s-l500-8-2.jpg?v=1786519959", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/bf7c1822-s-l500-39-1.jpg?v=1786519959", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/c90a2137-s-l500-40.jpg?v=1786519959"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/bf7c1822-s-l500-39-1.jpg?v=1786519959", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/c90a2137-s-l500-40.jpg?v=1786519959", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/c9b53cef-s-l500-8-2.jpg?v=1786519959"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 760000, sku: "IW-STR-0571" },
@@ -11812,7 +11812,7 @@ export const products: Product[] = [
       "Condition": "Used – Like New, Very Clean",
       "Best for": "Secure regulated-material containment; Mining and construction site storage; Restricted-access storage; Industrial safety storage; Controlled inventory protection; Durable outdoor security",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/cb0350c6-explosive-magazine.jpg?v=1786519959", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/b312ab82-explosive-magazine-internal-1.webp?v=1786519959", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/3b9d2237-explosive-magazine-1-1.jpg?v=1786519960", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/0642db85-port-shipping-explosive-containers-0061-1.webp?v=1786519958", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/b8bee696-port-shipping-explosive-containers-0021-1.webp?v=1786519958", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/6d2776e9-port-shipping-explosive-containers-0041.jpg?v=1786519960", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/3a16a606-port-shipping-explosive-containers-0032.webp?v=1786519959", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/af7c594a-port-shipping-explosive-containers-0051.webp?v=1786519958", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/eca5d335-port-shipping-explosive-containers-0081.webp?v=1786519960", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/815f6385-port-shipping-explosive-containers-0012.webp?v=1786519960"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/b312ab82-explosive-magazine-internal-1.webp?v=1786519959", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/3b9d2237-explosive-magazine-1-1.jpg?v=1786519960", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/0642db85-port-shipping-explosive-containers-0061-1.webp?v=1786519958", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/b8bee696-port-shipping-explosive-containers-0021-1.webp?v=1786519958", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/6d2776e9-port-shipping-explosive-containers-0041.jpg?v=1786519960", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/3a16a606-port-shipping-explosive-containers-0032.webp?v=1786519959", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/af7c594a-port-shipping-explosive-containers-0051.webp?v=1786519958", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/eca5d335-port-shipping-explosive-containers-0081.webp?v=1786519960", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/815f6385-port-shipping-explosive-containers-0012.webp?v=1786519960", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/cb0350c6-explosive-magazine.jpg?v=1786519959"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 545000, sku: "IW-STR-0572" },
@@ -11832,7 +11832,7 @@ export const products: Product[] = [
       "Condition": "Used – Like New, Very Clean",
       "Best for": "Rugged site changing facility; Crew welfare and break space; Construction jobsite use; Relocatable staff space; Facility and yard use; Long-term temporary building",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/7c361d23-shipping-container-change-rooms-0021.jpg?v=1786519959", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/6953442e-portable-buildings-008-1.webp?v=1786519959", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e3a6c7a8-shipping-container-change-rooms-0051-1.webp?v=1786519959", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/89fbb647-shipping-container-change-rooms-0041-1.webp?v=1786519959", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/9d5a54cd-shipping-container-change-rooms-0071-1.webp?v=1786519958", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/8e512939-shipping-container-change-rooms-0011.webp?v=1786519959", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/dea4ee85-shipping-container-change-rooms-0031.webp?v=1786519958"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/6953442e-portable-buildings-008-1.webp?v=1786519959", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e3a6c7a8-shipping-container-change-rooms-0051-1.webp?v=1786519959", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/89fbb647-shipping-container-change-rooms-0041-1.webp?v=1786519959", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/9d5a54cd-shipping-container-change-rooms-0071-1.webp?v=1786519958", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/8e512939-shipping-container-change-rooms-0011.webp?v=1786519959", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/dea4ee85-shipping-container-change-rooms-0031.webp?v=1786519958", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/7c361d23-shipping-container-change-rooms-0021.jpg?v=1786519959"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 360000, sku: "IW-STR-0573" },
@@ -11852,7 +11852,7 @@ export const products: Product[] = [
       "Condition": "Used – Like New, Very Clean",
       "Best for": "Rugged site office or workspace; Secure operations storage; Construction jobsite building; Relocatable staff space; Facility and yard use; Long-term temporary structure",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/d4f35797-portable-buildings-003.jpg?v=1786519959", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/9c2ae6ab-portable-building-2-1-1.webp?v=1786519959", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/4bf65e6e-portable-buildings-007-1.jpg?v=1786519958", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/ea435ad6-portable-building-1-1-1.webp?v=1786519960", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/222cea55-portable-building-3-1-1.webp?v=1786519959", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/16143c86-portable-buildings-004.webp?v=1786519958", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/bc9ee443-portable-buildings-002.webp?v=1786519959", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/d1c8425a-portable-buildings-006.jpg?v=1786519959", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/7478f2cb-portable-buildings-005.webp?v=1786519958", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/d3c0aa4b-portable-buildings-003-1.jpg?v=1786519959"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/9c2ae6ab-portable-building-2-1-1.webp?v=1786519959", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/4bf65e6e-portable-buildings-007-1.jpg?v=1786519958", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/ea435ad6-portable-building-1-1-1.webp?v=1786519960", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/222cea55-portable-building-3-1-1.webp?v=1786519959", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/16143c86-portable-buildings-004.webp?v=1786519958", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/bc9ee443-portable-buildings-002.webp?v=1786519959", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/d1c8425a-portable-buildings-006.jpg?v=1786519959", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/7478f2cb-portable-buildings-005.webp?v=1786519958", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/d3c0aa4b-portable-buildings-003-1.jpg?v=1786519959", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/d4f35797-portable-buildings-003.jpg?v=1786519959"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 305000, sku: "IW-STR-0574" },
@@ -11872,7 +11872,7 @@ export const products: Product[] = [
       "Condition": "Used – Like New, Very Clean",
       "Best for": "Heavy-duty jobsite first aid room; Crew welfare and break shelter; Remote site medical station; Industrial facility safety room; Mobile treatment space for field work; Emergency response staging",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/fd7483e1-first-aid-container-01.jpg?v=1786519959", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/f3e594bf-First-Aid-Room-2-1.webp?v=1786519958", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/123240a8-First-Aid-Room-3-1.webp?v=1786519960", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/3d05413d-first-aid-container-5-1.webp?v=1786519959", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/cbbf4747-first-aid-container-8-1.webp?v=1786519958", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e8ba8cb1-first-aid-container-2.webp?v=1786519958", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/b7a740a0-first-aid-container-4.webp?v=1786519958", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/f8dc34c8-first-aid-container-3.webp?v=1786519960"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/f3e594bf-First-Aid-Room-2-1.webp?v=1786519958", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/123240a8-First-Aid-Room-3-1.webp?v=1786519960", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/3d05413d-first-aid-container-5-1.webp?v=1786519959", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/cbbf4747-first-aid-container-8-1.webp?v=1786519958", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e8ba8cb1-first-aid-container-2.webp?v=1786519958", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/b7a740a0-first-aid-container-4.webp?v=1786519958", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/f8dc34c8-first-aid-container-3.webp?v=1786519960", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/fd7483e1-first-aid-container-01.jpg?v=1786519959"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 545000, sku: "IW-STR-0575" },
@@ -11892,7 +11892,7 @@ export const products: Product[] = [
       "Condition": "Used – Like New, Very Clean",
       "Best for": "Industrial confined-space training; Emergency rescue simulation; Heavy-duty mobile training rig; Field safety certification drills; Secure gear storage on-site; Rugged multi-jobsite deployment",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/f94fc155-10ft-training-container-1-e1645299785996.jpg?v=1786519955", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/458ec4a1-10ft-training-container-3-e1645299826383-1.jpg?v=1786519955", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/15404937-20ft-training-container-1-e1645299912974-1.webp?v=1786519955", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/7d13994e-20ft-training-container-3-e1645299937219-1.jpg?v=1786519954", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/84522509-40ft-training-container-4-e1645299961823-1.webp?v=1786519955", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/57f3654d-40ft-training-container-6-e1645300005313.webp?v=1786519954", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/fc57dda1-40ft-training-container-1-e1645300027975.jpg?v=1786519955", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/c5cd9cfd-40ft-training-container-3-e1645300076927.webp?v=1786519955", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/0860b9fe-fire-training-unit-01-e1645300115184.webp?v=1786519954", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/d0e7efe7-fire-training-unit-07-e1645300218985.webp?v=1786519954", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/c16088c9-fire-training-unit-04-e1645300177769.webp?v=1786519955", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/b449c20a-fire-training-house-106-e1645300447458.jpg?v=1786519955", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/5ec060a6-fire-training-house-205-e1645300510936.webp?v=1786519955", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/8cd37a17-fire-training-house-201-e1645300530655.webp?v=1786519954", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/32f8eed9-fire-training-house-202-e1645300580531.webp?v=1786519955"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/458ec4a1-10ft-training-container-3-e1645299826383-1.jpg?v=1786519955", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/15404937-20ft-training-container-1-e1645299912974-1.webp?v=1786519955", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/7d13994e-20ft-training-container-3-e1645299937219-1.jpg?v=1786519954", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/84522509-40ft-training-container-4-e1645299961823-1.webp?v=1786519955", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/57f3654d-40ft-training-container-6-e1645300005313.webp?v=1786519954", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/fc57dda1-40ft-training-container-1-e1645300027975.jpg?v=1786519955", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/c5cd9cfd-40ft-training-container-3-e1645300076927.webp?v=1786519955", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/0860b9fe-fire-training-unit-01-e1645300115184.webp?v=1786519954", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/d0e7efe7-fire-training-unit-07-e1645300218985.webp?v=1786519954", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/c16088c9-fire-training-unit-04-e1645300177769.webp?v=1786519955", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/b449c20a-fire-training-house-106-e1645300447458.jpg?v=1786519955", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/5ec060a6-fire-training-house-205-e1645300510936.webp?v=1786519955", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/8cd37a17-fire-training-house-201-e1645300530655.webp?v=1786519954", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/32f8eed9-fire-training-house-202-e1645300580531.webp?v=1786519955", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/f94fc155-10ft-training-container-1-e1645299785996.jpg?v=1786519955"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 560000, sku: "IW-STR-0576" },
@@ -11912,7 +11912,7 @@ export const products: Product[] = [
       "Condition": "Used – Like New, Very Clean",
       "Best for": "Traveling trade show exhibits; Heavy-use expo booths; Reusable event display system; Field marketing activations; Convention and conference stands; Durable pop-up brand space",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/d7ea1ab6-shipping-containers-tradeshow-displays-002.jpg?v=1786519955", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/7a3947ff-trade-show-display-container-2-1.webp?v=1786519955", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/19643901-shipping-containers-tradeshow-displays-003-1.webp?v=1786519955", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/2c2440e6-shipping-containers-tradeshow-displays-006-1.jpg?v=1786519955", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/fd1d1972-trade-show-display-container-1-1.webp?v=1786519954", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/d52116c8-shipping-containers-tradeshow-displays-004.jpg?v=1786519955", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/437e8b3e-shipping-containers-tradeshow-displays-005.webp?v=1786519955", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/1522006d-shipping-containers-tradeshow-displays-007.webp?v=1786519954", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/80f1df56-shipping-containers-tradeshow-displays-009.jpg?v=1786519956", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/7890dca5-shipping-containers-tradeshow-displays-008.webp?v=1786519955", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/d0cbaa60-shipping-containers-tradeshow-displays-010.webp?v=1786519955", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/04816079-shipping-containers-tradeshow-displays-0011.webp?v=1786519959", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/079d8a27-shipping-containers-tradeshow-displays-0012.webp?v=1786519960", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/2777820d-shipping-containers-tradeshow-displays-001.jpg?v=1786519959"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/7a3947ff-trade-show-display-container-2-1.webp?v=1786519955", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/19643901-shipping-containers-tradeshow-displays-003-1.webp?v=1786519955", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/2c2440e6-shipping-containers-tradeshow-displays-006-1.jpg?v=1786519955", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/fd1d1972-trade-show-display-container-1-1.webp?v=1786519954", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/d52116c8-shipping-containers-tradeshow-displays-004.jpg?v=1786519955", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/437e8b3e-shipping-containers-tradeshow-displays-005.webp?v=1786519955", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/1522006d-shipping-containers-tradeshow-displays-007.webp?v=1786519954", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/80f1df56-shipping-containers-tradeshow-displays-009.jpg?v=1786519956", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/7890dca5-shipping-containers-tradeshow-displays-008.webp?v=1786519955", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/d0cbaa60-shipping-containers-tradeshow-displays-010.webp?v=1786519955", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/04816079-shipping-containers-tradeshow-displays-0011.webp?v=1786519959", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/079d8a27-shipping-containers-tradeshow-displays-0012.webp?v=1786519960", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/2777820d-shipping-containers-tradeshow-displays-001.jpg?v=1786519959", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/d7ea1ab6-shipping-containers-tradeshow-displays-002.jpg?v=1786519955"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 145000, sku: "IW-STR-0577" },
@@ -11932,7 +11932,7 @@ export const products: Product[] = [
       "Condition": "Used – Like New, Very Clean",
       "Best for": "High-traffic coffee kiosk; Durable street food unit; Brewery or taproom outbuilding; Event and festival vending; Rugged outdoor cafe shell; Commercial beverage station",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/90d67cb3-container-cafe-1.jpg?v=1786519955", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/2ad9e25a-container-cafe-2-1.webp?v=1786519954", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/b3db653a-container-cafe-05-1.webp?v=1786519954", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/9838604e-container-cafe-11-1.webp?v=1786519954", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/bd6731c1-container-cafe-12-1.webp?v=1786519954", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/73430ab1-container-cafe-10.webp?v=1786519955", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/50e9e14f-container-cafe-08.webp?v=1786519954", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/64705e8d-container-cafe-16.webp?v=1786519954", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/0a6f7de8-container-cafe-17.webp?v=1786519954", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/670f3bc4-container-cafe-18.webp?v=1786519954", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/a2d65ad7-container-cafe-01.webp?v=1786519954", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/2b0e54ee-container-cafe-03.webp?v=1786519954", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/383dbbab-container-cafe-04.webp?v=1786519954", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/2c266c76-container-cafe-06.webp?v=1786519955", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/09b530b5-container-cafe-07.webp?v=1786519955"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/2ad9e25a-container-cafe-2-1.webp?v=1786519954", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/b3db653a-container-cafe-05-1.webp?v=1786519954", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/9838604e-container-cafe-11-1.webp?v=1786519954", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/bd6731c1-container-cafe-12-1.webp?v=1786519954", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/73430ab1-container-cafe-10.webp?v=1786519955", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/50e9e14f-container-cafe-08.webp?v=1786519954", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/64705e8d-container-cafe-16.webp?v=1786519954", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/0a6f7de8-container-cafe-17.webp?v=1786519954", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/670f3bc4-container-cafe-18.webp?v=1786519954", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/a2d65ad7-container-cafe-01.webp?v=1786519954", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/2b0e54ee-container-cafe-03.webp?v=1786519954", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/383dbbab-container-cafe-04.webp?v=1786519954", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/2c266c76-container-cafe-06.webp?v=1786519955", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/09b530b5-container-cafe-07.webp?v=1786519955", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/90d67cb3-container-cafe-1.jpg?v=1786519955"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 545000, sku: "IW-STR-0578" },
@@ -11952,7 +11952,7 @@ export const products: Product[] = [
       "Condition": "Used – Like New, Very Clean",
       "Best for": "Industrial switchgear enclosure; Heavy-duty power distribution room; Substation control housing; Mine or plant electrical shelter; Secure critical-equipment protection; Weather-tight utility enclosure",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/606f8fdf-Sw7.jpg?v=1786519959", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/0cdc02f1-Sw1.webp?v=1786519959", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/9ee8bd78-hqdefault-1-e1645299636920-1.webp?v=1786519958", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/faae06cb-port-shipping-containers-switched-rooms-007-1.jpg?v=1786519959", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/c5ef4edf-port-switch-room-container-30-1.webp?v=1786519958", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/b0965bb8-port-shipping-containers-switched-rooms-009.webp?v=1786519958", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/70983fb3-port-shipping-containers-switched-rooms-010.webp?v=1786519959", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/2314181e-Sw4.webp?v=1786519960", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e6e1a026-port-shipping-containers-switched-rooms-004.webp?v=1786519960"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/0cdc02f1-Sw1.webp?v=1786519959", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/9ee8bd78-hqdefault-1-e1645299636920-1.webp?v=1786519958", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/faae06cb-port-shipping-containers-switched-rooms-007-1.jpg?v=1786519959", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/c5ef4edf-port-switch-room-container-30-1.webp?v=1786519958", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/b0965bb8-port-shipping-containers-switched-rooms-009.webp?v=1786519958", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/70983fb3-port-shipping-containers-switched-rooms-010.webp?v=1786519959", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/2314181e-Sw4.webp?v=1786519960", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e6e1a026-port-shipping-containers-switched-rooms-004.webp?v=1786519960", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/606f8fdf-Sw7.jpg?v=1786519959"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 145000, sku: "IW-STR-0579" },
@@ -11972,7 +11972,7 @@ export const products: Product[] = [
       "Condition": "Used – Like New, Very Clean",
       "Best for": "Heavy-duty jobsite office; Field command post; Remote project workspace; Site supervisor headquarters; Industrial operations base; Relocatable work cabin",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/4145d2e3-A-site-office-042-e1645301182437.jpg?v=1786519955", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/a08de221-shipping-container-office-3-1.jpg?v=1786519955", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/dad0a61a-call-centre-container-01-e1645300677134-1.jpg?v=1786519955", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/9ec7b275-call-centre-container-07-e1645300717172-1.webp?v=1786519954", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/965a4625-site-office-007-e1645300744734-1.jpg?v=1786519955", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/6da59e6a-site-office-033-e1645300883874.webp?v=1786519954", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e868de61-site-office-034-e1645300903890.webp?v=1786519955", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/4ae8296c-site-office-041-e1645300924254.webp?v=1786519955", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/d7d4bdf3-site-office-037-e1645300946551.webp?v=1786519956", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/fe8d20bf-site-office-043-e1645300967614.jpg?v=1786519954", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/18c25edb-site-office-048-e1645301051218.webp?v=1786519955", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/2745bb82-shipping-container-office-2.webp?v=1786519955", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/f82e59af-A-site-office-04-e1645301158715.webp?v=1786519954", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e95cb78a-A-site-office-040-e1645301132650.webp?v=1786519954"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/a08de221-shipping-container-office-3-1.jpg?v=1786519955", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/dad0a61a-call-centre-container-01-e1645300677134-1.jpg?v=1786519955", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/9ec7b275-call-centre-container-07-e1645300717172-1.webp?v=1786519954", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/965a4625-site-office-007-e1645300744734-1.jpg?v=1786519955", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/6da59e6a-site-office-033-e1645300883874.webp?v=1786519954", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e868de61-site-office-034-e1645300903890.webp?v=1786519955", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/4ae8296c-site-office-041-e1645300924254.webp?v=1786519955", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/d7d4bdf3-site-office-037-e1645300946551.webp?v=1786519956", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/fe8d20bf-site-office-043-e1645300967614.jpg?v=1786519954", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/18c25edb-site-office-048-e1645301051218.webp?v=1786519955", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/2745bb82-shipping-container-office-2.webp?v=1786519955", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/f82e59af-A-site-office-04-e1645301158715.webp?v=1786519954", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e95cb78a-A-site-office-040-e1645301132650.webp?v=1786519954", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/4145d2e3-A-site-office-042-e1645301182437.jpg?v=1786519955"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 1000000, sku: "IW-STR-0580" },
@@ -11992,7 +11992,7 @@ export const products: Product[] = [
       "Condition": "Used – Like New, Very Clean",
       "Best for": "High-volume commercial kitchen; Durable catering base; Industrial site canteen kitchen; Festival and event cooking unit; Rugged mobile food prep; Remote crew feeding station",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/881b9544-10ft-container-cafe-3.jpg?v=1786519955", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/cf50d6cb-container-kitchen-2-1.webp?v=1786519954", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/658ac40c-outdoor-container-kitchen-1.webp?v=1786519954", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/d2b0e6b9-container-kitchen-4-1-1.webp?v=1786519954", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/6ba14fcc-container-kitchen-5-1-1.webp?v=1786519955", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/4ece27e4-container-kitchen-6.webp?v=1786519954", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/1d420560-container-kitchen-7.webp?v=1786519955", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/08b96cd1-container-kitchen-8.webp?v=1786519955", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/a9219aa3-container-kitchen-1-1.webp?v=1786519955", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/9c7f6493-container-kitchen-3-1.webp?v=1786519956", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/f912a9cd-container-kitchen-1.webp?v=1786519955"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/cf50d6cb-container-kitchen-2-1.webp?v=1786519954", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/658ac40c-outdoor-container-kitchen-1.webp?v=1786519954", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/d2b0e6b9-container-kitchen-4-1-1.webp?v=1786519954", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/6ba14fcc-container-kitchen-5-1-1.webp?v=1786519955", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/4ece27e4-container-kitchen-6.webp?v=1786519954", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/1d420560-container-kitchen-7.webp?v=1786519955", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/08b96cd1-container-kitchen-8.webp?v=1786519955", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/a9219aa3-container-kitchen-1-1.webp?v=1786519955", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/9c7f6493-container-kitchen-3-1.webp?v=1786519956", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/f912a9cd-container-kitchen-1.webp?v=1786519955", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/881b9544-10ft-container-cafe-3.jpg?v=1786519955"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 440000, sku: "IW-STR-0581" },
@@ -12012,7 +12012,7 @@ export const products: Product[] = [
       "Condition": "Used – Like New, Very Clean",
       "Best for": "Remote workforce housing; Man-camp sleeping quarters; Mine or oilfield crew lodging; Rugged field accommodation; Security or guard housing; Relocatable bunk unit",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/ff7ecfff-container-home-03.jpg?v=1786519955", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/101bc914-container-home-10-1.jpg?v=1786519955", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/bce486d7-container-home-01-1.webp?v=1786519955", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/189e251c-container-home-05-1.webp?v=1786519954", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/bb9dfe0b-container-home-02-1.webp?v=1786519954", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/22d8e565-container-home-04.webp?v=1786519955", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/cdd29eb8-container-home-06.webp?v=1786519955", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/73b6ebf2-container-home-08.webp?v=1786519954", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/d7352636-container-home-12.webp?v=1786519955", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/8c6dd120-container-home-11.webp?v=1786519955"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/101bc914-container-home-10-1.jpg?v=1786519955", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/bce486d7-container-home-01-1.webp?v=1786519955", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/189e251c-container-home-05-1.webp?v=1786519954", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/bb9dfe0b-container-home-02-1.webp?v=1786519954", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/22d8e565-container-home-04.webp?v=1786519955", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/cdd29eb8-container-home-06.webp?v=1786519955", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/73b6ebf2-container-home-08.webp?v=1786519954", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/d7352636-container-home-12.webp?v=1786519955", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/8c6dd120-container-home-11.webp?v=1786519955", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/ff7ecfff-container-home-03.jpg?v=1786519955"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 545000, sku: "IW-STR-0582" },
@@ -12032,7 +12032,7 @@ export const products: Product[] = [
       "Condition": "Used – Like New, Very Clean",
       "Best for": "Heavy-duty jobsite break room; Crew canteen and dining space; Industrial welfare unit; Remote site rest shelter; Shift-change break room; Relocatable staff room",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/410e3fdd-shipping-container-lunch-rooms-001.jpg?v=1786519955", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/abab9e70-shipping-container-lunch-rooms-008.webp?v=1786519955", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e76de3e7-shipping-container-lunch-rooms-002-1.webp?v=1786519955", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/56b875e6-shipping-container-lunch-rooms-005-1.jpg?v=1786519955", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/f3cd3256-shipping-container-lunch-rooms-006-1.jpg?v=1786519955", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/cad6ba9f-shipping-container-lunch-rooms-004-1.webp?v=1786519954", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/b4e96849-shipping-container-lunch-rooms-007.webp?v=1786519954"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/abab9e70-shipping-container-lunch-rooms-008.webp?v=1786519955", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e76de3e7-shipping-container-lunch-rooms-002-1.webp?v=1786519955", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/56b875e6-shipping-container-lunch-rooms-005-1.jpg?v=1786519955", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/f3cd3256-shipping-container-lunch-rooms-006-1.jpg?v=1786519955", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/cad6ba9f-shipping-container-lunch-rooms-004-1.webp?v=1786519954", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/b4e96849-shipping-container-lunch-rooms-007.webp?v=1786519954", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/410e3fdd-shipping-container-lunch-rooms-001.jpg?v=1786519955"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 300000, sku: "IW-STR-0583" },
@@ -12052,7 +12052,7 @@ export const products: Product[] = [
       "Condition": "Used – Like New, Very Clean",
       "Best for": "Heavy-duty portable jobsite building; Relocatable equipment shop; Secure tool and gear storage; Industrial site structure; Rugged inventory unit; Multi-project deployable building",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/a23cc078-cabin17-1.jpg?v=1786519956", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/fcfb937d-cabin170.jpg?v=1786519955", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/9029ba52-cabin171.jpg?v=1786519955", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/2e2f5672-cabin172.jpg?v=1786519955", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/89e3eaf2-cabin173.jpg?v=1786519955", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/929851d5-cabin174.jpg?v=1786519956", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/ea2f1ab5-cabin175.jpg?v=1786519955", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/33c0868a-cabin176.jpg?v=1786519955", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/ac40afc8-cabin177.jpg?v=1786519955", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/253e00f8-cabin178.jpg?v=1786519956"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/fcfb937d-cabin170.jpg?v=1786519955", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/9029ba52-cabin171.jpg?v=1786519955", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/2e2f5672-cabin172.jpg?v=1786519955", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/89e3eaf2-cabin173.jpg?v=1786519955", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/929851d5-cabin174.jpg?v=1786519956", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/ea2f1ab5-cabin175.jpg?v=1786519955", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/33c0868a-cabin176.jpg?v=1786519955", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/ac40afc8-cabin177.jpg?v=1786519955", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/253e00f8-cabin178.jpg?v=1786519956", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/a23cc078-cabin17-1.jpg?v=1786519956"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 1495000, sku: "IW-STR-0584" },
@@ -12073,7 +12073,7 @@ export const products: Product[] = [
       "Dimensions": "21ft x 8ft",
       "Best for": "Custom-length equipment storage; Heavy-duty jobsite container; Modified project storage unit; Secure tool and material housing; Industrial yard storage; Rugged inventory overflow",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/fec7eb5a-cabin186.jpg?v=1786519955", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/3d9e884e-cabin18.jpg?v=1786519954", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/170bc0be-cabin181.jpg?v=1786519955", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/5caa880b-cabin182.jpg?v=1786519955", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/4cc6d4c6-cabin183.jpg?v=1786519955", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/b4bcd621-cabin184.jpg?v=1786519955", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/24315282-cabin185.jpg?v=1786519955"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/3d9e884e-cabin18.jpg?v=1786519954", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/170bc0be-cabin181.jpg?v=1786519955", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/5caa880b-cabin182.jpg?v=1786519955", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/4cc6d4c6-cabin183.jpg?v=1786519955", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/b4bcd621-cabin184.jpg?v=1786519955", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/24315282-cabin185.jpg?v=1786519955", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/fec7eb5a-cabin186.jpg?v=1786519955"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 345000, sku: "IW-STR-0585" },
@@ -12094,7 +12094,7 @@ export const products: Product[] = [
       "Dimensions": "20ft x 8ft",
       "Best for": "High-traffic container restaurant; Durable coffee shop unit; Street food and vending shop; Brewery or taproom outbuilding; Event and festival storefront; Rugged commercial food unit",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/4a69d651-Mobile-Restaurants-Shipping-Container-for-Full-Service-Restaurant-Or-Coffee-Shop.webp?v=1786519951", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/3673767a-Mobile-Restaurants-Shipping-Container-for-Full-Service-Restaurant-Or-Coffee-Shop3.webp?v=1786519951", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/17ef2ec7-Mobile-Restaurants-Shipping-Container-for-Full-Service-Restaurant-Or-Coffee-Shop1.webp?v=1786519951", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/d1d4de05-Mobile-Restaurants-Shipping-Container-for-Full-Service-Restaurant-Or-Coffee-Shop2.webp?v=1786519950", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/318a835c-Mobile-Restaurants-Shipping-Container-for-Full-Service-Restaurant-Or-Coffee-Shop4.webp?v=1786519951", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/34237cf2-Mobile-Restaurants-Shipping-Container-for-Full-Service-Restaurant-Or-Coffee-Shop5.webp?v=1786519950", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/c542e848-Mobile-Restaurants-Shipping-Container-for-Full-Service-Restaurant-Or-Coffee-Shop7.webp?v=1786519951", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/8ac481c6-Mobile-Restaurants-Shipping-Container-for-Full-Service-Restaurant-Or-Coffee-Shop8.webp?v=1786519951"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/3673767a-Mobile-Restaurants-Shipping-Container-for-Full-Service-Restaurant-Or-Coffee-Shop3.webp?v=1786519951", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/17ef2ec7-Mobile-Restaurants-Shipping-Container-for-Full-Service-Restaurant-Or-Coffee-Shop1.webp?v=1786519951", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/d1d4de05-Mobile-Restaurants-Shipping-Container-for-Full-Service-Restaurant-Or-Coffee-Shop2.webp?v=1786519950", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/318a835c-Mobile-Restaurants-Shipping-Container-for-Full-Service-Restaurant-Or-Coffee-Shop4.webp?v=1786519951", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/34237cf2-Mobile-Restaurants-Shipping-Container-for-Full-Service-Restaurant-Or-Coffee-Shop5.webp?v=1786519950", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/c542e848-Mobile-Restaurants-Shipping-Container-for-Full-Service-Restaurant-Or-Coffee-Shop7.webp?v=1786519951", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/8ac481c6-Mobile-Restaurants-Shipping-Container-for-Full-Service-Restaurant-Or-Coffee-Shop8.webp?v=1786519951", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/4a69d651-Mobile-Restaurants-Shipping-Container-for-Full-Service-Restaurant-Or-Coffee-Shop.webp?v=1786519951"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 445000, sku: "IW-STR-0586" },
@@ -12114,7 +12114,7 @@ export const products: Product[] = [
       "Condition": "Used – Like New, Very Clean",
       "Best for": "Compact jobsite gear storage; Heavy-duty tool lockup; Equipment protection; Yard and shop overflow; Secure material storage; Rugged short-term storage",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/45915dc3-16Ft-Storage-Container-With-Roll-Up-Door.webp?v=1786519967", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/8e800976-16Ft-Storage-Container-With-Roll-Up-Door-1-1.webp?v=1786519966", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/821d41c2-97db30f7fc2bb32baaa94630ab78990f.16-Storage-Container-with-Roll-Up-Door-3-800x450-1.webp?v=1786519966"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/8e800976-16Ft-Storage-Container-With-Roll-Up-Door-1-1.webp?v=1786519966", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/821d41c2-97db30f7fc2bb32baaa94630ab78990f.16-Storage-Container-with-Roll-Up-Door-3-800x450-1.webp?v=1786519966", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/45915dc3-16Ft-Storage-Container-With-Roll-Up-Door.webp?v=1786519967"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 115000, sku: "IW-STR-0587" },
@@ -12135,7 +12135,7 @@ export const products: Product[] = [
       "Dimensions": "40ft x 8ft",
       "Best for": "Heavy-duty large-load storage; Tall equipment housing; Industrial inventory storage; Warehouse and yard expansion; Secure material lockup; Rugged long-term storage",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/5019ee95-40ft-wind-and-water-tight.webp?v=1786519966", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/83c8ebb7-40ft-used-hc-8.jpg?v=1786519966"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/83c8ebb7-40ft-used-hc-8.jpg?v=1786519966", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/5019ee95-40ft-wind-and-water-tight.webp?v=1786519966"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 95000, sku: "IW-STR-0588" },
@@ -12176,7 +12176,7 @@ export const products: Product[] = [
       "Condition": "Used – Like New, Very Clean",
       "Best for": "Heavy-duty home heating supply; Backup generator fuel reserve; Farm and ranch fuel storage; Commercial facility fuel; Off-grid property fuel supply; Long-term propane reserve",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/be6b2ab2-buy-500-gallon-propane-tanks-online.jpg?v=1786519966", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/a3ae99f2-buy-500-gallon-propane-tanks-online-1024x766-1.jpg?v=1786519966"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/a3ae99f2-buy-500-gallon-propane-tanks-online-1024x766-1.jpg?v=1786519966", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/be6b2ab2-buy-500-gallon-propane-tanks-online.jpg?v=1786519966"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 100000, sku: "IW-STR-0590" },
@@ -12197,7 +12197,7 @@ export const products: Product[] = [
       "Dimensions": "20ft x 8ft",
       "Best for": "Premium heavy-duty storage; Tall equipment housing; Container conversion projects; Industrial inventory storage; Secure material lockup; Rugged long-term storage",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/97cf1289-6-20ft-one-trip-HC-doors-open-final-960x640-2-600x400-1.jpg?v=1786519967", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/1d8da992-6-20ft-one-trip-HC-Front-final-960x640-2-600x400-1-1.jpg?v=1786519966", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/68d031e8-6-20ft-one-trip-HC-Front-doors-open-final-960x640-1-600x400-1-1.jpg?v=1786519966", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/266d9965-6-20ft-one-trip-HC-final-960x640-1-600x400-1-1.jpg?v=1786519966"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/1d8da992-6-20ft-one-trip-HC-Front-final-960x640-2-600x400-1-1.jpg?v=1786519966", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/68d031e8-6-20ft-one-trip-HC-Front-doors-open-final-960x640-1-600x400-1-1.jpg?v=1786519966", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/266d9965-6-20ft-one-trip-HC-final-960x640-1-600x400-1-1.jpg?v=1786519966", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/97cf1289-6-20ft-one-trip-HC-doors-open-final-960x640-2-600x400-1.jpg?v=1786519967"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 230000, sku: "IW-STR-0591" },
@@ -12217,7 +12217,7 @@ export const products: Product[] = [
       "Condition": "Used – Like New, Very Clean",
       "Best for": "Heavy-duty quick-access storage; Rugged tool and gear lockup; High-turnover material storage; Jobsite equipment protection; Shop and yard storage; Secure roll-up storage",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/b181788b-16ft-shipping-container-with-roll-up-door.webp?v=1786519967", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/4f623082-97db30f7fc2bb32baaa94630ab78990f.16-Storage-Container-with-Roll-Up-Door-3-800x450-1-1.png?v=1786519966", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/62d06b3f-16Ft-Storage-Container-With-Roll-Up-Door-1-2.webp?v=1786519966", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/c7a80405-16Ft-Storage-Container-With-Roll-Up-Door-1.webp?v=1786519966"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/4f623082-97db30f7fc2bb32baaa94630ab78990f.16-Storage-Container-with-Roll-Up-Door-3-800x450-1-1.png?v=1786519966", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/62d06b3f-16Ft-Storage-Container-With-Roll-Up-Door-1-2.webp?v=1786519966", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/c7a80405-16Ft-Storage-Container-With-Roll-Up-Door-1.webp?v=1786519966", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/b181788b-16ft-shipping-container-with-roll-up-door.webp?v=1786519967"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 115000, sku: "IW-STR-0592" },
@@ -12237,7 +12237,7 @@ export const products: Product[] = [
       "Condition": "Used – Like New, Very Clean",
       "Best for": "Heavy-duty home heating supply; Backup generator fuel reserve; Farm and ranch fuel storage; Commercial facility fuel; Off-grid property supply; Long-term above-ground reserve",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/346a5d3a-buy-500-gallon-above-ground-propane-tanks-online.jpg?v=1786519966", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/8ba884e4-buy-500-gallon-above-ground-propane-tanks-online-1024x766-1.jpg?v=1786519966"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/8ba884e4-buy-500-gallon-above-ground-propane-tanks-online-1024x766-1.jpg?v=1786519966", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/346a5d3a-buy-500-gallon-above-ground-propane-tanks-online.jpg?v=1786519966"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 100000, sku: "IW-STR-0593" },
@@ -12258,7 +12258,7 @@ export const products: Product[] = [
       "Dimensions": "40ft x 8ft",
       "Best for": "Heavy-duty bulk storage; Large equipment housing; Industrial material lockup; Warehouse and yard expansion; Secure inventory storage; Rugged long-term storage",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/9f869abe-355-40ft-Used-Container-Doors-Open-960x640-2-600x400-1.jpg?v=1786519966", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/d54f4937-355-40ft-Used-Container-960x640-2-600x400-1-1.jpg?v=1786519966"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/d54f4937-355-40ft-Used-Container-960x640-2-600x400-1-1.jpg?v=1786519966", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/9f869abe-355-40ft-Used-Container-Doors-Open-960x640-2-600x400-1.jpg?v=1786519966"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 125000, sku: "IW-STR-0594" },
@@ -12279,7 +12279,7 @@ export const products: Product[] = [
       "Dimensions": "40ft x 8ft",
       "Best for": "Heavy-duty side-load storage; High-throughput pallet access; Industrial tool and material staging; Event and retail buildouts; Warehouse-style operations; Rugged full-access storage",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/2834f509-FB_IMG_1634847787740.jpg?v=1786519966", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/22b65890-IMG_20211021_215813_730.jpg?v=1786519966", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/9c948d6e-IMG_20211021_215801_962.jpg?v=1786519966", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/f14127f6-FB_IMG_1634847789780.jpg?v=1786519966"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/22b65890-IMG_20211021_215813_730.jpg?v=1786519966", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/9c948d6e-IMG_20211021_215801_962.jpg?v=1786519966", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/f14127f6-FB_IMG_1634847789780.jpg?v=1786519966", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/2834f509-FB_IMG_1634847787740.jpg?v=1786519966"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 320000, sku: "IW-STR-0595" },
@@ -12300,7 +12300,7 @@ export const products: Product[] = [
       "Dimensions": "20ft x 8ft",
       "Best for": "Durable backyard pool; Rental property amenity; Rugged outdoor water feature; Compact residential pool install; Hospitality or resort pool; Design-forward pool shell",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/95032313-h2.jpg?v=1786519966", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/918b294d-h3.webp?v=1786519966", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/7d8f489c-h4.webp?v=1786519966", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/640e46fd-h5.webp?v=1786519966", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/9aad6c78-h6.webp?v=1786519966"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/918b294d-h3.webp?v=1786519966", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/7d8f489c-h4.webp?v=1786519966", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/640e46fd-h5.webp?v=1786519966", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/9aad6c78-h6.webp?v=1786519966", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/95032313-h2.jpg?v=1786519966"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 640000, sku: "IW-STR-0596" },
@@ -12320,7 +12320,7 @@ export const products: Product[] = [
       "Condition": "Used – Like New, Very Clean",
       "Best for": "Large-scale home heating supply; Backup generator fuel reserve; Farm and ranch fuel storage; Underground commercial fuel; Off-grid high-volume supply; Concealed long-term reserve",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e2129e88-buy-1000-gallon-underground-propane-tanks-online.jpg?v=1786519966", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/42195bcb-buy-1000-gallon-underground-propane-tanks-online-1024x768-1.jpg?v=1786519966"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/42195bcb-buy-1000-gallon-underground-propane-tanks-online-1024x768-1.jpg?v=1786519966", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e2129e88-buy-1000-gallon-underground-propane-tanks-online.jpg?v=1786519966"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 95000, sku: "IW-STR-0597" },
@@ -12362,7 +12362,7 @@ export const products: Product[] = [
       "Dimensions": "20ft x 8ft",
       "Best for": "Heavy-duty cold storage; Frozen inventory backup; Industrial food and beverage storage; Event and festival refrigeration; Cold-chain overflow capacity; Rugged temperature-controlled unit",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/8b7b8a30-20ft-new-reefer.jpg?v=1786519966", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/299cb2d2-TRS-openside.jpg?v=1786519966", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/8e8e8193-TRS-frame-insulate-panel.jpg?v=1786519966"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/299cb2d2-TRS-openside.jpg?v=1786519966", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/8e8e8193-TRS-frame-insulate-panel.jpg?v=1786519966", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/8b7b8a30-20ft-new-reefer.jpg?v=1786519966"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 520000, sku: "IW-STR-0599" },
@@ -12403,7 +12403,7 @@ export const products: Product[] = [
       "Dimensions": "20ft x 8ft",
       "Best for": "Heavy-duty side-load storage; High-throughput pallet access; Industrial tool and material staging; Event and retail buildouts; Warehouse-style operations; Rugged full-access storage",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/0f5a43b8-TRS-openside4.jpg?v=1786519966", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/59ae8c09-TRS-openside2.jpg?v=1786519966", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/039e1959-TRS-openside.jpg?v=1786519967"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/59ae8c09-TRS-openside2.jpg?v=1786519966", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/039e1959-TRS-openside.jpg?v=1786519967", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/0f5a43b8-TRS-openside4.jpg?v=1786519966"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 230000, sku: "IW-STR-0601" },
@@ -12444,7 +12444,7 @@ export const products: Product[] = [
       "Dimensions": "20ft x 8ft",
       "Best for": "Heavy-duty crane loading; Oversized machinery storage; Industrial project cargo; Tall equipment housing; Construction material handling; Rugged top-access storage",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/45bbe6bc-20-HT-OT-New.jpg?v=1786519966", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/0a0837b2-20-hardtop-opentop-roof.jpg?v=1786519966", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e595e1b8-20ft-New-hardtop-opentop-Roof.jpg?v=1786519966", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e9823310-20ft-Hardtop-Opentop-lockbar.jpg?v=1786519966"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/0a0837b2-20-hardtop-opentop-roof.jpg?v=1786519966", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e595e1b8-20ft-New-hardtop-opentop-Roof.jpg?v=1786519966", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e9823310-20ft-Hardtop-Opentop-lockbar.jpg?v=1786519966", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/45bbe6bc-20-HT-OT-New.jpg?v=1786519966"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 230000, sku: "IW-STR-0603" },
@@ -12465,7 +12465,7 @@ export const products: Product[] = [
       "Dimensions": "40ft x 8ft",
       "Best for": "Durable large backyard pool; Resort and rental amenity; Rugged outdoor water feature; Larger residential pool install; Hospitality or commercial pool; Design-forward pool shell",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/2ca62906-u9.jpg?v=1786519963", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/5f8808bd-u6.webp?v=1786519963", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/c2d2ba53-u4.webp?v=1786519962", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/38883723-u3-1.webp?v=1786519964", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/894bdf54-u2-1.webp?v=1786519964", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/a7d1d311-u5.jpg?v=1786519962", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e60cbb91-u1.webp?v=1786519964", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/c2bc0fd0-u7.webp?v=1786519966"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/5f8808bd-u6.webp?v=1786519963", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/c2d2ba53-u4.webp?v=1786519962", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/38883723-u3-1.webp?v=1786519964", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/894bdf54-u2-1.webp?v=1786519964", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/a7d1d311-u5.jpg?v=1786519962", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e60cbb91-u1.webp?v=1786519964", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/c2bc0fd0-u7.webp?v=1786519966", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/2ca62906-u9.jpg?v=1786519963"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 960000, sku: "IW-STR-0604" },
@@ -12485,7 +12485,7 @@ export const products: Product[] = [
       "Condition": "Used – Like New, Very Clean",
       "Best for": "Heavy-duty jobsite workshop; Field repair and fabrication shop; Equipment maintenance bay; Remote-site work building; Enclosed assembly space; Relocatable shop unit",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/ed849554-workshop-020-e1645298571452.jpg?v=1786519966", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/d4b3bf86-workshop-023-e1645298633761-1.webp?v=1786519966", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/669fd6fd-workshop-025-e1645298724788-1.webp?v=1786519966", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e062afbb-workshop-026-e1645298760303-1.webp?v=1786519967", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/9b8f9b4f-workshop-032-e1645298798920-1.webp?v=1786519966", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/4d3fe467-A-workshop-5-e1645299119366.webp?v=1786519966", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/359bbbf9-A-workshop-6-e1645299180772.webp?v=1786519966", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/682ae594-workshop-012-e1645299379541.webp?v=1786519966", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/232703aa-workshop-009-e1645299410991.webp?v=1786519966", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/738089b5-workshop-015-e1645299433562.webp?v=1786519966", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/21e2fe46-workshop-014-e1645299459996.webp?v=1786519966", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/4620ca60-workshop-016-e1645299482430.webp?v=1786519966"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/d4b3bf86-workshop-023-e1645298633761-1.webp?v=1786519966", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/669fd6fd-workshop-025-e1645298724788-1.webp?v=1786519966", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e062afbb-workshop-026-e1645298760303-1.webp?v=1786519967", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/9b8f9b4f-workshop-032-e1645298798920-1.webp?v=1786519966", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/4d3fe467-A-workshop-5-e1645299119366.webp?v=1786519966", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/359bbbf9-A-workshop-6-e1645299180772.webp?v=1786519966", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/682ae594-workshop-012-e1645299379541.webp?v=1786519966", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/232703aa-workshop-009-e1645299410991.webp?v=1786519966", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/738089b5-workshop-015-e1645299433562.webp?v=1786519966", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/21e2fe46-workshop-014-e1645299459996.webp?v=1786519966", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/4620ca60-workshop-016-e1645299482430.webp?v=1786519966", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/ed849554-workshop-020-e1645298571452.jpg?v=1786519966"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 135000, sku: "IW-STR-0605" },
@@ -12506,7 +12506,7 @@ export const products: Product[] = [
       "Dimensions": "20ft x 8ft",
       "Best for": "Heavy-duty hazardous waste storage; Regulated-material containment; Industrial chemical storage; Side-access material handling; Compliant jobsite waste storage; Rugged secure containment",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/24ad2460-20_E2_80_B2-hazardous-waste-container-2.jpg?v=1786519962", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/be7684ff-20_E2_80_B2-hazardous-waste-container.jpg?v=1786519963", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/b29b2ec5-20-ft-Slidding-door-container-5.jpg?v=1786519963", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/30fb80e9-20_E2_80_B2-hazardous-waste-container-1.jpg?v=1786519963", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/3c491eac-20_E2_80_B2-hazardous-waste-container-3.jpg?v=1786519962", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/a4cbd69b-20_E2_80_B2-hazardous-waste-container-4.jpg?v=1786519963", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/084d87bf-20_E2_80_B2-hazardous-waste-container-5.jpg?v=1786519962", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/f2ee2c82-20_E2_80_B2-hazardous-waste-container-6.jpg?v=1786519963", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/59b83870-20_E2_80_B2-hazardous-waste-container-7.jpg?v=1786519963"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/be7684ff-20_E2_80_B2-hazardous-waste-container.jpg?v=1786519963", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/b29b2ec5-20-ft-Slidding-door-container-5.jpg?v=1786519963", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/30fb80e9-20_E2_80_B2-hazardous-waste-container-1.jpg?v=1786519963", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/3c491eac-20_E2_80_B2-hazardous-waste-container-3.jpg?v=1786519962", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/a4cbd69b-20_E2_80_B2-hazardous-waste-container-4.jpg?v=1786519963", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/084d87bf-20_E2_80_B2-hazardous-waste-container-5.jpg?v=1786519962", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/f2ee2c82-20_E2_80_B2-hazardous-waste-container-6.jpg?v=1786519963", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/59b83870-20_E2_80_B2-hazardous-waste-container-7.jpg?v=1786519963", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/24ad2460-20_E2_80_B2-hazardous-waste-container-2.jpg?v=1786519962"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 200000, sku: "IW-STR-0606" },
@@ -12526,7 +12526,7 @@ export const products: Product[] = [
       "Condition": "Used – Like New, Very Clean",
       "Best for": "Rugged site office; Secure jobsite storage; Heavy-duty equipment protection; Long-term yard storage; Contractor operations base; Tool and materials lockup",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/992df267-245-2M-Green_Store_Front_Open-960x640-1.jpg?v=1786519963", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/b146daf9-245-Space-Day2-2.5.18-2M-Green_Store_Detail4-960x640-1.jpg?v=1786519963", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/a9892cd4-245-Space-Day2-2.5.18-2M-Green_Store_Detail2-960x640-1.jpg?v=1786519962", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/cbd8a37b-245-Space-Day2-2.5.18-2M-Green_Store_Detail1-960x640-1.jpg?v=1786519963"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/b146daf9-245-Space-Day2-2.5.18-2M-Green_Store_Detail4-960x640-1.jpg?v=1786519963", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/a9892cd4-245-Space-Day2-2.5.18-2M-Green_Store_Detail2-960x640-1.jpg?v=1786519962", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/cbd8a37b-245-Space-Day2-2.5.18-2M-Green_Store_Detail1-960x640-1.jpg?v=1786519963", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/992df267-245-2M-Green_Store_Front_Open-960x640-1.jpg?v=1786519963"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 80000, sku: "IW-STR-0607" },
@@ -12547,7 +12547,7 @@ export const products: Product[] = [
       "Dimensions": "20ft x 8ft",
       "Best for": "Hazardous material containment; Drum and chemical lockup; Heavy-duty jobsite storage; Secure inventory overflow; Yard equipment protection; Regulated material storage",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/465f06d3-628-8ft-open-mesh-floor-2-600x450-1.png?v=1786519963", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/cf2c0472-628-8ft-Open-Mesh-Floor-Bunded-960x640-1-600x400-1-1.jpg?v=1786519962"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/cf2c0472-628-8ft-Open-Mesh-Floor-Bunded-960x640-1-600x400-1-1.jpg?v=1786519962", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/465f06d3-628-8ft-open-mesh-floor-2-600x450-1.png?v=1786519963"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 590000, sku: "IW-STR-0608" },
@@ -12588,7 +12588,7 @@ export const products: Product[] = [
       "Dimensions": "20ft x 8ft",
       "Best for": "Heavy IBC tote storage; Bulk liquid container storage; Rugged jobsite storage; Secure equipment lockup; Yard inventory protection; Industrial material storage",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/3c110294-20-ft-Slidding-door-container-4.jpg?v=1786519963", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/5f9a8d05-20-ft-Slidding-door-container-1.jpg?v=1786519962", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/a060593c-20-ft-Slidding-door-container-2.jpg?v=1786519964", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/3f6487c0-20-ft-Slidding-door-container-3.jpg?v=1786519962", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/39443a26-20-ft-Slidding-door-container-5.jpg?v=1786519964", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/76b4f481-20-ft-Slidding-door-container-6.jpg?v=1786519964", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/d42ebe34-20-ft-Slidding-door-container-7.jpg?v=1786519963", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/6494c70d-20-ft-Slidding-door-container.jpg?v=1786519964"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/5f9a8d05-20-ft-Slidding-door-container-1.jpg?v=1786519962", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/a060593c-20-ft-Slidding-door-container-2.jpg?v=1786519964", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/3f6487c0-20-ft-Slidding-door-container-3.jpg?v=1786519962", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/39443a26-20-ft-Slidding-door-container-5.jpg?v=1786519964", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/76b4f481-20-ft-Slidding-door-container-6.jpg?v=1786519964", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/d42ebe34-20-ft-Slidding-door-container-7.jpg?v=1786519963", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/6494c70d-20-ft-Slidding-door-container.jpg?v=1786519964", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/3c110294-20-ft-Slidding-door-container-4.jpg?v=1786519963"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 225000, sku: "IW-STR-0610" },
@@ -12629,7 +12629,7 @@ export const products: Product[] = [
       "Dimensions": "40ft x 8ft",
       "Best for": "Heavy-duty jobsite storage; Bulk equipment protection; Secure yard storage; Industrial inventory overflow; Long-term material storage; Contractor gear lockup",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/4e20183e-345-Portable-Space-40FT-Hire-final-960x640-1-600x400-1.jpg?v=1786519962", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/3d1771ef-345-Portable-Space-40FT-Hire-doors-open2-final-960x640-2-600x400-1-1.jpg?v=1786519962", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/29fd1270-345-Portable-Space-40FT-Hire-front-final-960x640-2-600x400-1-1.jpg?v=1786519963", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/18ddeb0d-355-40ft-x-8ft-used-container-cut-out-960x640-2-1-600x400-1-1.jpg?v=1786519962"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/3d1771ef-345-Portable-Space-40FT-Hire-doors-open2-final-960x640-2-600x400-1-1.jpg?v=1786519962", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/29fd1270-345-Portable-Space-40FT-Hire-front-final-960x640-2-600x400-1-1.jpg?v=1786519963", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/18ddeb0d-355-40ft-x-8ft-used-container-cut-out-960x640-2-1-600x400-1-1.jpg?v=1786519962", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/4e20183e-345-Portable-Space-40FT-Hire-final-960x640-1-600x400-1.jpg?v=1786519962"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 170000, sku: "IW-STR-0612" },
@@ -12670,7 +12670,7 @@ export const products: Product[] = [
       "Dimensions": "40ft x 8ft",
       "Best for": "Industrial blast freezing; Deep-frozen inventory storage; Commercial food cold storage; Frozen goods backup capacity; Seasonal cold storage surge; Critical inventory protection",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/6719d51f-dc1023c0baa0ab2be4f25b0b183f7d42.40ft-blast-freezer-container_0-1.webp?v=1786519963", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/4d0be60b-fe95417d45ec60c3e3d1ad9f4ebc2f91.40ft-blast-freezer-container_0-1.webp?v=1786519962", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/ab52eda1-40039HC-blastfreezer-2_2.jpg?v=1786519964"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/4d0be60b-fe95417d45ec60c3e3d1ad9f4ebc2f91.40ft-blast-freezer-container_0-1.webp?v=1786519962", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/ab52eda1-40039HC-blastfreezer-2_2.jpg?v=1786519964", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/6719d51f-dc1023c0baa0ab2be4f25b0b183f7d42.40ft-blast-freezer-container_0-1.webp?v=1786519963"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 605000, sku: "IW-STR-0614" },
@@ -12690,7 +12690,7 @@ export const products: Product[] = [
       "Condition": "Used – Like New, Very Clean",
       "Best for": "Jobsite security checkpoint; Gate and entrance post; Industrial access control; Yard attendant shelter; Parking control booth; Manned site monitoring",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/ffb3dd61-880-6x4-S_hut-1-480x320-2.jpg?v=1786519962", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/6e2feec7-880-6x4-S_hut-inside-resized-960x640-1.jpg?v=1786519962"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/6e2feec7-880-6x4-S_hut-inside-resized-960x640-1.jpg?v=1786519962", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/ffb3dd61-880-6x4-S_hut-1-480x320-2.jpg?v=1786519962"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 235000, sku: "IW-STR-0615" },
@@ -12711,7 +12711,7 @@ export const products: Product[] = [
       "Dimensions": "21.3ft x 7.5ft",
       "Best for": "Rugged site office; Jobsite meeting room; Contractor workspace; Facility project office; Temporary staff quarters; On-site operations base",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/7c5488c2-602-6m-flatpack-cabin-1-1-960x640-1.jpg?v=1786519962", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/c3bcfdfc-602-flatpack-cabin-delivered-1-960x640-1.jpg?v=1786519963", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/59c0db66-602-6m-flatpack-cabin-2-1-960x640-1.jpg?v=1786519962", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/88d15566-602-flatpack-cabin-first-stage-being-built-1-960x640-1.jpg?v=1786519963"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/c3bcfdfc-602-flatpack-cabin-delivered-1-960x640-1.jpg?v=1786519963", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/59c0db66-602-6m-flatpack-cabin-2-1-960x640-1.jpg?v=1786519962", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/88d15566-602-flatpack-cabin-first-stage-being-built-1-960x640-1.jpg?v=1786519963", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/7c5488c2-602-6m-flatpack-cabin-1-1-960x640-1.jpg?v=1786519962"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 330000, sku: "IW-STR-0616" },
@@ -12731,7 +12731,7 @@ export const products: Product[] = [
       "Condition": "Used – Like New, Very Clean",
       "Best for": "Rugged single-bay shelving; Heavy tool and parts storage; Jobsite container upgrade; Warehouse racking; Yard storage organization; Inventory access improvement",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/008aea90-container-racking-fastfit-960x640-1-600x400-1.jpg?v=1786519962", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/b91815c3-diagram-fastfit-racking-for-10ft-960x681-1-600x426-1-1.jpg?v=1786519962"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/b91815c3-diagram-fastfit-racking-for-10ft-960x681-1-600x426-1-1.jpg?v=1786519962", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/008aea90-container-racking-fastfit-960x640-1-600x400-1.jpg?v=1786519962"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 20000, sku: "IW-STR-0617" },
@@ -12751,7 +12751,7 @@ export const products: Product[] = [
       "Condition": "Used – Like New, Very Clean",
       "Best for": "Compact jobsite storage; Tight-space equipment lockup; Secure tool storage; Small-yard storage; Residential secure store; Contractor gear protection",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/9a368118-12-8ft-Dark-Blue-container-open-final-960x640-2-600x400-1.jpg?v=1786519963", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/149f15a2-12-8ft-Dark-Blue-container-final-960x640-1-600x400-1-1.jpg?v=1786519963", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/67081f72-12-8ft-Dark-Blue-container-open-final-960x640-1-600x400-1-1.jpg?v=1786519962"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/149f15a2-12-8ft-Dark-Blue-container-final-960x640-1-600x400-1-1.jpg?v=1786519963", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/67081f72-12-8ft-Dark-Blue-container-open-final-960x640-1-600x400-1-1.jpg?v=1786519962", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/9a368118-12-8ft-Dark-Blue-container-open-final-960x640-2-600x400-1.jpg?v=1786519963"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 115000, sku: "IW-STR-0618" },
@@ -12792,7 +12792,7 @@ export const products: Product[] = [
       "Dimensions": "40ft x 8ft",
       "Best for": "Heavy-duty jobsite storage; Bulk equipment protection; Secure yard storage; Industrial inventory overflow; Long-term material storage; Contractor gear lockup",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/3468aabc-s-l500-14-1.jpg?v=1786519962", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/f2630ffa-s-l500-15-2.jpg?v=1786519962", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/54b075b8-s-l500-9-5.jpg?v=1786519962"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/f2630ffa-s-l500-15-2.jpg?v=1786519962", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/54b075b8-s-l500-9-5.jpg?v=1786519962", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/3468aabc-s-l500-14-1.jpg?v=1786519962"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 170000, sku: "IW-STR-0620" },

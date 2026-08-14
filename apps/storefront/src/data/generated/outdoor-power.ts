@@ -54,7 +54,7 @@ export const products: Product[] = [
       "Condition": "New",
       "Best for": "Industrial voltage conversion; Heavy machinery power supply; Continuous-duty distribution; Motor supply matching; Facility electrical systems; Commercial power conversion",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/b6e66bf3-new-transformer-230v-460v-scaled-1.png?v=1786519947", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/d4f2660d-new-transformer-230v-460v-1024x576-1.png?v=1786519947"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/d4f2660d-new-transformer-230v-460v-1024x576-1.png?v=1786519947", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/b6e66bf3-new-transformer-230v-460v-scaled-1.png?v=1786519947"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 200000, sku: "IW-PWR-0003" },
@@ -74,7 +74,7 @@ export const products: Product[] = [
       "Condition": "Used – Like New, Very Clean",
       "Best for": "Industrial voltage conversion; Three-phase machinery power; Continuous-duty distribution; Motor load supply; Commercial power feed; Facility electrical systems",
     },
-    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/bf1a88be-buy-30-kva-three-phase-transformer-scaled-1.png?v=1786519947", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/7d6b1ec2-buy-30-kva-three-phase-transformer-1024x576-1.png?v=1786519947"],
+    images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/7d6b1ec2-buy-30-kva-three-phase-transformer-1024x576-1.png?v=1786519947", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/bf1a88be-buy-30-kva-three-phase-transformer-scaled-1.png?v=1786519947"],
     oversized: true,
     offers: {
       US: { available: true, priceMinor: 225000, sku: "IW-PWR-0004" },
