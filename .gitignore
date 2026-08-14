@@ -28,8 +28,3 @@ npm-debug.log*
 apps/storefront/scripts/products.json
 .hostingerkey
 .gcp-sa.json
-
-# service accounts + registry token (hardened)
-.gsc-sa.json
-*-sa.json
-.npmrc

@@ -28,6 +28,7 @@ export function productImage(product: Product): string {
  */
 export function productImages(product: Product): string[] {
   const hero = productImage(product);
+  if (hero.startsWith("http")) return product.images.filter((u) => u && !u.endsWith(".svg"));
   if (hero.endsWith(".svg")) return [hero];
   const extras = (GALLERY_EXTRA[product.slug] ?? []).map(
     (n) => `/img/products/${product.slug}-${n}.jpg`,

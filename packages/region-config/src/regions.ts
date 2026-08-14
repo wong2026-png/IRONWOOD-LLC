@@ -96,14 +96,14 @@ const EU: RegionConfig = {
     ],
   },
   contact: {
-    phone: "+49 176 89800462",
+    phone: "",
     whatsapp: "",
     email: "sales@ironwoodequipeu.com",
     hours: "Mon–Fri, 9am–6pm CET",
   },
   business: {
     legalName: "Ironwood Equipment LLC",
-    addressLines: ["Mittelweg 14", "20149 Hamburg", "Germany"],
+    addressLines: ["5199 Wheeler Way", "Hurricane, UT 84737", "United States"],
     taxId: "",
     taxIdLabel: "EIN",
     paymentTermsDays: 7,
