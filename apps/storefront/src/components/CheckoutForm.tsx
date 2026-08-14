@@ -297,6 +297,12 @@ export function CheckoutForm({
         </select>
       )}
 
+      {!quoteOnly && (
+        <p style={{ fontSize: 13, lineHeight: 1.5, color: "var(--muted)", margin: "2px 0 12px", padding: "10px 12px", background: "var(--bg-2)", border: "1px solid var(--line)", borderRadius: 8 }}>
+          <b style={{ color: "var(--text)" }}>Direct Bank Transfer is our preferred payment</b> — fastest to clear and fee-free. Place your order to receive an itemized invoice with ACH / wire details. PayPal and card are also accepted below.
+        </p>
+      )}
+
       {error && <p style={{ color: "#ff6b6b" }}>{error}</p>}
 
       <button className="btn" type="submit" disabled={submitting}>

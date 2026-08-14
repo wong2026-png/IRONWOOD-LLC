@@ -56,7 +56,11 @@ export function buildMerchantFeed(
   for (const p of productsForRegion(products, region.code)) {
     // Google Shopping prohibits motor vehicles — powersports and (agricultural)
     // compact tractors both get classified as vehicles and disapproved.
-    if (p.groupSlug === "powersports" || p.subcategorySlug === "compact-tractors")
+    if (
+      p.groupSlug === "powersports" ||
+      p.groupSlug === "trailers-towables" || // motor-vehicle policy — sold on-site, not Google Shopping
+      p.subcategorySlug === "compact-tractors"
+    )
       continue;
     const offer = p.offers[region.code]!;
     if (offer.quoteOnly || offer.priceMinor === undefined) {

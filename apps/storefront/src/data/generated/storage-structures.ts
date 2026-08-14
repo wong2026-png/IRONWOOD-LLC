@@ -18,9 +18,9 @@ export const products: Product[] = [
     images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/b67d1839-48Ft-x-10Ft-Jackleg-Office-Cabin-1.webp?v=1786519871"],
     oversized: true,
     offers: {
-      US: { available: true, priceMinor: 1495000, sku: "IW-STR-0001" },
-      EU: { available: true, priceMinor: 1290000, sku: "IW-STR-0001" },
-      AU: { available: true, priceMinor: 2110000, sku: "IW-STR-0001" },
+      US: { available: true, priceMinor: 1495000, sku: "IW-STR-0001", outOfStock: true },
+      EU: { available: true, priceMinor: 1290000, sku: "IW-STR-0001", outOfStock: true },
+      AU: { available: true, priceMinor: 2110000, sku: "IW-STR-0001", outOfStock: true },
     },
   },
   {
@@ -121,9 +121,9 @@ export const products: Product[] = [
     images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/a924318c-3-Bay-Anti-Vandal-Modular-Building-1-1.webp?v=1786519867", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/e87dbaed-3-Bay-Anti-Vandal-Modular-Building-2-1.webp?v=1786519868", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/dbc13e88-3-Bay-Anti-Vandal-Modular-Building.webp?v=1786519867"],
     oversized: true,
     offers: {
-      US: { available: true, priceMinor: 4000000, sku: "IW-STR-0006" },
-      EU: { available: true, priceMinor: 3460000, sku: "IW-STR-0006" },
-      AU: { available: true, priceMinor: 5650000, sku: "IW-STR-0006" },
+      US: { available: true, priceMinor: 4000000, sku: "IW-STR-0006", outOfStock: true },
+      EU: { available: true, priceMinor: 3460000, sku: "IW-STR-0006", outOfStock: true },
+      AU: { available: true, priceMinor: 5650000, sku: "IW-STR-0006", outOfStock: true },
     },
   },
   {
@@ -162,9 +162,9 @@ export const products: Product[] = [
     images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/ad6c2d20-3-Bay-Compliant-Modular-Building3.webp?v=1786519866", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/dc4771c1-3-Bay-Compliant-Modular-Building1.webp?v=1786519867", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/05bdad54-3-Bay-Compliant-Modular-Building-1.webp?v=1786519867"],
     oversized: true,
     offers: {
-      US: { available: true, priceMinor: 4800000, sku: "IW-STR-0008" },
-      EU: { available: true, priceMinor: 4150000, sku: "IW-STR-0008" },
-      AU: { available: true, priceMinor: 6780000, sku: "IW-STR-0008" },
+      US: { available: true, priceMinor: 4800000, sku: "IW-STR-0008", outOfStock: true },
+      EU: { available: true, priceMinor: 4150000, sku: "IW-STR-0008", outOfStock: true },
+      AU: { available: true, priceMinor: 6780000, sku: "IW-STR-0008", outOfStock: true },
     },
   },
   {
@@ -222,9 +222,9 @@ export const products: Product[] = [
     images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/18e73191-6-Bay-Euro-Modular-Building1-1.webp?v=1786519867", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/7ba185aa-6-Bay-Euro-Modular-Building3-1.webp?v=1786519867", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/7f001018-6-Bay-Euro-Modular-Building-1.webp?v=1786519868"],
     oversized: true,
     offers: {
-      US: { available: true, priceMinor: 3600000, sku: "IW-STR-0011" },
-      EU: { available: true, priceMinor: 3110000, sku: "IW-STR-0011" },
-      AU: { available: true, priceMinor: 5085000, sku: "IW-STR-0011" },
+      US: { available: true, priceMinor: 3600000, sku: "IW-STR-0011", outOfStock: true },
+      EU: { available: true, priceMinor: 3110000, sku: "IW-STR-0011", outOfStock: true },
+      AU: { available: true, priceMinor: 5085000, sku: "IW-STR-0011", outOfStock: true },
     },
   },
   {
@@ -425,9 +425,9 @@ export const products: Product[] = [
     images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/8cfe8250-Refurbished-3-Bay-Modular-Building-1.webp?v=1786519866"],
     oversized: true,
     offers: {
-      US: { available: true, priceMinor: 2280000, sku: "IW-STR-0021" },
-      EU: { available: true, priceMinor: 1970000, sku: "IW-STR-0021" },
-      AU: { available: true, priceMinor: 3220000, sku: "IW-STR-0021" },
+      US: { available: true, priceMinor: 2280000, sku: "IW-STR-0021", outOfStock: true },
+      EU: { available: true, priceMinor: 1970000, sku: "IW-STR-0021", outOfStock: true },
+      AU: { available: true, priceMinor: 3220000, sku: "IW-STR-0021", outOfStock: true },
     },
   },
   {
@@ -4484,9 +4484,9 @@ export const products: Product[] = [
     images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/82b4133a-H499cba2e2a3f43e2bc27c1d8c5f37591R.webp?v=1786519906", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/cd1e1f36-H738cab16398d4b71a5ceeec58dd380805.webp?v=1786519907", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/efe3b13d-H28512e4baa0949729343a260452a141cU.webp?v=1786519906", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/5be88427-Cube-Shipping-Carbon-Steel-Container.webp?v=1786519906"],
     oversized: true,
     offers: {
-      US: { available: true, priceMinor: 1400000, sku: "IW-STR-0218" },
-      EU: { available: true, priceMinor: 1210000, sku: "IW-STR-0218" },
-      AU: { available: true, priceMinor: 1975000, sku: "IW-STR-0218" },
+      US: { available: true, priceMinor: 1400000, sku: "IW-STR-0218", outOfStock: true },
+      EU: { available: true, priceMinor: 1210000, sku: "IW-STR-0218", outOfStock: true },
+      AU: { available: true, priceMinor: 1975000, sku: "IW-STR-0218", outOfStock: true },
     },
   },
   {
@@ -4712,9 +4712,9 @@ export const products: Product[] = [
     images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/7163bb52-WhatsApp-Image-2024-01-04-at-18.16.48_a59ed787-800x778-1.webp?v=1786519906", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/0d7c6623-WhatsApp-Image-2024-01-04-at-18.16.48_71c7767f-800x785-1.webp?v=1786519906", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/55ebfe3c-WhatsApp-Image-2024-01-04-at-18.16.48_8153012b-800x792-1.webp?v=1786519907"],
     oversized: true,
     offers: {
-      US: { available: true, priceMinor: 1440000, sku: "IW-STR-0229" },
-      EU: { available: true, priceMinor: 1245000, sku: "IW-STR-0229" },
-      AU: { available: true, priceMinor: 2035000, sku: "IW-STR-0229" },
+      US: { available: true, priceMinor: 1440000, sku: "IW-STR-0229", outOfStock: true },
+      EU: { available: true, priceMinor: 1245000, sku: "IW-STR-0229", outOfStock: true },
+      AU: { available: true, priceMinor: 2035000, sku: "IW-STR-0229", outOfStock: true },
     },
   },
   {
@@ -4774,9 +4774,9 @@ export const products: Product[] = [
     images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/4654629f-1021-Internal-View-A-960x640-1-800x533-1.jpg?v=1786519906", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/7c0af328-1021-Second-Unit-Lift-960x640-1-800x533-1.jpg?v=1786519906", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/06489547-1021-Seventh-Unit-In-Position-960x640-1-800x533-1.jpg?v=1786519906", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/d821ce64-1021-Fifth-Unit-In-Position-960x640-1-800x533-1.jpg?v=1786519906"],
     oversized: true,
     offers: {
-      US: { available: true, priceMinor: 4160000, sku: "IW-STR-0232" },
-      EU: { available: true, priceMinor: 3595000, sku: "IW-STR-0232" },
-      AU: { available: true, priceMinor: 5875000, sku: "IW-STR-0232" },
+      US: { available: true, priceMinor: 4160000, sku: "IW-STR-0232", outOfStock: true },
+      EU: { available: true, priceMinor: 3595000, sku: "IW-STR-0232", outOfStock: true },
+      AU: { available: true, priceMinor: 5875000, sku: "IW-STR-0232", outOfStock: true },
     },
   },
   {
@@ -4794,9 +4794,9 @@ export const products: Product[] = [
     images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/dc7874ff-007-creeting-school-new-building-rear-view-960x640-1-800x533-1.jpg?v=1786519906", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/86fc3efa-007-exterior-view-school-classroom-modular-960x640-1-800x533-1.jpg?v=1786519907", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/eedf1254-007-school-modular-classroom-external-960x640-1-800x533-1.jpg?v=1786519906", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/588c59c1-007-creeting-school-classroom-960x640-1-800x533-1.jpg?v=1786519906"],
     oversized: true,
     offers: {
-      US: { available: true, priceMinor: 3840000, sku: "IW-STR-0233" },
-      EU: { available: true, priceMinor: 3320000, sku: "IW-STR-0233" },
-      AU: { available: true, priceMinor: 5420000, sku: "IW-STR-0233" },
+      US: { available: true, priceMinor: 3840000, sku: "IW-STR-0233", outOfStock: true },
+      EU: { available: true, priceMinor: 3320000, sku: "IW-STR-0233", outOfStock: true },
+      AU: { available: true, priceMinor: 5420000, sku: "IW-STR-0233", outOfStock: true },
     },
   },
   {
@@ -4814,9 +4814,9 @@ export const products: Product[] = [
     images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/073bacb8-006-modular-building-meeting-room-960x640-1-800x533-1.jpg?v=1786519906", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/3d892d9c-006-modular-building-offices-960x640-1-800x533-1.jpg?v=1786519907", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/26a186b6-006-modular-office-building-960x640-1-800x533-1.jpg?v=1786519907", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/b967de3a-006-modular-building-kitchen-960x640-1-800x533-1.jpg?v=1786519906"],
     oversized: true,
     offers: {
-      US: { available: true, priceMinor: 5600000, sku: "IW-STR-0234" },
-      EU: { available: true, priceMinor: 4840000, sku: "IW-STR-0234" },
-      AU: { available: true, priceMinor: 7905000, sku: "IW-STR-0234" },
+      US: { available: true, priceMinor: 5600000, sku: "IW-STR-0234", outOfStock: true },
+      EU: { available: true, priceMinor: 4840000, sku: "IW-STR-0234", outOfStock: true },
+      AU: { available: true, priceMinor: 7905000, sku: "IW-STR-0234", outOfStock: true },
     },
   },
   {
@@ -5104,9 +5104,9 @@ export const products: Product[] = [
     images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/13908c8c-923-48ft-x-10ft-Jackleg-Cabin-960x640-1-300x200-1.jpg?v=1786519914"],
     oversized: true,
     offers: {
-      US: { available: true, priceMinor: 1575000, sku: "IW-STR-0248" },
-      EU: { available: true, priceMinor: 1360000, sku: "IW-STR-0248" },
-      AU: { available: true, priceMinor: 2225000, sku: "IW-STR-0248" },
+      US: { available: true, priceMinor: 1575000, sku: "IW-STR-0248", outOfStock: true },
+      EU: { available: true, priceMinor: 1360000, sku: "IW-STR-0248", outOfStock: true },
+      AU: { available: true, priceMinor: 2225000, sku: "IW-STR-0248", outOfStock: true },
     },
   },
   {
@@ -5268,9 +5268,9 @@ export const products: Product[] = [
     images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/dffcc860-modular-classroom-building-610-1-1.jpg?v=1786519914"],
     oversized: true,
     offers: {
-      US: { available: true, priceMinor: 2440000, sku: "IW-STR-0256" },
-      EU: { available: true, priceMinor: 2110000, sku: "IW-STR-0256" },
-      AU: { available: true, priceMinor: 3445000, sku: "IW-STR-0256" },
+      US: { available: true, priceMinor: 2440000, sku: "IW-STR-0256", outOfStock: true },
+      EU: { available: true, priceMinor: 2110000, sku: "IW-STR-0256", outOfStock: true },
+      AU: { available: true, priceMinor: 3445000, sku: "IW-STR-0256", outOfStock: true },
     },
   },
   {
@@ -10540,9 +10540,9 @@ export const products: Product[] = [
     images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/43e58202-modular-classroom-building-610-1.jpg?v=1786519943"],
     oversized: true,
     offers: {
-      US: { available: true, priceMinor: 2440000, sku: "IW-STR-0513" },
-      EU: { available: true, priceMinor: 2110000, sku: "IW-STR-0513" },
-      AU: { available: true, priceMinor: 3445000, sku: "IW-STR-0513" },
+      US: { available: true, priceMinor: 2440000, sku: "IW-STR-0513", outOfStock: true },
+      EU: { available: true, priceMinor: 2110000, sku: "IW-STR-0513", outOfStock: true },
+      AU: { available: true, priceMinor: 3445000, sku: "IW-STR-0513", outOfStock: true },
     },
   },
   {
@@ -10621,9 +10621,9 @@ export const products: Product[] = [
     images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/ce204ced-1021-Fifth-Unit-In-Position-960x640-1.jpg?v=1786519942", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/3992037b-1021-Internal-View-A-960x640-1.jpg?v=1786519943", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/2b6a7201-1021-Second-Unit-Lift-960x640-1.jpg?v=1786519942", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/6edc9948-1021-Seventh-Unit-In-Position-960x640-1.jpg?v=1786519944", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/3a4102b2-1021-SALE-ANTI-VANDAL-MODULAR-BUILDING-960x640-1.jpg?v=1786519943"],
     oversized: true,
     offers: {
-      US: { available: true, priceMinor: 4160000, sku: "IW-STR-0517" },
-      EU: { available: true, priceMinor: 3595000, sku: "IW-STR-0517" },
-      AU: { available: true, priceMinor: 5875000, sku: "IW-STR-0517" },
+      US: { available: true, priceMinor: 4160000, sku: "IW-STR-0517", outOfStock: true },
+      EU: { available: true, priceMinor: 3595000, sku: "IW-STR-0517", outOfStock: true },
+      AU: { available: true, priceMinor: 5875000, sku: "IW-STR-0517", outOfStock: true },
     },
   },
   {
@@ -10641,9 +10641,9 @@ export const products: Product[] = [
     images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/b5750619-006-modular-building-kitchen-960x640-1.jpg?v=1786519943", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/8525161a-006-modular-building-meeting-room-960x640-1.jpg?v=1786519943", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/4790c37a-006-modular-building-offices-960x640-1.jpg?v=1786519943", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/f2891ac3-006-modular-office-building-960x640-1.jpg?v=1786519943", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/4ad56786-006-Portables-Site-images-5-960x640-1.jpg?v=1786519943"],
     oversized: true,
     offers: {
-      US: { available: true, priceMinor: 5600000, sku: "IW-STR-0518" },
-      EU: { available: true, priceMinor: 4840000, sku: "IW-STR-0518" },
-      AU: { available: true, priceMinor: 7905000, sku: "IW-STR-0518" },
+      US: { available: true, priceMinor: 5600000, sku: "IW-STR-0518", outOfStock: true },
+      EU: { available: true, priceMinor: 4840000, sku: "IW-STR-0518", outOfStock: true },
+      AU: { available: true, priceMinor: 7905000, sku: "IW-STR-0518", outOfStock: true },
     },
   },
   {
@@ -10724,9 +10724,9 @@ export const products: Product[] = [
     images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/b976ee98-923-48ft-x-10ft-Jackleg-Cabin-960x640-1.jpg?v=1786519942"],
     oversized: true,
     offers: {
-      US: { available: true, priceMinor: 1575000, sku: "IW-STR-0522" },
-      EU: { available: true, priceMinor: 1360000, sku: "IW-STR-0522" },
-      AU: { available: true, priceMinor: 2225000, sku: "IW-STR-0522" },
+      US: { available: true, priceMinor: 1575000, sku: "IW-STR-0522", outOfStock: true },
+      EU: { available: true, priceMinor: 1360000, sku: "IW-STR-0522", outOfStock: true },
+      AU: { available: true, priceMinor: 2225000, sku: "IW-STR-0522", outOfStock: true },
     },
   },
   {
@@ -10952,9 +10952,9 @@ export const products: Product[] = [
     images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/132fd82b-boxabl-casita-1024x768-1.jpg?v=1786519946", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/99f653d3-boxabl-casita.jpg?v=1786519948"],
     oversized: true,
     offers: {
-      US: { available: true, priceMinor: 2880000, sku: "IW-STR-0535" },
-      EU: { available: true, priceMinor: 2490000, sku: "IW-STR-0535" },
-      AU: { available: true, priceMinor: 4065000, sku: "IW-STR-0535" },
+      US: { available: true, priceMinor: 2880000, sku: "IW-STR-0535", outOfStock: true },
+      EU: { available: true, priceMinor: 2490000, sku: "IW-STR-0535", outOfStock: true },
+      AU: { available: true, priceMinor: 4065000, sku: "IW-STR-0535", outOfStock: true },
     },
   },
   {
@@ -11054,9 +11054,9 @@ export const products: Product[] = [
     images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/5fee9c2b-customized-40ft-shipping-container.jpg?v=1786519951"],
     oversized: true,
     offers: {
-      US: { available: true, priceMinor: 2560000, sku: "IW-STR-0540" },
-      EU: { available: true, priceMinor: 2215000, sku: "IW-STR-0540" },
-      AU: { available: true, priceMinor: 3615000, sku: "IW-STR-0540" },
+      US: { available: true, priceMinor: 2560000, sku: "IW-STR-0540", outOfStock: true },
+      EU: { available: true, priceMinor: 2215000, sku: "IW-STR-0540", outOfStock: true },
+      AU: { available: true, priceMinor: 3615000, sku: "IW-STR-0540", outOfStock: true },
     },
   },
   {
@@ -11114,9 +11114,9 @@ export const products: Product[] = [
     images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/9ccc8efb-30000-gallons-1024x768-1.jpg?v=1786519947", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/2c5ee6b8-30000-gallons.jpg?v=1786519947"],
     oversized: true,
     offers: {
-      US: { available: true, priceMinor: 3755000, sku: "IW-STR-0543" },
-      EU: { available: true, priceMinor: 3245000, sku: "IW-STR-0543" },
-      AU: { available: true, priceMinor: 5300000, sku: "IW-STR-0543" },
+      US: { available: true, priceMinor: 3755000, sku: "IW-STR-0543", outOfStock: true },
+      EU: { available: true, priceMinor: 3245000, sku: "IW-STR-0543", outOfStock: true },
+      AU: { available: true, priceMinor: 5300000, sku: "IW-STR-0543", outOfStock: true },
     },
   },
   {
@@ -11892,9 +11892,9 @@ export const products: Product[] = [
     images: ["https://cdn.shopify.com/s/files/1/0832/2557/5639/files/fcfb937d-cabin170.jpg?v=1786519955", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/9029ba52-cabin171.jpg?v=1786519955", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/2e2f5672-cabin172.jpg?v=1786519955", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/89e3eaf2-cabin173.jpg?v=1786519955", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/929851d5-cabin174.jpg?v=1786519956", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/ea2f1ab5-cabin175.jpg?v=1786519955", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/33c0868a-cabin176.jpg?v=1786519955", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/ac40afc8-cabin177.jpg?v=1786519955", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/253e00f8-cabin178.jpg?v=1786519956", "https://cdn.shopify.com/s/files/1/0832/2557/5639/files/a23cc078-cabin17-1.jpg?v=1786519956"],
     oversized: true,
     offers: {
-      US: { available: true, priceMinor: 1495000, sku: "IW-STR-0584" },
-      EU: { available: true, priceMinor: 1290000, sku: "IW-STR-0584" },
-      AU: { available: true, priceMinor: 2110000, sku: "IW-STR-0584" },
+      US: { available: true, priceMinor: 1495000, sku: "IW-STR-0584", outOfStock: true },
+      EU: { available: true, priceMinor: 1290000, sku: "IW-STR-0584", outOfStock: true },
+      AU: { available: true, priceMinor: 2110000, sku: "IW-STR-0584", outOfStock: true },
     },
   },
   {
