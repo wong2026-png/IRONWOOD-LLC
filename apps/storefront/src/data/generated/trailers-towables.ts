@@ -24,12 +24,12 @@ export const products: Product[] = [
   },
   {
     slug: "20ft-x-8ft-used-cargo-worthy-dry-van",
-    title: "20Ft X 8Ft Used Cargo-Worthy Dry Van",
+    title: "20Ft X 8Ft Used Cargo-Worthy Shipping Container",
     groupSlug: "trailers-towables",
     subcategorySlug: "car-haulers-flatbeds",
     condition: "used",
     shortDescription: "A cargo-worthy 20ft dry van - CSC-plated, ex-shipping-line Corten steel that's certified to ship and built to last. Forklift-ready, near-new, road-proven.",
-    description: "Ironwood's 20ft cargo-worthy dry van is genuine ex-shipping-line steel, CSC-plated and certified for continued shipping duty in all-Corten construction. Two locking bars per door lock it down, two forklift pockets per side make handling easy, and a 28mm marine plywood floor on steel cross members gives a strong, stable base. In Used - Like New, Very Clean condition, it's inspected and presents near-new. Certified, tested steel ready to ship or store for years.",
+    description: "Ironwood's 20ft cargo-worthy shipping container is genuine ex-shipping-line steel, CSC-plated and certified for continued shipping duty in all-Corten construction. Two locking bars per door lock it down, two forklift pockets per side make handling easy, and a 28mm marine plywood floor on steel cross members gives a strong, stable base. In Used - Like New, Very Clean condition, it's inspected and presents near-new. Certified, tested steel ready to ship or store for years.",
     specs: {
       "Condition": "Used – Like New, Very Clean",
       "Dimensions": "20ft x 8ft",
@@ -45,7 +45,7 @@ export const products: Product[] = [
   },
   {
     slug: "40ft-x-8ft-used-cargo-worthy-dry-van",
-    title: "40Ft X 8Ft Used Cargo-Worthy Dry Van",
+    title: "40Ft X 8Ft Used Cargo-Worthy Shipping Container",
     groupSlug: "trailers-towables",
     subcategorySlug: "car-haulers-flatbeds",
     condition: "used",
@@ -3227,7 +3227,7 @@ export const products: Product[] = [
   },
   {
     slug: "40ft-x-8ft-used-cargo-worthy-dry-van-1",
-    title: "40Ft X 8Ft Used Cargo-Worthy Dry Van",
+    title: "40Ft X 8Ft Used Cargo-Worthy Shipping Container",
     groupSlug: "trailers-towables",
     subcategorySlug: "car-haulers-flatbeds",
     condition: "used",
@@ -3248,7 +3248,7 @@ export const products: Product[] = [
   },
   {
     slug: "20ft-x-8ft-used-cargo-worthy-dry-van-1",
-    title: "20Ft X 8Ft Used Cargo-Worthy Dry Van",
+    title: "20Ft X 8Ft Used Cargo-Worthy Shipping Container",
     groupSlug: "trailers-towables",
     subcategorySlug: "car-haulers-flatbeds",
     condition: "used",
@@ -6245,12 +6245,12 @@ export const products: Product[] = [
   },
   {
     slug: "20ft-x-8ft-used-cargo-worthy-dry-van-2",
-    title: "20Ft X 8Ft Used Cargo-Worthy Dry Van",
+    title: "20Ft X 8Ft Used Cargo-Worthy Shipping Container",
     groupSlug: "trailers-towables",
     subcategorySlug: "car-haulers-flatbeds",
     condition: "used",
-    shortDescription: "A rugged 20ft x 8ft cargo-worthy dry van built to ship freight and lock down materials with equal toughness.",
-    description: "Ironwood offers this 20ft x 8ft Used Cargo-Worthy Dry Van as a heavy-duty steel container certified structurally sound for shipping and storage alike. Pre-owned and inspected to a very clean, like-new standard, it features lockable cargo doors for secure, controlled access. Verify the exact 20ft x 8ft dimensions, cargo-worthy status, door clearance, and structural condition before ordering. Its corten-grade steel shell withstands transit, stacking, and heavy on-site use.",
+    shortDescription: "A rugged 20ft x 8ft cargo-worthy shipping container built to ship freight and lock down materials with equal toughness.",
+    description: "Ironwood offers this 20ft x 8ft Used Cargo-Worthy shipping container as a heavy-duty steel container certified structurally sound for shipping and storage alike. Pre-owned and inspected to a very clean, like-new standard, it features lockable cargo doors for secure, controlled access. Verify the exact 20ft x 8ft dimensions, cargo-worthy status, door clearance, and structural condition before ordering. Its corten-grade steel shell withstands transit, stacking, and heavy on-site use.",
     specs: {
       "Condition": "Used – Like New, Very Clean",
       "Dimensions": "20ft x 8ft",
@@ -6348,11 +6348,11 @@ export const products: Product[] = [
   },
   {
     slug: "40ft-x-8ft-used-cargo-worthy-dry-van-2",
-    title: "40Ft X 8Ft Used Cargo-Worthy Dry Van",
+    title: "40Ft X 8Ft Used Cargo-Worthy Shipping Container",
     groupSlug: "trailers-towables",
     subcategorySlug: "car-haulers-flatbeds",
     condition: "used",
-    shortDescription: "A used 40ft cargo-worthy dry van built from heavy steel and certified sound for both shipping and storage. Rugged, secure protection for demanding use.",
+    shortDescription: "A used 40ft cargo-worthy shipping container built from heavy steel and certified sound for both shipping and storage. Rugged, secure protection for demanding use.",
     description: "Certified cargo-worthy, this 40ft dry van is structurally sound and ready for shipping duty or long-term storage. The heavy-duty steel structure resists weather, impacts, and wear while lockable cargo doors lock down valuable contents. Sold used, this unit is inspected and very clean, presenting like new for dependable service. It's built to protect equipment, materials, and inventory across yards, sites, and transit. Confirm the exact measurements, door clearance, and delivery access for your placement before ordering.",
     specs: {
       "Condition": "Used – Like New, Very Clean",

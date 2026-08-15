@@ -60,7 +60,9 @@ export function buildMerchantFeed(
       p.groupSlug === "powersports" ||
       p.subcategorySlug === "compact-tractors" ||
       // genuine self-propelled motor vehicles are prohibited; towable trailers are allowed
-      /\b(dump\s*truck|kenworth|freightliner|peterbilt|\bmack\b|tractor\s*unit|semi[- ]?truck)\b/i.test(p.title)
+      /\b(dump\s*truck|kenworth|freightliner|peterbilt|\bmack\b|tractor\s*unit|semi[- ]?truck)\b/i.test(p.title) ||
+      // 53ft over-the-road semi dry-van trailers (Google classifies as vehicles); container "dry vans" stay
+      /(dry\s*van\s*trailers?|53\s*?ft\s*dry\s*vans?|\bwabash\b|utility\s*4000)/i.test(p.title)
     )
       continue;
     const offer = p.offers[region.code]!;
