@@ -43,7 +43,7 @@ const US: RegionConfig = {
     ],
   },
   contact: {
-    phone: "",
+    phone: "+1 435 215 5241",
     whatsapp: "",
     email: "sales@ironwoodequipus.com",
     hours: "Mon–Fri, 8am–6pm MT",
