@@ -1,7 +1,6 @@
 import type { ReactNode } from "react";
 import { Oswald } from "next/font/google";
 import { Analytics } from "@/components/Analytics";
-import { CallConversion } from "@/components/CallConversion";
 import { MobileNav } from "@/components/MobileNav";
 import { regionTaxonomy } from "@/lib/nav";
 import { TrustBar } from "@/components/TrustBar";
@@ -62,7 +61,6 @@ export default function RootLayout({ children }: { children: ReactNode }) {
     <html lang={region.defaultLocale} className={oswald.variable}>
       <body>
         <Analytics />
-        <CallConversion label={process.env.NEXT_PUBLIC_ADS_CALL_LABEL} />
 
         {/* Top marquee bar */}
         <div className="utility">
